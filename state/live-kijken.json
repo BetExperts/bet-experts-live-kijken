@@ -919,7 +919,7 @@
     "date": "2026-11-30",
     "league": "super-lig",
     "hub": true,
-    "sig": "0b83dc70e7807dbeea8e093530f2c92d",
+    "sig": "34f1d7581ddefd830f733c679e4488f5",
     "pairs": [
       [
         "607",
@@ -978,7 +978,7 @@
     "date": "2026-11-29",
     "league": "eredivisie",
     "hub": true,
-    "sig": "431a53eb5343ac7c91b36d2c5b40aaee",
+    "sig": "4e6251a1761891d3c6ae90b0c4a8fce0",
     "pairs": [
       [
         "195",
@@ -1101,7 +1101,7 @@
     "date": "2026-11-29",
     "league": "premier-league",
     "hub": true,
-    "sig": "1b40a995c4d912117c5df5b5594339b6",
+    "sig": "65e532fd61a91f0dbcf6f7ec80fc253e",
     "pairs": [
       [
         "49",
@@ -1165,7 +1165,7 @@
     "date": "2026-11-30",
     "league": "la-liga",
     "hub": true,
-    "sig": "b75ff42c9b8fdb198730858c9410ce37",
+    "sig": "8c2add54e8f51970b1db1503392b4f3f",
     "pairs": [
       [
         "4665",
@@ -1229,7 +1229,7 @@
     "date": "2026-11-30",
     "league": "serie-a",
     "hub": true,
-    "sig": "8a055f691564d7e8b5dc179acbc90b4d",
+    "sig": "2d24fe1a5100885fd54643fb4bc12b82",
     "pairs": [
       [
         "500",
@@ -1352,7 +1352,7 @@
     "date": "2026-11-29",
     "league": "ligue-1",
     "hub": true,
-    "sig": "5eecf456846b174a0ce9bf068ee3229c",
+    "sig": "4bbc3d1d3a7843e145c6324a68f45a83",
     "pairs": [
       [
         "106",
@@ -2575,7 +2575,7 @@
     "date": "2026-12-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "cebf3bc2d0f24d6140905dd27b7fe340",
+    "sig": "85ee15a24acfc282eec29e1a9c6badec",
     "pairs": [
       [
         "1346",
@@ -2631,5 +2631,77 @@
     "ronde": "Regular Season - 13",
     "og": "og/premier-league-speelronde-13-op-tv-1-december-2026-3f6c38.webp",
     "og_done": "og/premier-league-speelronde-13-op-tv-1-december-2026-3f6c38.webp"
+  },
+  "1584481": {
+    "item_id": "6b0cb0597cea50ef88f6428a",
+    "slug": "goztepe-trabzonspor-live-gratis-kijken-30-11-2026",
+    "match": "Göztepe - Trabzonspor",
+    "date": "2026-11-30",
+    "league": "super-lig",
+    "provider": "TOTO",
+    "home_id": "994",
+    "away_id": "998",
+    "tv_sig": "|TOTO|False|False",
+    "og": "og/goztepe-trabzonspor-live-gratis-kijken-30-11-2026-acebd4.webp"
+  },
+  "1584476": {
+    "item_id": "6b0cb05e498654ac92809562",
+    "slug": "besiktas-galatasaray-live-gratis-kijken-30-11-2026",
+    "match": "Beşiktaş - Galatasaray",
+    "date": "2026-11-30",
+    "league": "super-lig",
+    "provider": "Starcasino",
+    "home_id": "549",
+    "away_id": "645",
+    "tv_sig": "|Starcasino|False|False",
+    "og": "og/besiktas-galatasaray-live-gratis-kijken-30-11-2026-1065ac.webp"
+  },
+  "1550212": {
+    "item_id": "6b0cb06930f13b93fa02b3de",
+    "slug": "lecce-atalanta-live-gratis-kijken-30-11-2026",
+    "match": "Lecce - Atalanta",
+    "date": "2026-11-30",
+    "league": "serie-a",
+    "provider": "Bet365",
+    "home_id": "867",
+    "away_id": "499",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/lecce-atalanta-live-gratis-kijken-30-11-2026-44359c.webp"
+  },
+  "1550208": {
+    "item_id": "6b0cb06c204e1b64bea90c4d",
+    "slug": "cagliari-ac-milan-live-gratis-kijken-30-11-2026",
+    "match": "Cagliari - AC Milan",
+    "date": "2026-11-30",
+    "league": "serie-a",
+    "provider": "Bet365",
+    "home_id": "490",
+    "away_id": "489",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/cagliari-ac-milan-live-gratis-kijken-30-11-2026-9b3f08.webp"
+  },
+  "1575547": {
+    "item_id": "6b0cb072ce1aa35cd2f7624e",
+    "slug": "benfica-fc-famalicao-live-gratis-kijken-30-11-2026",
+    "match": "Benfica - Famalicao",
+    "date": "2026-11-30",
+    "league": "primeira-liga",
+    "provider": "Bet365",
+    "home_id": "211",
+    "away_id": "242",
+    "tv_sig": "Ziggo Sport|Bet365|False|False",
+    "og": "og/benfica-fc-famalicao-live-gratis-kijken-30-11-2026-8b9202.webp"
+  },
+  "1575548": {
+    "item_id": "6b0cb0768c6b587b4822a8f6",
+    "slug": "casa-pia-ac-sporting-braga-live-gratis-kijken-30-11-2026",
+    "match": "Casa Pia - SC Braga",
+    "date": "2026-11-30",
+    "league": "primeira-liga",
+    "provider": "Bet365",
+    "home_id": "4716",
+    "away_id": "217",
+    "tv_sig": "Ziggo Sport|Bet365|False|False",
+    "og": "og/casa-pia-ac-sporting-braga-live-gratis-kijken-30-11-2026-ab28e5.webp"
   }
 }
