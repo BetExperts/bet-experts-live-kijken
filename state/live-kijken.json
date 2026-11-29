@@ -919,7 +919,7 @@
     "date": "2026-11-30",
     "league": "super-lig",
     "hub": true,
-    "sig": "6f5adf29aeebbf51c4081357339c67e5",
+    "sig": "249b8159e2b9699fda6600f930a70c30",
     "pairs": [
       [
         "607",
@@ -978,7 +978,7 @@
     "date": "2026-11-29",
     "league": "eredivisie",
     "hub": true,
-    "sig": "273b8dd191a1146dbbb8d0c2ea796f54",
+    "sig": "0234842c79889268e4d77a1c8de1a0f0",
     "pairs": [
       [
         "195",
@@ -1006,13 +1006,13 @@
         "2026-11-29"
       ],
       [
-        "205",
-        "210",
+        "194",
+        "209",
         "2026-11-29"
       ],
       [
-        "194",
-        "209",
+        "205",
+        "210",
         "2026-11-29"
       ],
       [
@@ -1037,8 +1037,13 @@
     "date": "2026-11-29",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "f4fca8306063a9ec5d441345fa07cf54",
+    "sig": "2c5f44ec7e208aa010bf5a4405d6fcd6",
     "pairs": [
+      [
+        "419",
+        "428",
+        "2026-11-27"
+      ],
       [
         "411",
         "412",
@@ -1055,23 +1060,18 @@
         "2026-11-27"
       ],
       [
+        "200",
+        "409",
+        "2026-11-27"
+      ],
+      [
         "418",
         "423",
         "2026-11-27"
       ],
       [
-        "419",
-        "428",
-        "2026-11-27"
-      ],
-      [
         "204",
         "417",
-        "2026-11-27"
-      ],
-      [
-        "200",
-        "409",
         "2026-11-27"
       ],
       [
@@ -1101,7 +1101,7 @@
     "date": "2026-11-29",
     "league": "premier-league",
     "hub": true,
-    "sig": "9b6eb6ef35508e1ece47d94519cd87a2",
+    "sig": "3449d7bb2aca1c63ab9c525da70b4e5b",
     "pairs": [
       [
         "49",
@@ -1165,7 +1165,7 @@
     "date": "2026-11-30",
     "league": "la-liga",
     "hub": true,
-    "sig": "00905c83bb74360f5b818f75e1bb8cad",
+    "sig": "1ab0a63347c2584bd6cc445485ea4232",
     "pairs": [
       [
         "4665",
@@ -1229,7 +1229,7 @@
     "date": "2026-11-30",
     "league": "serie-a",
     "hub": true,
-    "sig": "65945496ff76350f6ae29b33e4c8f463",
+    "sig": "0c11bcf34f6fe686505e7d4750ff9a28",
     "pairs": [
       [
         "500",
@@ -1293,7 +1293,7 @@
     "date": "2026-11-29",
     "league": "bundesliga",
     "hub": true,
-    "sig": "3e8947cbaac5e3a620a942c705cb1e17",
+    "sig": "8e2ead193e1cc2ad62df4d680a049718",
     "pairs": [
       [
         "162",
@@ -1352,7 +1352,7 @@
     "date": "2026-11-29",
     "league": "ligue-1",
     "hub": true,
-    "sig": "363c861ca0e6ad3e751438e6a0bf95b7",
+    "sig": "2800779dadeea74e087be22eb333d547",
     "pairs": [
       [
         "106",
@@ -1365,8 +1365,8 @@
         "2026-11-28"
       ],
       [
-        "110",
-        "84",
+        "1298",
+        "79",
         "2026-11-28"
       ],
       [
@@ -1375,13 +1375,13 @@
         "2026-11-28"
       ],
       [
-        "111",
-        "95",
+        "110",
+        "84",
         "2026-11-28"
       ],
       [
-        "1298",
-        "79",
+        "111",
+        "95",
         "2026-11-28"
       ],
       [
@@ -1411,7 +1411,7 @@
     "date": "2026-11-29",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "46ab353719623e0595485927e75e4299",
+    "sig": "f4af3c9925f7e6e59b9e3fff833067bd",
     "pairs": [
       [
         "260",
@@ -2567,5 +2567,68 @@
     "tv_sig": "Apple TV|Bet365|False|True",
     "og": "og/los-angeles-st-louis-city-live-gratis-kijken-29-11-2026-afdef4.webp",
     "og_done": "og/los-angeles-st-louis-city-live-gratis-kijken-29-11-2026-afdef4.webp"
+  },
+  "hub:premier-league-speelronde-13-op-tv-1-december-2026": {
+    "item_id": "6b0c7152ce1aa35cd2f0c291",
+    "slug": "premier-league-speelronde-13-op-tv-1-december-2026",
+    "match": "Premier League speelronde 13",
+    "date": "2026-12-03",
+    "league": "premier-league",
+    "hub": true,
+    "sig": "273a070f35dea14f657370fa463bac11",
+    "pairs": [
+      [
+        "1346",
+        "57",
+        "2026-12-01"
+      ],
+      [
+        "40",
+        "746",
+        "2026-12-02"
+      ],
+      [
+        "49",
+        "52",
+        "2026-12-02"
+      ],
+      [
+        "50",
+        "63",
+        "2026-12-02"
+      ],
+      [
+        "64",
+        "65",
+        "2026-12-02"
+      ],
+      [
+        "33",
+        "34",
+        "2026-12-02"
+      ],
+      [
+        "35",
+        "51",
+        "2026-12-02"
+      ],
+      [
+        "42",
+        "55",
+        "2026-12-02"
+      ],
+      [
+        "45",
+        "66",
+        "2026-12-02"
+      ],
+      [
+        "36",
+        "47",
+        "2026-12-03"
+      ]
+    ],
+    "ronde": "Regular Season - 13",
+    "og": "og/premier-league-speelronde-13-op-tv-1-december-2026-3f6c38.webp"
   }
 }
