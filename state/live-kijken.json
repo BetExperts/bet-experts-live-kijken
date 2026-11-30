@@ -919,7 +919,7 @@
     "date": "2026-11-30",
     "league": "super-lig",
     "hub": true,
-    "sig": "1672f9a38004105b57e178caa27c8485",
+    "sig": "bff252037e784029471eb98ada24b924",
     "pairs": [
       [
         "607",
@@ -978,7 +978,7 @@
     "date": "2026-11-29",
     "league": "eredivisie",
     "hub": true,
-    "sig": "eb5dd267f51aacae9e2aef1d83039a05",
+    "sig": "2314822fbfb795de58ae5935bc1f6988",
     "pairs": [
       [
         "195",
@@ -1037,7 +1037,7 @@
     "date": "2026-11-29",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "f65a2ddcd0f18a2b8a95382ef70cc0d7",
+    "sig": "5971b1ff236baf4f0810dd6c4381528f",
     "pairs": [
       [
         "419",
@@ -1101,7 +1101,7 @@
     "date": "2026-11-29",
     "league": "premier-league",
     "hub": true,
-    "sig": "1b40a995c4d912117c5df5b5594339b6",
+    "sig": "d1cbd5a7ae21337fc48187afe7c0c5d8",
     "pairs": [
       [
         "49",
@@ -1165,7 +1165,7 @@
     "date": "2026-11-30",
     "league": "la-liga",
     "hub": true,
-    "sig": "ae35720d601a95be5adc592a95cc8f54",
+    "sig": "d4e5453690a33578b1537dbfbfef24d8",
     "pairs": [
       [
         "4665",
@@ -1229,7 +1229,7 @@
     "date": "2026-11-30",
     "league": "serie-a",
     "hub": true,
-    "sig": "65adbf080b7d536d6f77c253221c4785",
+    "sig": "4b26923370f37432b97821bc9c65a2ea",
     "pairs": [
       [
         "500",
@@ -1293,7 +1293,7 @@
     "date": "2026-11-29",
     "league": "bundesliga",
     "hub": true,
-    "sig": "398904490a68b2cb1af6210087533734",
+    "sig": "6159f06e3c92f8d01f91e2381cb63ac7",
     "pairs": [
       [
         "162",
@@ -1352,7 +1352,7 @@
     "date": "2026-11-29",
     "league": "ligue-1",
     "hub": true,
-    "sig": "249f0b013875cb1eaae2e1850fd6258a",
+    "sig": "aeef5c51ffa83ecaa3e0f3bce6fe443d",
     "pairs": [
       [
         "106",
@@ -1411,7 +1411,7 @@
     "date": "2026-11-29",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "1fe17ced799abf7f1aa04ed50be5e14f",
+    "sig": "f83cb14dd2f93e21ecf3762143f55df8",
     "pairs": [
       [
         "260",
@@ -2575,7 +2575,7 @@
     "date": "2026-12-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "872fdc5b51d9533a6da7f1f39497481d",
+    "sig": "1260d759c653cb9913dbe1c34297ec8c",
     "pairs": [
       [
         "1346",
@@ -2709,5 +2709,28 @@
     "tv_sig": "Ziggo Sport|Bet365|False|False",
     "og": "og/casa-pia-ac-sporting-braga-live-gratis-kijken-30-11-2026-ab28e5.webp",
     "og_done": "og/casa-pia-ac-sporting-braga-live-gratis-kijken-30-11-2026-ab28e5.webp"
+  },
+  "hub:la-liga-speelronde-23-op-tv-2-december-2026": {
+    "item_id": "6b0ddc4e0979af4a58bc91ea",
+    "slug": "la-liga-speelronde-23-op-tv-2-december-2026",
+    "match": "La Liga speelronde 23",
+    "date": "2026-12-02",
+    "league": "la-liga",
+    "hub": true,
+    "sig": "8e23197d398d3e2cfee9af4bcf3471b5",
+    "pairs": [
+      [
+        "541",
+        "548",
+        "2026-12-02"
+      ],
+      [
+        "529",
+        "530",
+        "2026-12-02"
+      ]
+    ],
+    "ronde": "Regular Season - 23",
+    "og": "og/la-liga-speelronde-23-op-tv-2-december-2026-d21fcf.webp"
   }
 }
