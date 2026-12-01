@@ -1165,7 +1165,7 @@
     "date": "2026-11-30",
     "league": "la-liga",
     "hub": true,
-    "sig": "262a2e14384109849666b6437b7aa296",
+    "sig": "c80aa8ddfa031241dfabc9128e41a68e",
     "pairs": [
       [
         "4665",
@@ -1229,7 +1229,7 @@
     "date": "2026-11-30",
     "league": "serie-a",
     "hub": true,
-    "sig": "7628ecd3d93fb7a91a0d6971ef3e8389",
+    "sig": "4b71acdc7c26398a1a1e06c96573688a",
     "pairs": [
       [
         "500",
@@ -2575,7 +2575,7 @@
     "date": "2026-12-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "48f238ad77e5e98236e14a531e8cac1a",
+    "sig": "589f82b882d6801a0bc88943a0307c42",
     "pairs": [
       [
         "1346",
@@ -2717,7 +2717,7 @@
     "date": "2026-12-02",
     "league": "la-liga",
     "hub": true,
-    "sig": "5e0e866894332983edc4f331feed3415",
+    "sig": "1e3b459228078e84ffcd7e490917f95a",
     "pairs": [
       [
         "541",
@@ -2792,5 +2792,101 @@
     "ronde": "Regular Season - 14",
     "og": "og/super-lig-speelronde-14-op-tv-4-december-2026-13e343.webp",
     "og_done": "og/super-lig-speelronde-14-op-tv-4-december-2026-13e343.webp"
+  },
+  "1570561": {
+    "item_id": "6b0f0e6d99d880d759db785b",
+    "slug": "real-sociedad-real-madrid-live-gratis-kijken-02-12-2026",
+    "match": "Real Sociedad - Real Madrid",
+    "date": "2026-12-02",
+    "league": "la-liga",
+    "provider": "TOTO",
+    "home_id": "548",
+    "away_id": "541",
+    "tv_sig": "Ziggo Sport|TOTO|False|False",
+    "og": "og/real-sociedad-real-madrid-live-gratis-kijken-02-12-2026-b19050.webp"
+  },
+  "1570555": {
+    "item_id": "6b0f0e7237e3888c45225a70",
+    "slug": "fc-barcelona-atletico-madrid-live-gratis-kijken-02-12-2026",
+    "match": "Barcelona - Atlético Madrid",
+    "date": "2026-12-02",
+    "league": "la-liga",
+    "provider": "TOTO",
+    "home_id": "529",
+    "away_id": "530",
+    "tv_sig": "Ziggo Sport|TOTO|False|False",
+    "og": "og/fc-barcelona-atletico-madrid-live-gratis-kijken-02-12-2026-aba493.webp"
+  },
+  "1557493": {
+    "item_id": "6b0f0e778feeba2c3a12819b",
+    "slug": "liverpool-sunderland-live-gratis-kijken-02-12-2026",
+    "match": "Liverpool - Sunderland",
+    "date": "2026-12-02",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "40",
+    "away_id": "746",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/liverpool-sunderland-live-gratis-kijken-02-12-2026-5f742e.webp"
+  },
+  "1557490": {
+    "item_id": "6b0f0e7b3d25c47ad04f1c74",
+    "slug": "chelsea-crystal-palace-live-gratis-kijken-02-12-2026",
+    "match": "Chelsea - Crystal Palace",
+    "date": "2026-12-02",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "49",
+    "away_id": "52",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/chelsea-crystal-palace-live-gratis-kijken-02-12-2026-65aeff.webp"
+  },
+  "1557494": {
+    "item_id": "6b0f0e7f20f7f724b56f3e47",
+    "slug": "manchester-city-leeds-united-live-gratis-kijken-02-12-2026",
+    "match": "Manchester City - Leeds",
+    "date": "2026-12-02",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "50",
+    "away_id": "63",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/manchester-city-leeds-united-live-gratis-kijken-02-12-2026-665925.webp"
+  },
+  "1557495": {
+    "item_id": "6b0f0e83f2c14d69b663bf7e",
+    "slug": "newcastle-united-manchester-united-live-gratis-kijken-02-12-2026",
+    "match": "Newcastle - Manchester United",
+    "date": "2026-12-02",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "34",
+    "away_id": "33",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/newcastle-united-manchester-united-live-gratis-kijken-02-12-2026-dc0a2b.webp"
+  },
+  "1557489": {
+    "item_id": "6b0f0e884dc5a7f6818360f1",
+    "slug": "brentford-arsenal-live-gratis-kijken-02-12-2026",
+    "match": "Brentford - Arsenal",
+    "date": "2026-12-02",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "55",
+    "away_id": "42",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/brentford-arsenal-live-gratis-kijken-02-12-2026-086d27.webp"
+  },
+  "1557487": {
+    "item_id": "6b0f0e8b2caf1dd47d3becfe",
+    "slug": "aston-villa-everton-live-gratis-kijken-02-12-2026",
+    "match": "Aston Villa - Everton",
+    "date": "2026-12-02",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "66",
+    "away_id": "45",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/aston-villa-everton-live-gratis-kijken-02-12-2026-5f955a.webp"
   }
 }
