@@ -919,7 +919,7 @@
     "date": "2026-11-30",
     "league": "super-lig",
     "hub": true,
-    "sig": "3adb6418e4da94a208bd27b78ad01df2",
+    "sig": "7b8d5f6feb001bc06b49ea546874c211",
     "pairs": [
       [
         "607",
@@ -1165,7 +1165,7 @@
     "date": "2026-11-30",
     "league": "la-liga",
     "hub": true,
-    "sig": "262a2e14384109849666b6437b7aa296",
+    "sig": "9c4ebd8db8183fe810c346d34964237b",
     "pairs": [
       [
         "4665",
@@ -1229,7 +1229,7 @@
     "date": "2026-11-30",
     "league": "serie-a",
     "hub": true,
-    "sig": "7628ecd3d93fb7a91a0d6971ef3e8389",
+    "sig": "9a87e00255eae8f5a1d20b96e42dc5f9",
     "pairs": [
       [
         "500",
@@ -2575,7 +2575,7 @@
     "date": "2026-12-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "589f82b882d6801a0bc88943a0307c42",
+    "sig": "53d91fe23b4c617bb64561eed894af31",
     "pairs": [
       [
         "1346",
@@ -2717,7 +2717,7 @@
     "date": "2026-12-02",
     "league": "la-liga",
     "hub": true,
-    "sig": "1e3b459228078e84ffcd7e490917f95a",
+    "sig": "5e5fd716d0d3448d4b9fe58ae64fff81",
     "pairs": [
       [
         "541",
@@ -2741,7 +2741,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "a968c0967d0ebf4a7b38bf1f4535ac5b",
+    "sig": "c5c1d6cb29c3217e284fd9a774416555",
     "pairs": [
       [
         "1007",
@@ -2896,5 +2896,305 @@
     "tv_sig": "Viaplay|Bet365|False|True",
     "og": "og/aston-villa-everton-live-gratis-kijken-02-12-2026-5f955a.webp",
     "og_done": "og/aston-villa-everton-live-gratis-kijken-02-12-2026-5f955a.webp"
+  },
+  "hub:eredivisie-speelronde-15-op-tv-4-december-2026": {
+    "item_id": "6b0f357d595cb2ccf33113bf",
+    "slug": "eredivisie-speelronde-15-op-tv-4-december-2026",
+    "match": "Eredivisie speelronde 15",
+    "date": "2026-12-06",
+    "league": "eredivisie",
+    "hub": true,
+    "sig": "b451ef6502697ba03e9430a59d42e85c",
+    "pairs": [
+      [
+        "202",
+        "427",
+        "2026-12-04"
+      ],
+      [
+        "195",
+        "209",
+        "2026-12-05"
+      ],
+      [
+        "413",
+        "426",
+        "2026-12-05"
+      ],
+      [
+        "197",
+        "201",
+        "2026-12-05"
+      ],
+      [
+        "193",
+        "205",
+        "2026-12-05"
+      ],
+      [
+        "210",
+        "420",
+        "2026-12-06"
+      ],
+      [
+        "194",
+        "207",
+        "2026-12-06"
+      ],
+      [
+        "410",
+        "415",
+        "2026-12-06"
+      ],
+      [
+        "196",
+        "198",
+        "2026-12-06"
+      ]
+    ],
+    "ronde": "Regular Season - 15",
+    "og": "og/eredivisie-speelronde-15-op-tv-4-december-2026-e3549e.webp"
+  },
+  "hub:keuken-kampioen-divisie-speelronde-18-op-tv-4-december-2026": {
+    "item_id": "6b0f3580d64a54c2d91fc8a3",
+    "slug": "keuken-kampioen-divisie-speelronde-18-op-tv-4-december-2026",
+    "match": "Keuken Kampioen Divisie speelronde 18",
+    "date": "2026-12-07",
+    "league": "eerste-divisie",
+    "hub": true,
+    "sig": "5dfff5d1ba9d47c0be31de68ffae4cda",
+    "pairs": [
+      [
+        "200",
+        "204",
+        "2026-12-04"
+      ],
+      [
+        "206",
+        "208",
+        "2026-12-04"
+      ],
+      [
+        "409",
+        "412",
+        "2026-12-04"
+      ],
+      [
+        "417",
+        "418",
+        "2026-12-04"
+      ],
+      [
+        "421",
+        "425",
+        "2026-12-04"
+      ],
+      [
+        "419",
+        "423",
+        "2026-12-04"
+      ],
+      [
+        "424",
+        "428",
+        "2026-12-04"
+      ],
+      [
+        "414",
+        "422",
+        "2026-12-06"
+      ],
+      [
+        "203",
+        "416",
+        "2026-12-06"
+      ],
+      [
+        "199",
+        "411",
+        "2026-12-07"
+      ]
+    ],
+    "ronde": "Regular Season - 18",
+    "og": "og/keuken-kampioen-divisie-speelronde-18-op-tv-4-december-2026-6d4e59.webp"
+  },
+  "hub:serie-a-speelronde-14-op-tv-4-december-2026": {
+    "item_id": "6b0f358e74ae99473d2f5bb7",
+    "slug": "serie-a-speelronde-14-op-tv-4-december-2026",
+    "match": "Serie A speelronde 14",
+    "date": "2026-12-07",
+    "league": "serie-a",
+    "hub": true,
+    "sig": "65eb46ccf577ec0bc72973322015d93c",
+    "pairs": [
+      [
+        "497",
+        "500",
+        "2026-12-04"
+      ],
+      [
+        "1579",
+        "895",
+        "2026-12-05"
+      ],
+      [
+        "505",
+        "512",
+        "2026-12-05"
+      ],
+      [
+        "492",
+        "867",
+        "2026-12-05"
+      ],
+      [
+        "495",
+        "503",
+        "2026-12-06"
+      ],
+      [
+        "487",
+        "499",
+        "2026-12-06"
+      ],
+      [
+        "494",
+        "496",
+        "2026-12-06"
+      ],
+      [
+        "489",
+        "523",
+        "2026-12-06"
+      ],
+      [
+        "488",
+        "517",
+        "2026-12-07"
+      ],
+      [
+        "490",
+        "502",
+        "2026-12-07"
+      ]
+    ],
+    "ronde": "Regular Season - 14",
+    "og": "og/serie-a-speelronde-14-op-tv-4-december-2026-9f6f5d.webp"
+  },
+  "hub:bundesliga-speelronde-12-op-tv-4-december-2026": {
+    "item_id": "6b0f3597c8ee807719ee9015",
+    "slug": "bundesliga-speelronde-12-op-tv-4-december-2026",
+    "match": "Bundesliga speelronde 12",
+    "date": "2026-12-06",
+    "league": "bundesliga",
+    "hub": true,
+    "sig": "cb3f5f296b3f905622fc94b5c1fcbc06",
+    "pairs": [
+      [
+        "157",
+        "185",
+        "2026-12-04"
+      ],
+      [
+        "160",
+        "167",
+        "2026-12-05"
+      ],
+      [
+        "163",
+        "168",
+        "2026-12-05"
+      ],
+      [
+        "170",
+        "192",
+        "2026-12-05"
+      ],
+      [
+        "164",
+        "173",
+        "2026-12-05"
+      ],
+      [
+        "175",
+        "182",
+        "2026-12-05"
+      ],
+      [
+        "162",
+        "169",
+        "2026-12-05"
+      ],
+      [
+        "165",
+        "174",
+        "2026-12-06"
+      ],
+      [
+        "1660",
+        "172",
+        "2026-12-06"
+      ]
+    ],
+    "ronde": "Regular Season - 12",
+    "og": "og/bundesliga-speelronde-12-op-tv-4-december-2026-3d0597.webp"
+  },
+  "hub:ligue-1-speelronde-13-op-tv-4-december-2026": {
+    "item_id": "6b0f359b6a4a2fb9397cdda1",
+    "slug": "ligue-1-speelronde-13-op-tv-4-december-2026",
+    "match": "Ligue 1 speelronde 13",
+    "date": "2026-12-06",
+    "league": "ligue-1",
+    "hub": true,
+    "sig": "e6f64de69b683b3d3d178ede15894f76",
+    "pairs": [
+      [
+        "85",
+        "96",
+        "2026-12-04"
+      ],
+      [
+        "108",
+        "79",
+        "2026-12-05"
+      ],
+      [
+        "77",
+        "91",
+        "2026-12-05"
+      ],
+      [
+        "95",
+        "97",
+        "2026-12-05"
+      ],
+      [
+        "114",
+        "1298",
+        "2026-12-05"
+      ],
+      [
+        "111",
+        "116",
+        "2026-12-05"
+      ],
+      [
+        "110",
+        "80",
+        "2026-12-06"
+      ],
+      [
+        "106",
+        "94",
+        "2026-12-06"
+      ],
+      [
+        "81",
+        "84",
+        "2026-12-06"
+      ]
+    ],
+    "ronde": "Regular Season - 13",
+    "og": "og/ligue-1-speelronde-13-op-tv-4-december-2026-788ba3.webp"
   }
 }
