@@ -919,7 +919,7 @@
     "date": "2026-11-30",
     "league": "super-lig",
     "hub": true,
-    "sig": "fd0470cf2742fafa9a7e5d6e7ae39839",
+    "sig": "3adb6418e4da94a208bd27b78ad01df2",
     "pairs": [
       [
         "607",
@@ -1165,7 +1165,7 @@
     "date": "2026-11-30",
     "league": "la-liga",
     "hub": true,
-    "sig": "b8e17ca083b1da54695bebb0907fdbf5",
+    "sig": "262a2e14384109849666b6437b7aa296",
     "pairs": [
       [
         "4665",
@@ -1229,7 +1229,7 @@
     "date": "2026-11-30",
     "league": "serie-a",
     "hub": true,
-    "sig": "d0a5c74c07ed62cc9ae2534c887351e2",
+    "sig": "7628ecd3d93fb7a91a0d6971ef3e8389",
     "pairs": [
       [
         "500",
@@ -2575,7 +2575,7 @@
     "date": "2026-12-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "69800b408c329c7e098396ac0157adac",
+    "sig": "48f238ad77e5e98236e14a531e8cac1a",
     "pairs": [
       [
         "1346",
@@ -2717,7 +2717,7 @@
     "date": "2026-12-02",
     "league": "la-liga",
     "hub": true,
-    "sig": "4f144e32dab9abab58b91d8f30e14b45",
+    "sig": "5e0e866894332983edc4f331feed3415",
     "pairs": [
       [
         "541",
@@ -2733,5 +2733,63 @@
     "ronde": "Regular Season - 23",
     "og": "og/la-liga-speelronde-23-op-tv-2-december-2026-d21fcf.webp",
     "og_done": "og/la-liga-speelronde-23-op-tv-2-december-2026-d21fcf.webp"
+  },
+  "hub:super-lig-speelronde-14-op-tv-4-december-2026": {
+    "item_id": "6b0f0b80fa8399796c309b55",
+    "slug": "super-lig-speelronde-14-op-tv-4-december-2026",
+    "match": "Süper Lig speelronde 14",
+    "date": "2026-12-07",
+    "league": "super-lig",
+    "hub": true,
+    "sig": "a968c0967d0ebf4a7b38bf1f4535ac5b",
+    "pairs": [
+      [
+        "1007",
+        "645",
+        "2026-12-04"
+      ],
+      [
+        "3573",
+        "607",
+        "2026-12-05"
+      ],
+      [
+        "3579",
+        "996",
+        "2026-12-05"
+      ],
+      [
+        "564",
+        "611",
+        "2026-12-05"
+      ],
+      [
+        "1009",
+        "7411",
+        "2026-12-06"
+      ],
+      [
+        "3603",
+        "549",
+        "2026-12-06"
+      ],
+      [
+        "3588",
+        "997",
+        "2026-12-06"
+      ],
+      [
+        "6343",
+        "998",
+        "2026-12-06"
+      ],
+      [
+        "1004",
+        "994",
+        "2026-12-07"
+      ]
+    ],
+    "ronde": "Regular Season - 14",
+    "og": "og/super-lig-speelronde-14-op-tv-4-december-2026-13e343.webp"
   }
 }
