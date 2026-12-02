@@ -2575,7 +2575,7 @@
     "date": "2026-12-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "c948dc14e75962d9352cc75c6a52a33f",
+    "sig": "0e9d97a46c2d78309ef0ba394b59fd30",
     "pairs": [
       [
         "1346",
@@ -3201,5 +3201,29 @@
     "ronde": "Regular Season - 13",
     "og": "og/ligue-1-speelronde-13-op-tv-4-december-2026-788ba3.webp",
     "og_done": "og/ligue-1-speelronde-13-op-tv-4-december-2026-788ba3.webp"
+  },
+  "1557496": {
+    "item_id": "6b102ab0457b254c31510510",
+    "slug": "tottenham-fulham-live-gratis-kijken-03-12-2026",
+    "match": "Tottenham - Fulham",
+    "date": "2026-12-03",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "47",
+    "away_id": "36",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/tottenham-fulham-live-gratis-kijken-03-12-2026-e98d89.webp"
+  },
+  "1653395": {
+    "item_id": "6b102ab5d693a830406273fc",
+    "slug": "st-louis-city-los-angeles-live-gratis-kijken-03-12-2026",
+    "match": "St. Louis City - Los Angeles FC",
+    "date": "2026-12-03",
+    "league": "mls",
+    "provider": "Bet365",
+    "home_id": "20787",
+    "away_id": "1616",
+    "tv_sig": "Apple TV|Bet365|False|True",
+    "og": "og/st-louis-city-los-angeles-live-gratis-kijken-03-12-2026-939b87.webp"
   }
 }
