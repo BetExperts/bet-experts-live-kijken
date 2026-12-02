@@ -2575,7 +2575,7 @@
     "date": "2026-12-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "0e9d97a46c2d78309ef0ba394b59fd30",
+    "sig": "c11c898d7de1cc24b23cdf9c26300999",
     "pairs": [
       [
         "1346",
@@ -2717,7 +2717,7 @@
     "date": "2026-12-02",
     "league": "la-liga",
     "hub": true,
-    "sig": "e3f3494bbbade5bd296b14c967bb8234",
+    "sig": "05b1cb353ecff7aa1e84b0fb98352d2d",
     "pairs": [
       [
         "541",
@@ -2741,7 +2741,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "d368fea73051de5b05dd32910121e43d",
+    "sig": "8efef557b0327ad8ef39efb6b15c3483",
     "pairs": [
       [
         "1007",
@@ -2904,7 +2904,7 @@
     "date": "2026-12-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "fd6f9a28496defd0c89ef651f7000ac7",
+    "sig": "aad081535594d12f6502c46e84cfdac0",
     "pairs": [
       [
         "202",
@@ -2963,7 +2963,7 @@
     "date": "2026-12-07",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "f00513eea1dc447789f58774e444a71c",
+    "sig": "829d05915ab21bc5b4914d111086f34a",
     "pairs": [
       [
         "200",
@@ -3027,7 +3027,7 @@
     "date": "2026-12-07",
     "league": "serie-a",
     "hub": true,
-    "sig": "075beceed09396bcd6b1c66bdb15080d",
+    "sig": "4173e3907821b8d40888a3a95d3490bc",
     "pairs": [
       [
         "497",
@@ -3091,7 +3091,7 @@
     "date": "2026-12-06",
     "league": "bundesliga",
     "hub": true,
-    "sig": "e3e6c0d1be3d39e9b91b6b2942cc33d1",
+    "sig": "4d8dc0ffae0b90947d92860390df9124",
     "pairs": [
       [
         "157",
@@ -3150,7 +3150,7 @@
     "date": "2026-12-06",
     "league": "ligue-1",
     "hub": true,
-    "sig": "db92de8677a06eac9de74f737d9978e5",
+    "sig": "e671f0697a0b9899dd030181813e689b",
     "pairs": [
       [
         "85",
@@ -3227,5 +3227,68 @@
     "tv_sig": "Apple TV|Bet365|False|True",
     "og": "og/st-louis-city-los-angeles-live-gratis-kijken-03-12-2026-939b87.webp",
     "og_done": "og/st-louis-city-los-angeles-live-gratis-kijken-03-12-2026-939b87.webp"
+  },
+  "hub:la-liga-speelronde-15-op-tv-4-december-2026": {
+    "item_id": "6b108b5a2bc8c41fa64484b4",
+    "slug": "la-liga-speelronde-15-op-tv-4-december-2026",
+    "match": "La Liga speelronde 15",
+    "date": "2026-12-07",
+    "league": "la-liga",
+    "hub": true,
+    "sig": "924393d577c80f9bd13823edc8405413",
+    "pairs": [
+      [
+        "540",
+        "542",
+        "2026-12-04"
+      ],
+      [
+        "4665",
+        "544",
+        "2026-12-05"
+      ],
+      [
+        "539",
+        "728",
+        "2026-12-05"
+      ],
+      [
+        "533",
+        "548",
+        "2026-12-05"
+      ],
+      [
+        "529",
+        "538",
+        "2026-12-05"
+      ],
+      [
+        "727",
+        "797",
+        "2026-12-06"
+      ],
+      [
+        "531",
+        "541",
+        "2026-12-06"
+      ],
+      [
+        "532",
+        "546",
+        "2026-12-06"
+      ],
+      [
+        "530",
+        "543",
+        "2026-12-06"
+      ],
+      [
+        "535",
+        "536",
+        "2026-12-07"
+      ]
+    ],
+    "ronde": "Regular Season - 15",
+    "og": "og/la-liga-speelronde-15-op-tv-4-december-2026-2dd2fe.webp"
   }
 }
