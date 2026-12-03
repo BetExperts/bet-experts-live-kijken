@@ -2741,7 +2741,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "1b8eff5b4e1f66fe84322fb5560ff116",
+    "sig": "1b693f7644f786c7afca066ff7741a23",
     "pairs": [
       [
         "1007",
@@ -2904,7 +2904,7 @@
     "date": "2026-12-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "0d2cf4fc9d36dbbc36148229b3342860",
+    "sig": "a6abc555d5c7ad1dfb8e47705a99c2d5",
     "pairs": [
       [
         "202",
@@ -2963,7 +2963,7 @@
     "date": "2026-12-07",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "b35fcde369a39bfcb6fec47b5a32a1f5",
+    "sig": "c492e4f9dbb06d094cb75f15e138bf3f",
     "pairs": [
       [
         "200",
@@ -3027,7 +3027,7 @@
     "date": "2026-12-07",
     "league": "serie-a",
     "hub": true,
-    "sig": "d04c8debcbde9189e79d20c2a070090f",
+    "sig": "9111c0a7dca237b8fb43d0ca5cf8a444",
     "pairs": [
       [
         "497",
@@ -3091,7 +3091,7 @@
     "date": "2026-12-06",
     "league": "bundesliga",
     "hub": true,
-    "sig": "df492d87dd307d7496e0cf9d1627de11",
+    "sig": "1219643a3223443057121b5625824b1a",
     "pairs": [
       [
         "157",
@@ -3150,7 +3150,7 @@
     "date": "2026-12-06",
     "league": "ligue-1",
     "hub": true,
-    "sig": "8e95fd62dee3b95939568850e874789b",
+    "sig": "089e50a684fa4fb89a3fd72dbb1adf4e",
     "pairs": [
       [
         "85",
@@ -3235,7 +3235,7 @@
     "date": "2026-12-07",
     "league": "la-liga",
     "hub": true,
-    "sig": "b4a9657e87c4c53676eca827d585ea87",
+    "sig": "4bd29d0a1381872c6ecf51e7a8ea2a15",
     "pairs": [
       [
         "540",
@@ -3291,5 +3291,137 @@
     "ronde": "Regular Season - 15",
     "og": "og/la-liga-speelronde-15-op-tv-4-december-2026-2dd2fe.webp",
     "og_done": "og/la-liga-speelronde-15-op-tv-4-december-2026-2dd2fe.webp"
+  },
+  "1584488": {
+    "item_id": "6b11b179d4d9383960d94639",
+    "slug": "galatasaray-rizespor-live-gratis-kijken-04-12-2026",
+    "match": "Galatasaray - Rizespor",
+    "date": "2026-12-04",
+    "league": "super-lig",
+    "provider": "TOTO",
+    "home_id": "645",
+    "away_id": "1007",
+    "tv_sig": "|TOTO|False|False",
+    "og": "og/galatasaray-rizespor-live-gratis-kijken-04-12-2026-3db529.webp"
+  },
+  "1550218": {
+    "item_id": "6b11b17f79b56153ec60a87a",
+    "slug": "bologna-as-roma-live-gratis-kijken-04-12-2026",
+    "match": "Bologna - AS Roma",
+    "date": "2026-12-04",
+    "league": "serie-a",
+    "provider": "Bet365",
+    "home_id": "500",
+    "away_id": "497",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/bologna-as-roma-live-gratis-kijken-04-12-2026-77d58e.webp"
+  },
+  "1575239": {
+    "item_id": "6b11b185e0b9f9d7dd9b98e4",
+    "slug": "bayern-munchen-paderborn-live-gratis-kijken-04-12-2026",
+    "match": "Bayern München - SC Paderborn 07",
+    "date": "2026-12-04",
+    "league": "bundesliga",
+    "provider": "711",
+    "home_id": "157",
+    "away_id": "185",
+    "tv_sig": "Viaplay|711|False|False",
+    "og": "og/bayern-munchen-paderborn-live-gratis-kijken-04-12-2026-baa7f5.webp"
+  },
+  "1552844": {
+    "item_id": "6b11b1893a19f45fe824af31",
+    "slug": "toulouse-paris-saint-germain-psg-live-gratis-kijken-04-12-2026",
+    "match": "Toulouse - Paris Saint-Germain",
+    "date": "2026-12-04",
+    "league": "ligue-1",
+    "provider": "711",
+    "home_id": "96",
+    "away_id": "85",
+    "tv_sig": "Viaplay|711|False|False",
+    "og": "og/toulouse-paris-saint-germain-psg-live-gratis-kijken-04-12-2026-5f0dcf.webp"
+  },
+  "1575562": {
+    "item_id": "6b11b18d5d5dbc148fd13953",
+    "slug": "sporting-cp-maritimo-live-gratis-kijken-04-12-2026",
+    "match": "Sporting Portugal - Maritimo",
+    "date": "2026-12-04",
+    "league": "primeira-liga",
+    "provider": "Bet365",
+    "home_id": "228",
+    "away_id": "214",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/sporting-cp-maritimo-live-gratis-kijken-04-12-2026-907256.webp"
+  },
+  "1552250": {
+    "item_id": "6b11b1938bb389a2758d9cd0",
+    "slug": "telstar-fc-groningen-live-gratis-kijken-04-12-2026",
+    "match": "Telstar - FC Groningen",
+    "date": "2026-12-04",
+    "league": "eredivisie",
+    "provider": "Bet365",
+    "home_id": "427",
+    "away_id": "202",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/telstar-fc-groningen-live-gratis-kijken-04-12-2026-f0ea53.webp"
+  },
+  "1551913": {
+    "item_id": "6b11b198e8d3b961bae146df",
+    "slug": "vitesse-vvv-venlo-live-gratis-kijken-04-12-2026",
+    "match": "Vitesse - VVV-Venlo",
+    "date": "2026-12-04",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "200",
+    "away_id": "204",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/vitesse-vvv-venlo-live-gratis-kijken-04-12-2026-a7de89.webp"
+  },
+  "1551910": {
+    "item_id": "6b11b19b8c23299375c2211a",
+    "slug": "mvv-fc-dordrecht-live-gratis-kijken-04-12-2026",
+    "match": "MVV Maastricht - FC Dordrecht",
+    "date": "2026-12-04",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "412",
+    "away_id": "409",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/mvv-fc-dordrecht-live-gratis-kijken-04-12-2026-d7ed26.webp"
+  },
+  "1551912": {
+    "item_id": "6b11b19f42e20ffff055dedd",
+    "slug": "rkc-waalwijk-jong-az-live-gratis-kijken-04-12-2026",
+    "match": "RKC Waalwijk - Jong AZ",
+    "date": "2026-12-04",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "417",
+    "away_id": "418",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/rkc-waalwijk-jong-az-live-gratis-kijken-04-12-2026-667d31.webp"
+  },
+  "1551911": {
+    "item_id": "6b11b1a20221c3b2ae6680e8",
+    "slug": "top-oss-almere-city-live-gratis-kijken-04-12-2026",
+    "match": "TOP Oss - Almere City",
+    "date": "2026-12-04",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "423",
+    "away_id": "419",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/top-oss-almere-city-live-gratis-kijken-04-12-2026-6ac7f9.webp"
+  },
+  "1551908": {
+    "item_id": "6b11b1a5758b4b897402e20d",
+    "slug": "helmond-sport-jong-fc-utrecht-live-gratis-kijken-04-12-2026",
+    "match": "Helmond Sport - Jong FC Utrecht",
+    "date": "2026-12-04",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "424",
+    "away_id": "428",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/helmond-sport-jong-fc-utrecht-live-gratis-kijken-04-12-2026-c618f6.webp"
   }
 }
