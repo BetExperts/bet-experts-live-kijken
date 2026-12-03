@@ -2575,7 +2575,7 @@
     "date": "2026-12-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "77f7baa6d82df303b06740b6648c44c3",
+    "sig": "ac3c73f583f7e76805057e4fe5286119",
     "pairs": [
       [
         "1346",
@@ -2717,7 +2717,7 @@
     "date": "2026-12-02",
     "league": "la-liga",
     "hub": true,
-    "sig": "7c20adf840f439ba48b228dcb8c181b3",
+    "sig": "4ded3964508f5aeb6ebcfc563550fb20",
     "pairs": [
       [
         "541",
@@ -2741,7 +2741,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "1b693f7644f786c7afca066ff7741a23",
+    "sig": "ea435808d7c341ad7e06eb4cdebfe1b5",
     "pairs": [
       [
         "1007",
@@ -2904,7 +2904,7 @@
     "date": "2026-12-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "a6abc555d5c7ad1dfb8e47705a99c2d5",
+    "sig": "94dcd271fc4e1f9a25f48d07737756e6",
     "pairs": [
       [
         "202",
@@ -2963,7 +2963,7 @@
     "date": "2026-12-07",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "c492e4f9dbb06d094cb75f15e138bf3f",
+    "sig": "e7baa094dfb462d5306c79bb2e70666a",
     "pairs": [
       [
         "200",
@@ -3027,7 +3027,7 @@
     "date": "2026-12-07",
     "league": "serie-a",
     "hub": true,
-    "sig": "9111c0a7dca237b8fb43d0ca5cf8a444",
+    "sig": "459df547f2948958a7397332dc3bc8ac",
     "pairs": [
       [
         "497",
@@ -3091,7 +3091,7 @@
     "date": "2026-12-06",
     "league": "bundesliga",
     "hub": true,
-    "sig": "1219643a3223443057121b5625824b1a",
+    "sig": "b6da80f8d8cf0e351d971ac78cdb2ef0",
     "pairs": [
       [
         "157",
@@ -3150,7 +3150,7 @@
     "date": "2026-12-06",
     "league": "ligue-1",
     "hub": true,
-    "sig": "089e50a684fa4fb89a3fd72dbb1adf4e",
+    "sig": "23618fbff988ca787a6b1881f76831bc",
     "pairs": [
       [
         "85",
@@ -3235,7 +3235,7 @@
     "date": "2026-12-07",
     "league": "la-liga",
     "hub": true,
-    "sig": "4bd29d0a1381872c6ecf51e7a8ea2a15",
+    "sig": "d6649234b483396c43ba504c536a806f",
     "pairs": [
       [
         "540",
