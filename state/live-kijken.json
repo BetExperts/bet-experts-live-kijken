@@ -2575,7 +2575,7 @@
     "date": "2026-12-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "ac3c73f583f7e76805057e4fe5286119",
+    "sig": "b1710fcc3226f7db78f660913dfde245",
     "pairs": [
       [
         "1346",
@@ -2741,7 +2741,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "ea435808d7c341ad7e06eb4cdebfe1b5",
+    "sig": "b3dded0af50774e91d6a841500f1bfa0",
     "pairs": [
       [
         "1007",
@@ -2904,7 +2904,7 @@
     "date": "2026-12-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "94dcd271fc4e1f9a25f48d07737756e6",
+    "sig": "8d2a938e07da1b2b218eb0b3bfb7e078",
     "pairs": [
       [
         "202",
@@ -2963,7 +2963,7 @@
     "date": "2026-12-07",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "e7baa094dfb462d5306c79bb2e70666a",
+    "sig": "ba3880c2d4871065fd8ecbb49a803013",
     "pairs": [
       [
         "200",
@@ -3027,7 +3027,7 @@
     "date": "2026-12-07",
     "league": "serie-a",
     "hub": true,
-    "sig": "459df547f2948958a7397332dc3bc8ac",
+    "sig": "d6a6059fc6f0c1ef3286ab98dcf9c830",
     "pairs": [
       [
         "497",
@@ -3091,7 +3091,7 @@
     "date": "2026-12-06",
     "league": "bundesliga",
     "hub": true,
-    "sig": "b6da80f8d8cf0e351d971ac78cdb2ef0",
+    "sig": "c7d17c565554f10182190f1d0d9120b7",
     "pairs": [
       [
         "157",
@@ -3150,7 +3150,7 @@
     "date": "2026-12-06",
     "league": "ligue-1",
     "hub": true,
-    "sig": "23618fbff988ca787a6b1881f76831bc",
+    "sig": "7ed2b02a0923d59987d1a6bf965468c0",
     "pairs": [
       [
         "85",
@@ -3235,7 +3235,7 @@
     "date": "2026-12-07",
     "league": "la-liga",
     "hub": true,
-    "sig": "d6649234b483396c43ba504c536a806f",
+    "sig": "416861ae87f661d6098e795484d954ac",
     "pairs": [
       [
         "540",
@@ -3434,5 +3434,68 @@
     "tv_sig": "ESPN|Bet365|False|True",
     "og": "og/helmond-sport-jong-fc-utrecht-live-gratis-kijken-04-12-2026-c618f6.webp",
     "og_done": "og/helmond-sport-jong-fc-utrecht-live-gratis-kijken-04-12-2026-c618f6.webp"
+  },
+  "hub:premier-league-speelronde-14-op-tv-5-december-2026": {
+    "item_id": "6b11f9d94da05a6c6ef902e5",
+    "slug": "premier-league-speelronde-14-op-tv-5-december-2026",
+    "match": "Premier League speelronde 14",
+    "date": "2026-12-06",
+    "league": "premier-league",
+    "hub": true,
+    "sig": "edcac97cd2b7d549bc696ce088dbb252",
+    "pairs": [
+      [
+        "40",
+        "49",
+        "2026-12-05"
+      ],
+      [
+        "1346",
+        "33",
+        "2026-12-05"
+      ],
+      [
+        "35",
+        "64",
+        "2026-12-05"
+      ],
+      [
+        "57",
+        "63",
+        "2026-12-05"
+      ],
+      [
+        "52",
+        "66",
+        "2026-12-05"
+      ],
+      [
+        "51",
+        "65",
+        "2026-12-05"
+      ],
+      [
+        "50",
+        "55",
+        "2026-12-05"
+      ],
+      [
+        "34",
+        "746",
+        "2026-12-06"
+      ],
+      [
+        "36",
+        "45",
+        "2026-12-06"
+      ],
+      [
+        "42",
+        "47",
+        "2026-12-06"
+      ]
+    ],
+    "ronde": "Regular Season - 14",
+    "og": "og/premier-league-speelronde-14-op-tv-5-december-2026-edc2c4.webp"
   }
 }
