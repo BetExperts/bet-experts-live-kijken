@@ -2741,7 +2741,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "a57a918e08234204e73c8f2ff9429d51",
+    "sig": "375af2c1e116ea6abc867a1aa371b491",
     "pairs": [
       [
         "1007",
@@ -2904,7 +2904,7 @@
     "date": "2026-12-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "909d3059e586a171097654216ab0a4b1",
+    "sig": "c73670c9e32c86ad87584a7e876b0beb",
     "pairs": [
       [
         "202",
@@ -2963,7 +2963,7 @@
     "date": "2026-12-07",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "a76f06f88353a984e6569001e0460993",
+    "sig": "5441ea9ae285f3e72e2853acda70ebd5",
     "pairs": [
       [
         "419",
@@ -3027,7 +3027,7 @@
     "date": "2026-12-07",
     "league": "serie-a",
     "hub": true,
-    "sig": "5bcbf78166857cb02b12e3042d37711e",
+    "sig": "0605ad7c6bcbe533b198066cc329c9d2",
     "pairs": [
       [
         "497",
@@ -3091,7 +3091,7 @@
     "date": "2026-12-06",
     "league": "bundesliga",
     "hub": true,
-    "sig": "8052e9c94a891a91ae6f00f9c7f7745b",
+    "sig": "3ad6255111ac89980b936dfe47398323",
     "pairs": [
       [
         "157",
@@ -3150,7 +3150,7 @@
     "date": "2026-12-06",
     "league": "ligue-1",
     "hub": true,
-    "sig": "80655f7674fd63a6e4e2d3ed1500b8ee",
+    "sig": "c4d06e519a1237186ef329878323335b",
     "pairs": [
       [
         "85",
@@ -3235,7 +3235,7 @@
     "date": "2026-12-07",
     "league": "la-liga",
     "hub": true,
-    "sig": "82fd1c0915fe381a83206efaf084d927",
+    "sig": "cb3d07a677dc245065714727e1742a27",
     "pairs": [
       [
         "540",
@@ -3442,7 +3442,7 @@
     "date": "2026-12-06",
     "league": "premier-league",
     "hub": true,
-    "sig": "13adb44ce571a02ff93ba6cef188bdc2",
+    "sig": "054492245603a4bb50351125eac49052",
     "pairs": [
       [
         "40",
@@ -3455,13 +3455,13 @@
         "2026-12-05"
       ],
       [
-        "52",
-        "66",
+        "57",
+        "63",
         "2026-12-05"
       ],
       [
-        "57",
-        "63",
+        "52",
+        "66",
         "2026-12-05"
       ],
       [
