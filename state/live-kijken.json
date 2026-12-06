@@ -4250,7 +4250,8 @@
     "home_id": "1004",
     "away_id": "994",
     "tv_sig": "|TOTO|False|False",
-    "og": "og/kasimpasa-goztepe-live-gratis-kijken-07-12-2026-fab90e.webp"
+    "og": "og/kasimpasa-goztepe-live-gratis-kijken-07-12-2026-fab90e.webp",
+    "og_done": "og/kasimpasa-goztepe-live-gratis-kijken-07-12-2026-fab90e.webp"
   },
   "1570481": {
     "item_id": "6b15edf53e7ca9e06f7b6295",
@@ -4262,7 +4263,8 @@
     "home_id": "536",
     "away_id": "535",
     "tv_sig": "Ziggo Sport|TOTO|False|False",
-    "og": "og/sevilla-malaga-live-gratis-kijken-07-12-2026-4101bf.webp"
+    "og": "og/sevilla-malaga-live-gratis-kijken-07-12-2026-4101bf.webp",
+    "og_done": "og/sevilla-malaga-live-gratis-kijken-07-12-2026-4101bf.webp"
   },
   "1550219": {
     "item_id": "6b15edf9a0dbec1120a02930",
@@ -4274,7 +4276,8 @@
     "home_id": "502",
     "away_id": "490",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/fiorentina-cagliari-live-gratis-kijken-07-12-2026-9caa0b.webp"
+    "og": "og/fiorentina-cagliari-live-gratis-kijken-07-12-2026-9caa0b.webp",
+    "og_done": "og/fiorentina-cagliari-live-gratis-kijken-07-12-2026-9caa0b.webp"
   },
   "1551916": {
     "item_id": "6b15edff93d37fd59d1f0fa1",
@@ -4286,6 +4289,7 @@
     "home_id": "411",
     "away_id": "199",
     "tv_sig": "ESPN|Bet365|False|True",
-    "og": "og/jong-psv-de-graafschap-live-gratis-kijken-07-12-2026-6c8d12.webp"
+    "og": "og/jong-psv-de-graafschap-live-gratis-kijken-07-12-2026-6c8d12.webp",
+    "og_done": "og/jong-psv-de-graafschap-live-gratis-kijken-07-12-2026-6c8d12.webp"
   }
 }
