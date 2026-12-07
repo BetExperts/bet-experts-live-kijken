@@ -4406,7 +4406,8 @@
     "home_id": "759",
     "away_id": "209",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/viking-feyenoord-live-gratis-kijken-08-12-2026-450122.webp"
+    "og": "og/viking-feyenoord-live-gratis-kijken-08-12-2026-450122.webp",
+    "og_done": "og/viking-feyenoord-live-gratis-kijken-08-12-2026-450122.webp"
   },
   "1635696": {
     "item_id": "6b16f7eabf769b55f5246366",
@@ -4418,7 +4419,8 @@
     "home_id": "33",
     "away_id": "173",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/manchester-united-rb-leipzig-live-gratis-kijken-08-12-2026-e98907.webp"
+    "og": "og/manchester-united-rb-leipzig-live-gratis-kijken-08-12-2026-e98907.webp",
+    "og_done": "og/manchester-united-rb-leipzig-live-gratis-kijken-08-12-2026-e98907.webp"
   },
   "1635618": {
     "item_id": "6b16f7ed558940225407ee7a",
@@ -4430,7 +4432,8 @@
     "home_id": "66",
     "away_id": "85",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/aston-villa-paris-saint-germain-psg-live-gratis-kijken-08-12-2026-171df2.webp"
+    "og": "og/aston-villa-paris-saint-germain-psg-live-gratis-kijken-08-12-2026-171df2.webp",
+    "og_done": "og/aston-villa-paris-saint-germain-psg-live-gratis-kijken-08-12-2026-171df2.webp"
   },
   "1635633": {
     "item_id": "6b16f7f067a6633359070b54",
@@ -4442,7 +4445,8 @@
     "home_id": "157",
     "away_id": "560",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/bayern-munchen-slavia-praha-live-gratis-kijken-08-12-2026-d1eb71.webp"
+    "og": "og/bayern-munchen-slavia-praha-live-gratis-kijken-08-12-2026-d1eb71.webp",
+    "og_done": "og/bayern-munchen-slavia-praha-live-gratis-kijken-08-12-2026-d1eb71.webp"
   },
   "1635699": {
     "item_id": "6b16f7f327865633fd41d200",
@@ -4454,7 +4458,8 @@
     "home_id": "492",
     "away_id": "569",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/napoli-club-brugge-live-gratis-kijken-08-12-2026-682318.webp"
+    "og": "og/napoli-club-brugge-live-gratis-kijken-08-12-2026-682318.webp",
+    "og_done": "og/napoli-club-brugge-live-gratis-kijken-08-12-2026-682318.webp"
   },
   "1635615": {
     "item_id": "6b16f7f71142e926603e245b",
@@ -4466,7 +4471,8 @@
     "home_id": "497",
     "away_id": "228",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/as-roma-sporting-cp-live-gratis-kijken-08-12-2026-3ec19b.webp"
+    "og": "og/as-roma-sporting-cp-live-gratis-kijken-08-12-2026-3ec19b.webp",
+    "og_done": "og/as-roma-sporting-cp-live-gratis-kijken-08-12-2026-3ec19b.webp"
   },
   "1635626": {
     "item_id": "6b16f7faacaf97085804f287",
@@ -4478,7 +4484,8 @@
     "home_id": "529",
     "away_id": "50",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/fc-barcelona-manchester-city-live-gratis-kijken-08-12-2026-eaa368.webp"
+    "og": "og/fc-barcelona-manchester-city-live-gratis-kijken-08-12-2026-eaa368.webp",
+    "og_done": "og/fc-barcelona-manchester-city-live-gratis-kijken-08-12-2026-eaa368.webp"
   },
   "1635608": {
     "item_id": "6b16f7fd187b3faf2291af0d",
@@ -4490,7 +4497,8 @@
     "home_id": "575",
     "away_id": "645",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/aek-athene-galatasaray-live-gratis-kijken-08-12-2026-19862b.webp"
+    "og": "og/aek-athene-galatasaray-live-gratis-kijken-08-12-2026-19862b.webp",
+    "og_done": "og/aek-athene-galatasaray-live-gratis-kijken-08-12-2026-19862b.webp"
   },
   "hub:europa-league-speelronde-6-op-tv-10-december-2026": {
     "item_id": "6b16f832cd3b20038bb39b02",
@@ -4593,6 +4601,7 @@
       ]
     ],
     "ronde": "League Stage - 6",
-    "og": "og/europa-league-speelronde-6-op-tv-10-december-2026-238906.webp"
+    "og": "og/europa-league-speelronde-6-op-tv-10-december-2026-238906.webp",
+    "og_done": "og/europa-league-speelronde-6-op-tv-10-december-2026-238906.webp"
   }
 }
