@@ -1037,7 +1037,7 @@
     "date": "2026-12-08",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "8a5f48d997550a013aeec8a74b6200af",
+    "sig": "ecefcec292bc21a1f38ffe25a780c276",
     "pairs": [
       [
         "411",
@@ -1070,8 +1070,8 @@
         "2026-11-29"
       ],
       [
-        "200",
-        "409",
+        "419",
+        "428",
         "2026-12-07"
       ],
       [
@@ -1080,8 +1080,8 @@
         "2026-12-07"
       ],
       [
-        "419",
-        "428",
+        "200",
+        "409",
         "2026-12-07"
       ],
       [
@@ -2741,7 +2741,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "8829d6ab70a92a782b77c2041e1d87e0",
+    "sig": "b4c8d5af928bb41cf754f5cc634289d3",
     "pairs": [
       [
         "1007",
@@ -2904,7 +2904,7 @@
     "date": "2026-12-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "d7803499ca55b5a44028d5403d2188d9",
+    "sig": "7498e456f8067c45120d98a41662afda",
     "pairs": [
       [
         "202",
@@ -2963,7 +2963,7 @@
     "date": "2026-12-07",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "1dd43c330913b111ab10a6eb35195319",
+    "sig": "48343d9ee95113d4895f6a5471ca00c9",
     "pairs": [
       [
         "419",
@@ -3027,7 +3027,7 @@
     "date": "2026-12-07",
     "league": "serie-a",
     "hub": true,
-    "sig": "78e0b59f5eb129cf9df10c3a14b5604c",
+    "sig": "fd717f2c2dc4d2bbaf57b4b3e6d660b5",
     "pairs": [
       [
         "497",
@@ -3091,7 +3091,7 @@
     "date": "2026-12-06",
     "league": "bundesliga",
     "hub": true,
-    "sig": "84fdf05be0ecee7cbd3338ccb7930e6e",
+    "sig": "75cd19efd20bbcd4ce938e31c2c0be48",
     "pairs": [
       [
         "157",
@@ -3150,7 +3150,7 @@
     "date": "2026-12-06",
     "league": "ligue-1",
     "hub": true,
-    "sig": "41e67e0180a1291ac26be36968f2fc25",
+    "sig": "8b7902ccdecfaaf48b7445fa58a8334d",
     "pairs": [
       [
         "85",
@@ -3235,7 +3235,7 @@
     "date": "2026-12-07",
     "league": "la-liga",
     "hub": true,
-    "sig": "d257ad1fc199259ab3e1d872a69aa0fb",
+    "sig": "1531122d02ab08b4ef8d21b2632c35fd",
     "pairs": [
       [
         "540",
@@ -3442,7 +3442,7 @@
     "date": "2026-12-06",
     "league": "premier-league",
     "hub": true,
-    "sig": "e07a482f8e2803ebb1215792c71b5f15",
+    "sig": "72b315212910116273a999f17700d4ed",
     "pairs": [
       [
         "40",
@@ -3818,7 +3818,7 @@
     "date": "2026-12-09",
     "league": "champions-league",
     "hub": true,
-    "sig": "78232d1559f8ee30c10f1c07da4fc636",
+    "sig": "e3a329207f07422f5ca9fa8c8aca13d9",
     "pairs": [
       [
         "13976",
@@ -4299,7 +4299,7 @@
     "date": "2026-12-10",
     "league": "conference-league",
     "hub": true,
-    "sig": "235abe3d61839a23382cde5ad519d228",
+    "sig": "43858e2bd51a6d150a707875e88db692",
     "pairs": [
       [
         "632",
@@ -4507,7 +4507,7 @@
     "date": "2026-12-10",
     "league": "europa-league",
     "hub": true,
-    "sig": "47d2c471b2dab396ce28cec4d9a39eb7",
+    "sig": "6172e9f455619b27ba88442c8a0186f3",
     "pairs": [
       [
         "538",
@@ -4603,5 +4603,23 @@
     "ronde": "League Stage - 6",
     "og": "og/europa-league-speelronde-6-op-tv-10-december-2026-238906.webp",
     "og_done": "og/europa-league-speelronde-6-op-tv-10-december-2026-238906.webp"
+  },
+  "hub:la-liga-speelronde-8-op-tv-9-december-2026": {
+    "item_id": "6b171fc97dd715b40defcaa2",
+    "slug": "la-liga-speelronde-8-op-tv-9-december-2026",
+    "match": "La Liga speelronde 8",
+    "date": "2026-12-09",
+    "league": "la-liga",
+    "hub": true,
+    "sig": "393d04973e53f90148e4f50f11be578c",
+    "pairs": [
+      [
+        "531",
+        "728",
+        "2026-12-09"
+      ]
+    ],
+    "ronde": "Regular Season - 8",
+    "og": "og/la-liga-speelronde-8-op-tv-9-december-2026-c52e5d.webp"
   }
 }
