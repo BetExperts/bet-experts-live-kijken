@@ -1037,7 +1037,7 @@
     "date": "2026-12-08",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "7160127366436918622b7346dba1f8d1",
+    "sig": "8a5f48d997550a013aeec8a74b6200af",
     "pairs": [
       [
         "411",
@@ -2741,7 +2741,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "34290da0d19ca4c31f9c7a51b170362b",
+    "sig": "ad01ad6f35f6e555bbd3a0c176c86914",
     "pairs": [
       [
         "1007",
@@ -2904,7 +2904,7 @@
     "date": "2026-12-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "f9f992cc6d76b01fe3c597b215ecc81c",
+    "sig": "8aa6b60e93bb3c4278ae933b060d3601",
     "pairs": [
       [
         "202",
@@ -2963,7 +2963,7 @@
     "date": "2026-12-07",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "7cd2a4dc4a2564545710bbbc7bb34d49",
+    "sig": "7d9f17abfb405eee428cec715dda82de",
     "pairs": [
       [
         "419",
@@ -3027,7 +3027,7 @@
     "date": "2026-12-07",
     "league": "serie-a",
     "hub": true,
-    "sig": "a05d6cb946af83785f912bc39a91e56c",
+    "sig": "bef2f570d39d4292a93091ad7575e425",
     "pairs": [
       [
         "497",
@@ -3091,7 +3091,7 @@
     "date": "2026-12-06",
     "league": "bundesliga",
     "hub": true,
-    "sig": "39d26caa5262782e6b4b7e7e1199b29f",
+    "sig": "33409178fb2e1748eaffb785c30399c4",
     "pairs": [
       [
         "157",
@@ -3150,7 +3150,7 @@
     "date": "2026-12-06",
     "league": "ligue-1",
     "hub": true,
-    "sig": "bbe448505792c0e99e93dd6ade09252e",
+    "sig": "41e67e0180a1291ac26be36968f2fc25",
     "pairs": [
       [
         "85",
@@ -3235,7 +3235,7 @@
     "date": "2026-12-07",
     "league": "la-liga",
     "hub": true,
-    "sig": "14a34495abeb37236021a32efd6c1521",
+    "sig": "a444c626858de556721b7ad29f5db5f1",
     "pairs": [
       [
         "540",
@@ -3442,7 +3442,7 @@
     "date": "2026-12-06",
     "league": "premier-league",
     "hub": true,
-    "sig": "e21bb7b1beb4a771b7991ae15eaeed3a",
+    "sig": "a63f4f6dbae9576346a690261b77fd6f",
     "pairs": [
       [
         "40",
@@ -3818,7 +3818,7 @@
     "date": "2026-12-09",
     "league": "champions-league",
     "hub": true,
-    "sig": "24fa36e615280e9c9598ddd18b9ca540",
+    "sig": "379f149ad8bf02e3a21422b7909f70e0",
     "pairs": [
       [
         "13976",
@@ -4299,7 +4299,7 @@
     "date": "2026-12-10",
     "league": "conference-league",
     "hub": true,
-    "sig": "051069df724467c1d2f88d5b9a5dab1c",
+    "sig": "4227944003abd87b47edbaf5ce1d32b6",
     "pairs": [
       [
         "632",
@@ -4395,5 +4395,204 @@
     "ronde": "League Stage - 5",
     "og": "og/conference-league-speelronde-5-op-tv-10-december-2026-041ad8.webp",
     "og_done": "og/conference-league-speelronde-5-op-tv-10-december-2026-041ad8.webp"
+  },
+  "1635744": {
+    "item_id": "6b16f7e4bf769b55f5246166",
+    "slug": "viking-feyenoord-live-gratis-kijken-08-12-2026",
+    "match": "Viking - Feyenoord",
+    "date": "2026-12-08",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "759",
+    "away_id": "209",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/viking-feyenoord-live-gratis-kijken-08-12-2026-450122.webp"
+  },
+  "1635696": {
+    "item_id": "6b16f7eabf769b55f5246366",
+    "slug": "manchester-united-rb-leipzig-live-gratis-kijken-08-12-2026",
+    "match": "Manchester United - RB Leipzig",
+    "date": "2026-12-08",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "33",
+    "away_id": "173",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/manchester-united-rb-leipzig-live-gratis-kijken-08-12-2026-e98907.webp"
+  },
+  "1635618": {
+    "item_id": "6b16f7ed558940225407ee7a",
+    "slug": "aston-villa-paris-saint-germain-psg-live-gratis-kijken-08-12-2026",
+    "match": "Aston Villa - Paris Saint-Germain",
+    "date": "2026-12-08",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "66",
+    "away_id": "85",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/aston-villa-paris-saint-germain-psg-live-gratis-kijken-08-12-2026-171df2.webp"
+  },
+  "1635633": {
+    "item_id": "6b16f7f067a6633359070b54",
+    "slug": "bayern-munchen-slavia-praha-live-gratis-kijken-08-12-2026",
+    "match": "Bayern München - Slavia Praha",
+    "date": "2026-12-08",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "157",
+    "away_id": "560",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/bayern-munchen-slavia-praha-live-gratis-kijken-08-12-2026-d1eb71.webp"
+  },
+  "1635699": {
+    "item_id": "6b16f7f327865633fd41d200",
+    "slug": "napoli-club-brugge-live-gratis-kijken-08-12-2026",
+    "match": "Napoli - Club Brugge",
+    "date": "2026-12-08",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "492",
+    "away_id": "569",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/napoli-club-brugge-live-gratis-kijken-08-12-2026-682318.webp"
+  },
+  "1635615": {
+    "item_id": "6b16f7f71142e926603e245b",
+    "slug": "as-roma-sporting-cp-live-gratis-kijken-08-12-2026",
+    "match": "AS Roma - Sporting Portugal",
+    "date": "2026-12-08",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "497",
+    "away_id": "228",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/as-roma-sporting-cp-live-gratis-kijken-08-12-2026-3ec19b.webp"
+  },
+  "1635626": {
+    "item_id": "6b16f7faacaf97085804f287",
+    "slug": "fc-barcelona-manchester-city-live-gratis-kijken-08-12-2026",
+    "match": "Barcelona - Manchester City",
+    "date": "2026-12-08",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "529",
+    "away_id": "50",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/fc-barcelona-manchester-city-live-gratis-kijken-08-12-2026-eaa368.webp"
+  },
+  "1635608": {
+    "item_id": "6b16f7fd187b3faf2291af0d",
+    "slug": "aek-athene-galatasaray-live-gratis-kijken-08-12-2026",
+    "match": "AEK Athens FC - Galatasaray",
+    "date": "2026-12-08",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "575",
+    "away_id": "645",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/aek-athene-galatasaray-live-gratis-kijken-08-12-2026-19862b.webp"
+  },
+  "hub:europa-league-speelronde-6-op-tv-10-december-2026": {
+    "item_id": "6b16f832cd3b20038bb39b02",
+    "slug": "europa-league-speelronde-6-op-tv-10-december-2026",
+    "match": "Europa League speelronde 6",
+    "date": "2026-12-10",
+    "league": "europa-league",
+    "hub": true,
+    "sig": "8e767f1f2efb10df82b61f8325573c62",
+    "pairs": [
+      [
+        "538",
+        "81",
+        "2026-12-10"
+      ],
+      [
+        "620",
+        "94",
+        "2026-12-10"
+      ],
+      [
+        "201",
+        "637",
+        "2026-12-10"
+      ],
+      [
+        "336",
+        "52",
+        "2026-12-10"
+      ],
+      [
+        "167",
+        "554",
+        "2026-12-10"
+      ],
+      [
+        "496",
+        "563",
+        "2026-12-10"
+      ],
+      [
+        "247",
+        "3402",
+        "2026-12-10"
+      ],
+      [
+        "3683",
+        "413",
+        "2026-12-10"
+      ],
+      [
+        "4360",
+        "553",
+        "2026-12-10"
+      ],
+      [
+        "35",
+        "567",
+        "2026-12-10"
+      ],
+      [
+        "1393",
+        "80",
+        "2026-12-10"
+      ],
+      [
+        "168",
+        "549",
+        "2026-12-10"
+      ],
+      [
+        "1124",
+        "211",
+        "2026-12-10"
+      ],
+      [
+        "347",
+        "651",
+        "2026-12-10"
+      ],
+      [
+        "489",
+        "746",
+        "2026-12-10"
+      ],
+      [
+        "4799",
+        "548",
+        "2026-12-10"
+      ],
+      [
+        "571",
+        "628",
+        "2026-12-10"
+      ],
+      [
+        "321",
+        "646",
+        "2026-12-10"
+      ]
+    ],
+    "ronde": "League Stage - 6",
+    "og": "og/europa-league-speelronde-6-op-tv-10-december-2026-238906.webp"
   }
 }
