@@ -1727,7 +1727,8 @@
       ]
     ],
     "ronde": "Regular Season - 15",
-    "og": "og/serie-a-speelronde-15-op-tv-11-december-2026-bd4dc0.webp"
+    "og": "og/serie-a-speelronde-15-op-tv-11-december-2026-bd4dc0.webp",
+    "og_done": "og/serie-a-speelronde-15-op-tv-11-december-2026-bd4dc0.webp"
   },
   "hub:ligue-1-speelronde-14-op-tv-11-december-2026": {
     "item_id": "6b187d0ac92c9fff45bbb2ce",
@@ -1785,7 +1786,8 @@
       ]
     ],
     "ronde": "Regular Season - 14",
-    "og": "og/ligue-1-speelronde-14-op-tv-11-december-2026-00a2c2.webp"
+    "og": "og/ligue-1-speelronde-14-op-tv-11-december-2026-00a2c2.webp",
+    "og_done": "og/ligue-1-speelronde-14-op-tv-11-december-2026-00a2c2.webp"
   },
   "hub:jupiler-pro-league-speelronde-14-op-tv-11-december-2026": {
     "item_id": "6b187d0ed91cd04c9ff22cf4",
@@ -1843,6 +1845,7 @@
       ]
     ],
     "ronde": "Regular Season - 14",
-    "og": "og/jupiler-pro-league-speelronde-14-op-tv-11-december-2026-4af390.webp"
+    "og": "og/jupiler-pro-league-speelronde-14-op-tv-11-december-2026-4af390.webp",
+    "og_done": "og/jupiler-pro-league-speelronde-14-op-tv-11-december-2026-4af390.webp"
   }
 }
