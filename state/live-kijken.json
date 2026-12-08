@@ -6,7 +6,7 @@
     "date": "2026-12-08",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "abbb6784fb0caebcd15bcd94001b6ae0",
+    "sig": "4bbe522995c7d8dbba8b64cc2bb81f37",
     "pairs": [
       [
         "411",
@@ -44,13 +44,13 @@
         "2026-12-07"
       ],
       [
-        "418",
-        "423",
+        "200",
+        "409",
         "2026-12-07"
       ],
       [
-        "200",
-        "409",
+        "418",
+        "423",
         "2026-12-07"
       ],
       [
@@ -96,7 +96,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "989d38599a7b627f6c6ab11a912a228b",
+    "sig": "24297111637a6f4c333e18bbbe192796",
     "pairs": [
       [
         "1007",
@@ -214,21 +214,11 @@
     "date": "2026-12-07",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "67134e37d7f81784381817cdec1d13cf",
+    "sig": "f9d4e3aa3ee5d804ada91d006f1527a5",
     "pairs": [
-      [
-        "419",
-        "423",
-        "2026-12-04"
-      ],
       [
         "409",
         "412",
-        "2026-12-04"
-      ],
-      [
-        "424",
-        "428",
         "2026-12-04"
       ],
       [
@@ -242,13 +232,23 @@
         "2026-12-04"
       ],
       [
-        "206",
-        "208",
-        "2026-12-06"
+        "424",
+        "428",
+        "2026-12-04"
+      ],
+      [
+        "419",
+        "423",
+        "2026-12-04"
       ],
       [
         "414",
         "422",
+        "2026-12-06"
+      ],
+      [
+        "206",
+        "208",
         "2026-12-06"
       ],
       [
@@ -278,7 +278,7 @@
     "date": "2026-12-07",
     "league": "serie-a",
     "hub": true,
-    "sig": "34a558fb5862caaea4dc6bc7652d425f",
+    "sig": "2a77df3c4bb5d8c488371fb29970c9db",
     "pairs": [
       [
         "497",
@@ -460,7 +460,7 @@
     "date": "2026-12-07",
     "league": "la-liga",
     "hub": true,
-    "sig": "774dc4d4dce1873bab8034cbd6e10a57",
+    "sig": "eea4b8ba60cfa0583cd9889cfb9488c7",
     "pairs": [
       [
         "540",
@@ -588,7 +588,7 @@
     "date": "2026-12-09",
     "league": "champions-league",
     "hub": true,
-    "sig": "fd00a6564deae2c449ecca568ec4aa2e",
+    "sig": "c0a397c3b77df0186e3d4d01751d7e0a",
     "pairs": [
       [
         "13976",
@@ -1069,7 +1069,7 @@
     "date": "2026-12-10",
     "league": "conference-league",
     "hub": true,
-    "sig": "96b07a505881cbbdaaf60273d5da1fee",
+    "sig": "4fae3e63bfe827f76f211750239a6fe8",
     "pairs": [
       [
         "632",
@@ -1277,7 +1277,7 @@
     "date": "2026-12-10",
     "league": "europa-league",
     "hub": true,
-    "sig": "7e4ee631509cfcc155b8a7940853296b",
+    "sig": "78aee25a8aee1635ad28b30a88650064",
     "pairs": [
       [
         "538",
@@ -1381,7 +1381,7 @@
     "date": "2026-12-09",
     "league": "la-liga",
     "hub": true,
-    "sig": "09bfeb3d7871b168f4fc9ae463c2ac32",
+    "sig": "637749a21d5af92d03b0f380956d8d13",
     "pairs": [
       [
         "531",
@@ -1392,5 +1392,135 @@
     "ronde": "Regular Season - 8",
     "og": "og/la-liga-speelronde-8-op-tv-9-december-2026-c52e5d.webp",
     "og_done": "og/la-liga-speelronde-8-op-tv-9-december-2026-c52e5d.webp"
+  },
+  "1570410": {
+    "item_id": "6b184925dc94162c5fc015c9",
+    "slug": "rayo-vallecano-athletic-bilbao-live-gratis-kijken-09-12-2026",
+    "match": "Rayo Vallecano - Athletic Club",
+    "date": "2026-12-09",
+    "league": "la-liga",
+    "provider": "TOTO",
+    "home_id": "728",
+    "away_id": "531",
+    "tv_sig": "Ziggo Sport|TOTO|False|False",
+    "og": "og/rayo-vallecano-athletic-bilbao-live-gratis-kijken-09-12-2026-0d6073.webp"
+  },
+  "1635687": {
+    "item_id": "6b18493725fe9c04b91b5480",
+    "slug": "liverpool-fc-porto-live-gratis-kijken-09-12-2026",
+    "match": "Liverpool - FC Porto",
+    "date": "2026-12-09",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "40",
+    "away_id": "212",
+    "tv_sig": "Ziggo Sport 3|Bet365|False|True",
+    "og": "og/liverpool-fc-porto-live-gratis-kijken-09-12-2026-e3684d.webp"
+  },
+  "1635610": {
+    "item_id": "6b18493b090fc6b88b7e5dbe",
+    "slug": "arsenal-real-madrid-live-gratis-kijken-09-12-2026",
+    "match": "Arsenal - Real Madrid",
+    "date": "2026-12-09",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "42",
+    "away_id": "541",
+    "tv_sig": "Ziggo Sport 2|Bet365|False|True",
+    "og": "og/arsenal-real-madrid-live-gratis-kijken-09-12-2026-744e4c.webp"
+  },
+  "1635650": {
+    "item_id": "6b18493fc0697cab0cd87f31",
+    "slug": "borussia-dortmund-inter-live-gratis-kijken-09-12-2026",
+    "match": "Borussia Dortmund - Inter",
+    "date": "2026-12-09",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "165",
+    "away_id": "505",
+    "tv_sig": "Ziggo Sport 5|Bet365|False|True",
+    "og": "og/borussia-dortmund-inter-live-gratis-kijken-09-12-2026-649249.webp"
+  },
+  "1635706": {
+    "item_id": "6b1849433a832d181bca4c50",
+    "slug": "psv-atletico-madrid-live-gratis-kijken-09-12-2026",
+    "match": "PSV - Atlético Madrid",
+    "date": "2026-12-09",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "197",
+    "away_id": "530",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/psv-atletico-madrid-live-gratis-kijken-09-12-2026-84036d.webp"
+  },
+  "1635676": {
+    "item_id": "6b184946dde125a0fa80cb96",
+    "slug": "lask-linz-fenerbahce-live-gratis-kijken-09-12-2026",
+    "match": "LASK - Fenerbahçe",
+    "date": "2026-12-09",
+    "league": "champions-league",
+    "provider": "Bet365",
+    "home_id": "1026",
+    "away_id": "611",
+    "tv_sig": "Ziggo Sport 6|Bet365|False|True",
+    "og": "og/lask-linz-fenerbahce-live-gratis-kijken-09-12-2026-81a65b.webp"
+  },
+  "hub:super-lig-speelronde-15-op-tv-11-december-2026": {
+    "item_id": "6b18497ba22b5f82306d1da5",
+    "slug": "super-lig-speelronde-15-op-tv-11-december-2026",
+    "match": "Süper Lig speelronde 15",
+    "date": "2026-12-14",
+    "league": "super-lig",
+    "hub": true,
+    "sig": "d852e574928f92f175721d6079406802",
+    "pairs": [
+      [
+        "3579",
+        "6343",
+        "2026-12-11"
+      ],
+      [
+        "1004",
+        "1009",
+        "2026-12-12"
+      ],
+      [
+        "3603",
+        "996",
+        "2026-12-12"
+      ],
+      [
+        "3588",
+        "645",
+        "2026-12-12"
+      ],
+      [
+        "7411",
+        "997",
+        "2026-12-13"
+      ],
+      [
+        "607",
+        "994",
+        "2026-12-13"
+      ],
+      [
+        "1007",
+        "564",
+        "2026-12-13"
+      ],
+      [
+        "611",
+        "998",
+        "2026-12-13"
+      ],
+      [
+        "3573",
+        "549",
+        "2026-12-14"
+      ]
+    ],
+    "ronde": "Regular Season - 15",
+    "og": "og/super-lig-speelronde-15-op-tv-11-december-2026-a8b7a3.webp"
   }
 }
