@@ -6,7 +6,7 @@
     "date": "2026-12-08",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "bdb7dda449054d5f397f3b5620f23da1",
+    "sig": "c73a82433c016b5a1ed3cc9146eaf978",
     "pairs": [
       [
         "411",
@@ -44,13 +44,13 @@
         "2026-12-07"
       ],
       [
-        "200",
-        "409",
+        "418",
+        "423",
         "2026-12-07"
       ],
       [
-        "418",
-        "423",
+        "200",
+        "409",
         "2026-12-07"
       ],
       [
@@ -96,7 +96,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "e8aecfde7975375d53da5a9763dc672a",
+    "sig": "22fccc1040e81020282d9fa27bceec7d",
     "pairs": [
       [
         "1007",
@@ -214,11 +214,21 @@
     "date": "2026-12-07",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "c12fd7c03622540fc4bf9814dc69a376",
+    "sig": "c400772682de29b0c69572ca3abfe8a3",
     "pairs": [
+      [
+        "419",
+        "423",
+        "2026-12-04"
+      ],
       [
         "409",
         "412",
+        "2026-12-04"
+      ],
+      [
+        "424",
+        "428",
         "2026-12-04"
       ],
       [
@@ -232,23 +242,13 @@
         "2026-12-04"
       ],
       [
-        "424",
-        "428",
-        "2026-12-04"
-      ],
-      [
-        "419",
-        "423",
-        "2026-12-04"
+        "206",
+        "208",
+        "2026-12-06"
       ],
       [
         "414",
         "422",
-        "2026-12-06"
-      ],
-      [
-        "206",
-        "208",
         "2026-12-06"
       ],
       [
@@ -278,7 +278,7 @@
     "date": "2026-12-07",
     "league": "serie-a",
     "hub": true,
-    "sig": "5af1e3eff1d24b328f5276d2b4b4c64a",
+    "sig": "2d74e473c7d37b8b6536dc256219541b",
     "pairs": [
       [
         "497",
@@ -460,7 +460,7 @@
     "date": "2026-12-07",
     "league": "la-liga",
     "hub": true,
-    "sig": "915559f5ebc2027a2e3106360ded6954",
+    "sig": "10b7d194fcc3d0a2a8627be98f398ef8",
     "pairs": [
       [
         "540",
@@ -588,16 +588,16 @@
     "date": "2026-12-09",
     "league": "champions-league",
     "hub": true,
-    "sig": "08635b17128635a47570ddffe9247885",
+    "sig": "79154edacdef2642f2158681ce61f50d",
     "pairs": [
-      [
-        "13976",
-        "533",
-        "2026-12-08"
-      ],
       [
         "209",
         "759",
+        "2026-12-08"
+      ],
+      [
+        "13976",
+        "533",
         "2026-12-08"
       ],
       [
@@ -1069,7 +1069,7 @@
     "date": "2026-12-10",
     "league": "conference-league",
     "hub": true,
-    "sig": "669b2846439e96ebb5bd21ebafab75c9",
+    "sig": "03c38b067e2d1c0d23a9680f65b12bd6",
     "pairs": [
       [
         "632",
@@ -1277,7 +1277,7 @@
     "date": "2026-12-10",
     "league": "europa-league",
     "hub": true,
-    "sig": "995213e555eaf24781fcddbedf4a4863",
+    "sig": "7b15c0324c2459bc74dec9af3a0ac8f1",
     "pairs": [
       [
         "538",
@@ -1381,7 +1381,7 @@
     "date": "2026-12-09",
     "league": "la-liga",
     "hub": true,
-    "sig": "7a59c5bdb55ed4cb2190a7fe456e84dc",
+    "sig": "fb0570889d823e0c5cd3fe19ae275b5c",
     "pairs": [
       [
         "531",
@@ -1478,7 +1478,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "155c0cc099bf5129da10b0d9faa60eb2",
+    "sig": "5dfa76fbadd86cdbd0c666f462c07722",
     "pairs": [
       [
         "3579",
@@ -1537,7 +1537,7 @@
     "date": "2026-12-11",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "150a1f238f784e39969db68e241f25bd",
+    "sig": "5d32cdfefadec8bee56914ac08728f0b",
     "pairs": [
       [
         "199",
@@ -1593,5 +1593,75 @@
     "ronde": "Regular Season - 19",
     "og": "og/keuken-kampioen-divisie-speelronde-19-op-tv-11-december-2026-9a290a.webp",
     "og_done": "og/keuken-kampioen-divisie-speelronde-19-op-tv-11-december-2026-9a290a.webp"
+  },
+  "1551903": {
+    "item_id": "6b185d90f8cfdac7d3715812",
+    "slug": "vvv-venlo-rkc-waalwijk-live-gratis-kijken-08-12-2026",
+    "match": "VVV-Venlo - RKC Waalwijk",
+    "date": "2026-12-08",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "204",
+    "away_id": "417",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/vvv-venlo-rkc-waalwijk-live-gratis-kijken-08-12-2026-7b6fdf.webp"
+  },
+  "hub:bundesliga-speelronde-13-op-tv-11-december-2026": {
+    "item_id": "6b185dc6411cbf05c5114f02",
+    "slug": "bundesliga-speelronde-13-op-tv-11-december-2026",
+    "match": "Bundesliga speelronde 13",
+    "date": "2026-12-13",
+    "league": "bundesliga",
+    "hub": true,
+    "sig": "61267ac4a286c8c8c313a207e8776c3f",
+    "pairs": [
+      [
+        "174",
+        "175",
+        "2026-12-11"
+      ],
+      [
+        "165",
+        "170",
+        "2026-12-12"
+      ],
+      [
+        "172",
+        "182",
+        "2026-12-12"
+      ],
+      [
+        "1660",
+        "185",
+        "2026-12-12"
+      ],
+      [
+        "173",
+        "192",
+        "2026-12-12"
+      ],
+      [
+        "163",
+        "169",
+        "2026-12-12"
+      ],
+      [
+        "160",
+        "164",
+        "2026-12-13"
+      ],
+      [
+        "157",
+        "167",
+        "2026-12-13"
+      ],
+      [
+        "162",
+        "168",
+        "2026-12-13"
+      ]
+    ],
+    "ronde": "Regular Season - 13",
+    "og": "og/bundesliga-speelronde-13-op-tv-11-december-2026-9c02c7.webp"
   }
 }
