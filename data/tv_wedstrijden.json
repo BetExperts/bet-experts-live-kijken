@@ -3045,12 +3045,14 @@
  "1635649": {
   "wedstrijd": "Como - AEK Athens FC",
   "tv": "Ziggo Sport 6",
-  "bron": "weekgids 17-11-2026"
+  "bron": "weekgids 17-11-2026",
+  "extra": "UEFA.TV"
  },
  "1635663": {
   "wedstrijd": "Feyenoord - FC Porto",
   "tv": "Ziggo Sport",
-  "bron": "weekgids 17-11-2026"
+  "bron": "weekgids 17-11-2026",
+  "extra": "UEFA.TV"
  },
  "1635692": {
   "wedstrijd": "Manchester City - Napoli",
@@ -3061,5 +3063,953 @@
   "wedstrijd": "Real Madrid - PSV Eindhoven",
   "tv": "Ziggo Sport 2",
   "bron": "weekgids 17-11-2026"
+ },
+ "1649498": {
+  "wedstrijd": "St. Louis City - Los Angeles FC",
+  "tv": "Apple TV+"
+ },
+ "1649497": {
+  "wedstrijd": "San Jose Earthquakes - Houston Dynamo",
+  "tv": "Apple TV+"
+ },
+ "1635718": {
+  "wedstrijd": "Sabah FA - Barcelona",
+  "tv": "Ziggo Sport"
+ },
+ "1635728": {
+  "wedstrijd": "Slavia Praha - Villarreal",
+  "tv": "Ziggo Sport 2"
+ },
+ "1635625": {
+  "wedstrijd": "Atletico Madrid - Viking",
+  "tv": "Ziggo Sport 5"
+ },
+ "1635642": {
+  "wedstrijd": "Club Brugge KV - Liverpool",
+  "tv": "Ziggo Sport 2"
+ },
+ "1635682": {
+  "wedstrijd": "Lille - Bayern München",
+  "tv": "Ziggo Sport 3"
+ },
+ "1635703": {
+  "wedstrijd": "Paris Saint Germain - AS Roma",
+  "tv": "Ziggo Sport"
+ },
+ "1635735": {
+  "wedstrijd": "Sporting CP - Manchester United",
+  "tv": "Ziggo Sport 6"
+ },
+ "1636435": {
+  "wedstrijd": "Kairat Almaty - Mjallby AIF",
+  "tv": "Ziggo Sport 2"
+ },
+ "1636381": {
+  "wedstrijd": "Ajax - FC Thun",
+  "tv": "Ziggo Sport"
+ },
+ "1636315": {
+  "wedstrijd": "Plzen - Benfica",
+  "tv": "Ziggo Sport 5"
+ },
+ "1636307": {
+  "wedstrijd": "Olympiakos Piraeus - AC Milan",
+  "tv": "Ziggo Sport 3"
+ },
+ "1636426": {
+  "wedstrijd": "FC Iberia 1999 - Getafe",
+  "tv": "Ziggo Sport 6"
+ },
+ "1636329": {
+  "wedstrijd": "Union St. Gilloise - Lech Poznan",
+  "tv": "VRT Canvas"
+ },
+ "1636277": {
+  "wedstrijd": "Juventus - Omonia Nicosia",
+  "tv": "Ziggo Sport 6"
+ },
+ "1636301": {
+  "wedstrijd": "NEC Nijmegen - Rennes",
+  "tv": "Ziggo Sport 3"
+ },
+ "1636305": {
+  "wedstrijd": "OFI - Anderlecht",
+  "tv": "VRT Canvas"
+ },
+ "1636410": {
+  "wedstrijd": "SC Freiburg - Twente",
+  "tv": "Ziggo Sport 2"
+ },
+ "1636336": {
+  "wedstrijd": "Sparta Praha - AZ Alkmaar",
+  "tv": "Ziggo Sport"
+ },
+ "1636270": {
+  "wedstrijd": "1899 Hoffenheim - Sturm Graz",
+  "tv": "Ziggo Sport 5"
+ },
+ "1552238": {
+  "wedstrijd": "Groningen - Willem II",
+  "tv": "ESPN 2"
+ },
+ "1575237": {
+  "wedstrijd": "Werder Bremen - Borussia Mönchengladbach",
+  "tv": "Viaplay"
+ },
+ "1552830": {
+  "wedstrijd": "Stade Brestois 29 - Paris FC",
+  "tv": "Viaplay"
+ },
+ "1570468": {
+  "wedstrijd": "Levante - Racing Santander",
+  "tv": "Ziggo Sport 2"
+ },
+ "1557485": {
+  "wedstrijd": "Nottingham Forest - Chelsea",
+  "tv": "Viaplay"
+ },
+ "1649500": {
+  "wedstrijd": "Columbus Crew - Inter Miami",
+  "tv": "Apple TV+"
+ },
+ "1651121": {
+  "wedstrijd": "Real Salt Lake - Vancouver Whitecaps",
+  "tv": "Apple TV+"
+ },
+ "1570463": {
+  "wedstrijd": "Real Betis - Rayo Vallecano",
+  "tv": "Ziggo Sport 5"
+ },
+ "1550210": {
+  "wedstrijd": "Frosinone - Parma",
+  "tv": "Ziggo Sport 2"
+ },
+ "1575236": {
+  "wedstrijd": "1. FC Köln - SV Elversberg",
+  "tv": "Viaplay"
+ },
+ "1575234": {
+  "wedstrijd": "FSV Mainz 05 - Union Berlin",
+  "tv": "Viaplay"
+ },
+ "1575235": {
+  "wedstrijd": "Hamburger SV - Bayern München",
+  "tv": "Viaplay"
+ },
+ "1575238": {
+  "wedstrijd": "SC Paderborn 07 - FC Schalke 04",
+  "tv": "Viaplay"
+ },
+ "1557483": {
+  "wedstrijd": "Leeds - Coventry",
+  "tv": "Viaplay"
+ },
+ "1557484": {
+  "wedstrijd": "Manchester United - Brentford",
+  "tv": "Viaplay"
+ },
+ "1570469": {
+  "wedstrijd": "Malaga - Athletic Club",
+  "tv": "Ziggo Sport"
+ },
+ "1552236": {
+  "wedstrijd": "Excelsior - Telstar",
+  "tv": "ESPN 2"
+ },
+ "1551904": {
+  "wedstrijd": "Emmen - Helmond Sport",
+  "tv": "ESPN"
+ },
+ "1552828": {
+  "wedstrijd": "Angers - Lens",
+  "tv": "Viaplay"
+ },
+ "1550214": {
+  "wedstrijd": "Torino - Lazio",
+  "tv": "Ziggo Sport 2"
+ },
+ "1649499": {
+  "wedstrijd": "Charlotte - Chicago Fire",
+  "tv": "Apple TV+"
+ },
+ "1570466": {
+  "wedstrijd": "Elche - Atletico Madrid",
+  "tv": "Ziggo Sport"
+ },
+ "1557482": {
+  "wedstrijd": "Ipswich - Aston Villa",
+  "tv": "Viaplay"
+ },
+ "1575231": {
+  "wedstrijd": "VfB Stuttgart - Eintracht Frankfurt",
+  "tv": "Viaplay"
+ },
+ "1552240": {
+  "wedstrijd": "PSV Eindhoven - GO Ahead Eagles",
+  "tv": "ESPN"
+ },
+ "1649501": {
+  "wedstrijd": "Houston Dynamo - San Jose Earthquakes",
+  "tv": "Apple TV+"
+ },
+ "1550211": {
+  "wedstrijd": "Inter - Genoa",
+  "tv": "Ziggo Sport 2"
+ },
+ "1552831": {
+  "wedstrijd": "Le Havre - Strasbourg",
+  "tv": "Viaplay"
+ },
+ "1552832": {
+  "wedstrijd": "Le Mans - Lille",
+  "tv": "Viaplay"
+ },
+ "1552834": {
+  "wedstrijd": "Nice - Estac Troyes",
+  "tv": "Viaplay"
+ },
+ "1552835": {
+  "wedstrijd": "Paris Saint Germain - Lorient",
+  "tv": "Viaplay"
+ },
+ "1570470": {
+  "wedstrijd": "Real Madrid - Alaves",
+  "tv": "Ziggo Sport"
+ },
+ "1552234": {
+  "wedstrijd": "Cambuur - Sparta Rotterdam",
+  "tv": "ESPN"
+ },
+ "1649503": {
+  "wedstrijd": "Philadelphia Union - New England Revolution",
+  "tv": "Apple TV+"
+ },
+ "1651122": {
+  "wedstrijd": "FC Cincinnati - Nashville SC",
+  "tv": "Apple TV+"
+ },
+ "1649502": {
+  "wedstrijd": "Los Angeles FC - St. Louis City",
+  "tv": "Apple TV+"
+ },
+ "1649504": {
+  "wedstrijd": "Portland Timbers - FC Dallas",
+  "tv": "Apple TV+"
+ },
+ "1552235": {
+  "wedstrijd": "ADO Den Haag - Utrecht",
+  "tv": "ESPN 2"
+ },
+ "1551905": {
+  "wedstrijd": "FC Volendam - FC Eindhoven",
+  "tv": "ESPN"
+ },
+ "1550215": {
+  "wedstrijd": "Udinese - Fiorentina",
+  "tv": "Ziggo Sport 5"
+ },
+ "1557480": {
+  "wedstrijd": "Everton - Liverpool",
+  "tv": "Prime Video"
+ },
+ "1558696": {
+  "wedstrijd": "St. Truiden - Genk",
+  "tv": "DAZN"
+ },
+ "1570472": {
+  "wedstrijd": "Valencia - Osasuna",
+  "tv": "Ziggo Sport 2"
+ },
+ "1552237": {
+  "wedstrijd": "Feyenoord - Ajax",
+  "tv": "ESPN"
+ },
+ "1552241": {
+  "wedstrijd": "Fortuna Sittard - Heerenveen",
+  "tv": "ESPN 3"
+ },
+ "1552829": {
+  "wedstrijd": "Auxerre - Marseille",
+  "tv": "Viaplay"
+ },
+ "1550213": {
+  "wedstrijd": "Sassuolo - Napoli",
+  "tv": "Ziggo Sport 5"
+ },
+ "1557478": {
+  "wedstrijd": "Brighton - Newcastle",
+  "tv": "Viaplay en Viaplay TV"
+ },
+ "1557479": {
+  "wedstrijd": "Crystal Palace - Hull City",
+  "tv": "Viaplay"
+ },
+ "1557481": {
+  "wedstrijd": "Fulham - Bournemouth",
+  "tv": "Viaplay"
+ },
+ "1557486": {
+  "wedstrijd": "Sunderland - Tottenham",
+  "tv": "Viaplay"
+ },
+ "1575233": {
+  "wedstrijd": "SC Freiburg - RB Leipzig",
+  "tv": "Viaplay"
+ },
+ "1558689": {
+  "wedstrijd": "Antwerp - Anderlecht",
+  "tv": "DAZN"
+ },
+ "1570465": {
+  "wedstrijd": "Deportivo La Coruna - Barcelona",
+  "tv": "Ziggo Sport 2"
+ },
+ "1552242": {
+  "wedstrijd": "PEC Zwolle - AZ Alkmaar",
+  "tv": "ESPN 2"
+ },
+ "1551906": {
+  "wedstrijd": "Roda - De Graafschap",
+  "tv": "ESPN"
+ },
+ "1552836": {
+  "wedstrijd": "Toulouse - Rennes",
+  "tv": "Viaplay"
+ },
+ "1557477": {
+  "wedstrijd": "Arsenal - Manchester City",
+  "tv": "Viaplay"
+ },
+ "1575232": {
+  "wedstrijd": "1899 Hoffenheim - FC Augsburg",
+  "tv": "Viaplay"
+ },
+ "1550207": {
+  "wedstrijd": "AS Roma - Monza",
+  "tv": "Ziggo Sport 5"
+ },
+ "1570464": {
+  "wedstrijd": "Celta Vigo - Villarreal",
+  "tv": "Ziggo Sport 2"
+ },
+ "1558695": {
+  "wedstrijd": "Standard Liege - Club Brugge KV",
+  "tv": "DAZN"
+ },
+ "1575230": {
+  "wedstrijd": "Borussia Dortmund - Bayer Leverkusen",
+  "tv": "Viaplay"
+ },
+ "1552239": {
+  "wedstrijd": "NEC Nijmegen - Twente",
+  "tv": "ESPN"
+ },
+ "1550209": {
+  "wedstrijd": "Como - Juventus",
+  "tv": "Ziggo Sport 5"
+ },
+ "1552833": {
+  "wedstrijd": "Lyon - Monaco",
+  "tv": "Viaplay"
+ },
+ "1570471": {
+  "wedstrijd": "Real Sociedad - Sevilla",
+  "tv": "Ziggo Sport 2"
+ },
+ "1575549": {
+  "wedstrijd": "FC Porto - Sporting CP",
+  "tv": "Ziggo Sport"
+ },
+ "1551908": {
+  "wedstrijd": "Helmond Sport - Jong Utrecht",
+  "tv": "ESPN Extra"
+ },
+ "1551910": {
+  "wedstrijd": "MVV - Dordrecht",
+  "tv": "ESPN 4"
+ },
+ "1551912": {
+  "wedstrijd": "Waalwijk - Jong AZ",
+  "tv": "ESPN Extra"
+ },
+ "1552250": {
+  "wedstrijd": "Telstar - Groningen",
+  "tv": "ESPN 2"
+ },
+ "1551911": {
+  "wedstrijd": "FC OSS - Almere City FC",
+  "tv": "ESPN 3"
+ },
+ "1551913": {
+  "wedstrijd": "Vitesse - VVV Venlo",
+  "tv": "Star Channel"
+ },
+ "1575239": {
+  "wedstrijd": "Bayern München - SC Paderborn 07",
+  "tv": "Viaplay TV en Viaplay"
+ },
+ "1550218": {
+  "wedstrijd": "Bologna - AS Roma",
+  "tv": "Ziggo Sport 2"
+ },
+ "1552844": {
+  "wedstrijd": "Toulouse - Paris Saint Germain",
+  "tv": "Viaplay"
+ },
+ "1557500": {
+  "wedstrijd": "Chelsea - Liverpool",
+  "tv": "Prime Video"
+ },
+ "1550224": {
+  "wedstrijd": "Monza - Como",
+  "tv": "Ziggo Sport"
+ },
+ "1575245": {
+  "wedstrijd": "Union Berlin - Hamburger SV",
+  "tv": "Viaplay"
+ },
+ "1575241": {
+  "wedstrijd": "Bayer Leverkusen - Borussia Mönchengladbach",
+  "tv": "Viaplay"
+ },
+ "1575244": {
+  "wedstrijd": "FC Augsburg - 1. FC Köln",
+  "tv": "Viaplay"
+ },
+ "1575240": {
+  "wedstrijd": "RB Leipzig - FSV Mainz 05",
+  "tv": "Viaplay"
+ },
+ "1575242": {
+  "wedstrijd": "SC Freiburg - 1899 Hoffenheim",
+  "tv": "Viaplay"
+ },
+ "1557498": {
+  "wedstrijd": "Bournemouth - Hull City",
+  "tv": "Viaplay TV en Viaplay"
+ },
+ "1557497": {
+  "wedstrijd": "Aston Villa - Crystal Palace",
+  "tv": "Viaplay"
+ },
+ "1557502": {
+  "wedstrijd": "Leeds - Ipswich",
+  "tv": "Viaplay"
+ },
+ "1557503": {
+  "wedstrijd": "Manchester United - Coventry",
+  "tv": "Viaplay"
+ },
+ "1570480": {
+  "wedstrijd": "Rayo Vallecano - Levante",
+  "tv": "Ziggo Sport 2"
+ },
+ "1575559": {
+  "wedstrijd": "Nacional - Benfica",
+  "tv": "Ziggo Sport 4"
+ },
+ "1552251": {
+  "wedstrijd": "Willem II - Feyenoord",
+  "tv": "ESPN"
+ },
+ "1552838": {
+  "wedstrijd": "Lille - Auxerre",
+  "tv": "Viaplay"
+ },
+ "1550220": {
+  "wedstrijd": "Frosinone - Inter",
+  "tv": "Ziggo Sport"
+ },
+ "1575243": {
+  "wedstrijd": "Eintracht Frankfurt - Werder Bremen",
+  "tv": "Viaplay"
+ },
+ "1557505": {
+  "wedstrijd": "Nottingham Forest - Brighton",
+  "tv": "Viaplay TV en Viaplay"
+ },
+ "1570482": {
+  "wedstrijd": "Villarreal - Real Sociedad",
+  "tv": "Ziggo Sport 2 en Ziggo Sport"
+ },
+ "1552249": {
+  "wedstrijd": "Sparta Rotterdam - NEC Nijmegen",
+  "tv": "ESPN 3"
+ },
+ "1575561": {
+  "wedstrijd": "Santa Clara - FC Porto",
+  "tv": "Ziggo Sport 4"
+ },
+ "1552244": {
+  "wedstrijd": "AZ Alkmaar - PSV Eindhoven",
+  "tv": "ESPN 2"
+ },
+ "1552840": {
+  "wedstrijd": "Monaco - Angers",
+  "tv": "Viaplay"
+ },
+ "1552841": {
+  "wedstrijd": "Paris FC - Le Mans",
+  "tv": "Viaplay"
+ },
+ "1552837": {
+  "wedstrijd": "Lens - Le Havre",
+  "tv": "Viaplay"
+ },
+ "1552843": {
+  "wedstrijd": "Strasbourg - Lorient",
+  "tv": "Viaplay"
+ },
+ "1550225": {
+  "wedstrijd": "Napoli - Lecce",
+  "tv": "Ziggo Sport 2"
+ },
+ "1557499": {
+  "wedstrijd": "Brentford - Manchester City",
+  "tv": "Viaplay"
+ },
+ "1570476": {
+  "wedstrijd": "Barcelona - Celta Vigo",
+  "tv": "Ziggo Sport"
+ },
+ "1552248": {
+  "wedstrijd": "Fortuna Sittard - PEC Zwolle",
+  "tv": "ESPN"
+ },
+ "1551914": {
+  "wedstrijd": "FC Eindhoven - Roda",
+  "tv": "ESPN 4"
+ },
+ "1552247": {
+  "wedstrijd": "Heerenveen - Cambuur",
+  "tv": "ESPN"
+ },
+ "1550221": {
+  "wedstrijd": "Genoa - Torino",
+  "tv": "Ziggo Sport 2"
+ },
+ "1570478": {
+  "wedstrijd": "Osasuna - Elche",
+  "tv": "Ziggo Sport"
+ },
+ "1552243": {
+  "wedstrijd": "Ajax - Utrecht",
+  "tv": "ESPN en ESPN 3"
+ },
+ "1552246": {
+  "wedstrijd": "GO Ahead Eagles - Twente",
+  "tv": "ESPN 3 en ESPN"
+ },
+ "1551909": {
+  "wedstrijd": "Heracles - Emmen",
+  "tv": "ESPN 2"
+ },
+ "1552845": {
+  "wedstrijd": "Estac Troyes - Lyon",
+  "tv": "Viaplay"
+ },
+ "1557501": {
+  "wedstrijd": "Everton - Fulham",
+  "tv": "Viaplay"
+ },
+ "1557504": {
+  "wedstrijd": "Newcastle - Sunderland",
+  "tv": "Viaplay TV en Viaplay"
+ },
+ "1550223": {
+  "wedstrijd": "Lazio - Atalanta",
+  "tv": "Ziggo Sport 2"
+ },
+ "1575246": {
+  "wedstrijd": "FC Schalke 04 - Borussia Dortmund",
+  "tv": "Viaplay"
+ },
+ "1570474": {
+  "wedstrijd": "Athletic Club - Real Madrid",
+  "tv": "Ziggo Sport"
+ },
+ "1552245": {
+  "wedstrijd": "ADO Den Haag - Excelsior",
+  "tv": "ESPN 2"
+ },
+ "1551907": {
+  "wedstrijd": "Den Bosch - Jong Ajax",
+  "tv": "ESPN 4"
+ },
+ "1551915": {
+  "wedstrijd": "NAC Breda - FC Volendam",
+  "tv": "ESPN"
+ },
+ "1552842": {
+  "wedstrijd": "Rennes - Stade Brestois 29",
+  "tv": "Viaplay"
+ },
+ "1575247": {
+  "wedstrijd": "SV Elversberg - VfB Stuttgart",
+  "tv": "Viaplay TV en Viaplay"
+ },
+ "1557506": {
+  "wedstrijd": "Tottenham - Arsenal",
+  "tv": "Viaplay"
+ },
+ "1550222": {
+  "wedstrijd": "Juventus - Udinese",
+  "tv": "Ziggo Sport en Ziggo Sport 2"
+ },
+ "1570477": {
+  "wedstrijd": "Getafe - Valencia",
+  "tv": "Ziggo Sport 4"
+ },
+ "1550217": {
+  "wedstrijd": "AC Milan - Parma",
+  "tv": "Ziggo Sport 2"
+ },
+ "1552839": {
+  "wedstrijd": "Marseille - Nice",
+  "tv": "Viaplay"
+ },
+ "1570475": {
+  "wedstrijd": "Atletico Madrid - Real Betis",
+  "tv": "Ziggo Sport 2 en Ziggo Sport 4"
+ },
+ "1550226": {
+  "wedstrijd": "Venezia - Sassuolo",
+  "tv": "Ziggo Sport"
+ },
+ "1635744": {
+  "wedstrijd": "Viking - Feyenoord",
+  "tv": "Ziggo Sport"
+ },
+ "1635749": {
+  "wedstrijd": "Villarreal - Sabah FA",
+  "tv": "Ziggo Sport 2"
+ },
+ "1635615": {
+  "wedstrijd": "AS Roma - Sporting CP",
+  "tv": "Ziggo Sport 6"
+ },
+ "1635618": {
+  "wedstrijd": "Aston Villa - Paris Saint Germain",
+  "tv": "Ziggo Sport 2"
+ },
+ "1635633": {
+  "wedstrijd": "Bayern München - Slavia Praha",
+  "tv": "Ziggo Sport 3"
+ },
+ "1635626": {
+  "wedstrijd": "Barcelona - Manchester City",
+  "tv": "Ziggo Sport"
+ },
+ "1635696": {
+  "wedstrijd": "Manchester United - RB Leipzig",
+  "tv": "Ziggo Sport 5"
+ },
+ "1635637": {
+  "wedstrijd": "Real Betis - Como",
+  "tv": "Ziggo Sport en Ziggo Sport 2"
+ },
+ "1635732": {
+  "wedstrijd": "Slovan Bratislava - Shakhtar Donetsk",
+  "tv": "Ziggo Sport 3"
+ },
+ "1635610": {
+  "wedstrijd": "Arsenal - Real Madrid",
+  "tv": "Ziggo Sport 2"
+ },
+ "1635650": {
+  "wedstrijd": "Borussia Dortmund - Inter",
+  "tv": "Ziggo Sport 5"
+ },
+ "1635676": {
+  "wedstrijd": "Lask Linz - Fenerbahçe",
+  "tv": "Ziggo Sport 6"
+ },
+ "1635687": {
+  "wedstrijd": "Liverpool - FC Porto",
+  "tv": "Ziggo Sport 3"
+ },
+ "1635706": {
+  "wedstrijd": "PSV Eindhoven - Atletico Madrid",
+  "tv": "Ziggo Sport"
+ },
+ "1636433": {
+  "wedstrijd": "Kairat Almaty - Universitatea Craiova",
+  "tv": "Ziggo Sport 5"
+ },
+ "1636221": {
+  "wedstrijd": "AZ Alkmaar - Sturm Graz",
+  "tv": "Ziggo Sport 2"
+ },
+ "1636216": {
+  "wedstrijd": "Ararat-Armenia - NEC Nijmegen",
+  "tv": "Ziggo Sport"
+ },
+ "1636417": {
+  "wedstrijd": "Getafe - Inter Club d'Escaldes",
+  "tv": "Ziggo Sport 6"
+ },
+ "1636263": {
+  "wedstrijd": "Hapoel Beer Sheva - Juventus",
+  "tv": "Ziggo Sport 3"
+ },
+ "1636214": {
+  "wedstrijd": "Anderlecht - 1899 Hoffenheim",
+  "tv": "VRT Canvas en Ziggo Sport 5"
+ },
+ "1636377": {
+  "wedstrijd": "Aarhus - Twente",
+  "tv": "Ziggo Sport 2 en Ziggo Sport 3"
+ },
+ "1636226": {
+  "wedstrijd": "Bayer Leverkusen - Beşiktaş",
+  "tv": "Ziggo Sport 5"
+ },
+ "1636292": {
+  "wedstrijd": "Lyon - Union St. Gilloise",
+  "tv": "VRT Canvas"
+ },
+ "1636230": {
+  "wedstrijd": "Benfica - OFI",
+  "tv": "Ziggo Sport 6"
+ },
+ "1636470": {
+  "wedstrijd": "St. Truiden - Ajax",
+  "tv": "Ziggo Sport"
+ },
+ "1570410": {
+  "wedstrijd": "Rayo Vallecano - Athletic Club",
+  "tv": "Ziggo Sport"
+ },
+ "1575253": {
+  "wedstrijd": "Hamburger SV - FC Schalke 04",
+  "tv": "Viaplay"
+ },
+ "1552847": {
+  "wedstrijd": "Auxerre - Toulouse",
+  "tv": "Viaplay"
+ },
+ "1570486": {
+  "wedstrijd": "Elche - Sevilla",
+  "tv": "Ziggo Sport 2"
+ },
+ "1550228": {
+  "wedstrijd": "Cagliari - Venezia",
+  "tv": "Ziggo Sport 2"
+ },
+ "1575254": {
+  "wedstrijd": "1. FC Köln - RB Leipzig",
+  "tv": "Viaplay"
+ },
+ "1575250": {
+  "wedstrijd": "Borussia Dortmund - FC Augsburg",
+  "tv": "Viaplay"
+ },
+ "1575256": {
+  "wedstrijd": "SC Paderborn 07 - SV Elversberg",
+  "tv": "Viaplay"
+ },
+ "1575251": {
+  "wedstrijd": "VfB Stuttgart - Union Berlin",
+  "tv": "Viaplay"
+ },
+ "1557511": {
+  "wedstrijd": "Fulham - Brentford",
+  "tv": "Viaplay"
+ },
+ "1557513": {
+  "wedstrijd": "Ipswich - Newcastle",
+  "tv": "Viaplay TV en Viaplay"
+ },
+ "1557514": {
+  "wedstrijd": "Liverpool - Leeds",
+  "tv": "Viaplay"
+ },
+ "1570492": {
+  "wedstrijd": "Villarreal - Rayo Vallecano",
+  "tv": "Ziggo Sport"
+ },
+ "1552258": {
+  "wedstrijd": "Utrecht - Fortuna Sittard",
+  "tv": "ESPN 2"
+ },
+ "1552852": {
+  "wedstrijd": "Paris Saint Germain - Paris FC",
+  "tv": "Viaplay"
+ },
+ "1550233": {
+  "wedstrijd": "Lecce - Sassuolo",
+  "tv": "Ziggo Sport 2"
+ },
+ "1575249": {
+  "wedstrijd": "Borussia Mönchengladbach - Eintracht Frankfurt",
+  "tv": "Viaplay TV en Viaplay"
+ },
+ "1570489": {
+  "wedstrijd": "Malaga - Barcelona",
+  "tv": "Ziggo Sport"
+ },
+ "1557515": {
+  "wedstrijd": "Manchester City - Chelsea",
+  "tv": "Viaplay"
+ },
+ "1552255": {
+  "wedstrijd": "Heerenveen - GO Ahead Eagles",
+  "tv": "ESPN Extra"
+ },
+ "1550229": {
+  "wedstrijd": "Como - Bologna",
+  "tv": "Ziggo Sport 2"
+ },
+ "1552849": {
+  "wedstrijd": "Le Havre - Le Mans",
+  "tv": "Viaplay"
+ },
+ "1552851": {
+  "wedstrijd": "Nice - Lens",
+  "tv": "Viaplay TV en Viaplay"
+ },
+ "1552846": {
+  "wedstrijd": "Angers - Strasbourg",
+  "tv": "Viaplay"
+ },
+ "1552848": {
+  "wedstrijd": "Stade Brestois 29 - Estac Troyes",
+  "tv": "Viaplay"
+ },
+ "1552260": {
+  "wedstrijd": "PEC Zwolle - Excelsior",
+  "tv": "ESPN"
+ },
+ "1570484": {
+  "wedstrijd": "Real Betis - Racing Santander",
+  "tv": "Ziggo Sport"
+ },
+ "1552256": {
+  "wedstrijd": "PSV Eindhoven - Telstar",
+  "tv": "ESPN"
+ },
+ "1550232": {
+  "wedstrijd": "Lazio - AS Roma",
+  "tv": "Ziggo Sport en Ziggo Sport 2"
+ },
+ "1558698": {
+  "wedstrijd": "Anderlecht - Charleroi",
+  "tv": "DAZN"
+ },
+ "1570483": {
+  "wedstrijd": "Atletico Madrid - Valencia",
+  "tv": "Ziggo Sport 5"
+ },
+ "1552254": {
+  "wedstrijd": "Groningen - Feyenoord",
+  "tv": "ESPN 2"
+ },
+ "1552259": {
+  "wedstrijd": "Willem II - ADO Den Haag",
+  "tv": "ESPN"
+ },
+ "1557507": {
+  "wedstrijd": "Arsenal - Bournemouth",
+  "tv": "Viaplay"
+ },
+ "1557508": {
+  "wedstrijd": "Brighton - Everton",
+  "tv": "Viaplay TV en Viaplay"
+ },
+ "1552850": {
+  "wedstrijd": "Lorient - Lille",
+  "tv": "Viaplay"
+ },
+ "1550230": {
+  "wedstrijd": "Inter - Torino",
+  "tv": "Ziggo Sport 2"
+ },
+ "1557516": {
+  "wedstrijd": "Sunderland - Nottingham Forest",
+  "tv": "Viaplay"
+ },
+ "1575252": {
+  "wedstrijd": "FSV Mainz 05 - SC Freiburg",
+  "tv": "Viaplay"
+ },
+ "1558700": {
+  "wedstrijd": "Club Brugge KV - KVC Westerlo",
+  "tv": "DAZN"
+ },
+ "1570485": {
+  "wedstrijd": "Deportivo La Coruna - Athletic Club",
+  "tv": "Ziggo Sport"
+ },
+ "1552253": {
+  "wedstrijd": "AZ Alkmaar - NEC Nijmegen",
+  "tv": "ESPN"
+ },
+ "1552853": {
+  "wedstrijd": "Rennes - Monaco",
+  "tv": "Viaplay"
+ },
+ "1557509": {
+  "wedstrijd": "Coventry - Aston Villa",
+  "tv": "Viaplay TV en Prime Video"
+ },
+ "1575248": {
+  "wedstrijd": "1899 Hoffenheim - Bayern München",
+  "tv": "Viaplay"
+ },
+ "1550235": {
+  "wedstrijd": "Parma - Fiorentina",
+  "tv": "Ziggo Sport 2"
+ },
+ "1570491": {
+  "wedstrijd": "Real Sociedad - Getafe",
+  "tv": "Ziggo Sport"
+ },
+ "1558702": {
+  "wedstrijd": "Gent - St. Truiden",
+  "tv": "DAZN"
+ },
+ "1575255": {
+  "wedstrijd": "Werder Bremen - Bayer Leverkusen",
+  "tv": "Viaplay"
+ },
+ "1552252": {
+  "wedstrijd": "Ajax - Cambuur",
+  "tv": "ESPN"
+ },
+ "1557510": {
+  "wedstrijd": "Crystal Palace - Manchester United",
+  "tv": "Prime Video"
+ },
+ "1552854": {
+  "wedstrijd": "Lyon - Marseille",
+  "tv": "Viaplay TV en Viaplay"
+ },
+ "1550234": {
+  "wedstrijd": "Napoli - AC Milan",
+  "tv": "Ziggo Sport 2"
+ },
+ "1570490": {
+  "wedstrijd": "Real Madrid - Osasuna",
+  "tv": "Ziggo Sport"
+ },
+ "1550227": {
+  "wedstrijd": "Atalanta - Genoa",
+  "tv": "Ziggo Sport"
+ },
+ "1550231": {
+  "wedstrijd": "Juventus - Monza",
+  "tv": "Ziggo Sport 2"
+ },
+ "1557512": {
+  "wedstrijd": "Hull City - Tottenham",
+  "tv": "Viaplay en Prime Video"
+ },
+ "1575564": {
+  "wedstrijd": "Benfica - SC Braga",
+  "tv": "Ziggo Sport 3"
+ },
+ "1647903": {
+  "wedstrijd": "Manchester City - Bradford",
+  "tv": "Viaplay"
  }
 }

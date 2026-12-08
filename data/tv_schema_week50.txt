@@ -1,0 +1,89 @@
+# Week 50 (8 t/m 15 december 2026), aangeleverd door Jasper 8-12-2026.
+# Alleen competities uit lk_config.LEAGUES; de rest (Youth League, AFC CL,
+# Championship, 2./3. Liga, Oostenrijk, vrouwen, Ligue 2, Saudi) blijft eruit.
+2026-12-08|18:45|Viking|Feyenoord|champions-league|Ziggo Sport
+2026-12-08|18:45|Villarreal|Sabah|champions-league|Ziggo Sport 2
+2026-12-08|21:00|AS Roma|Sporting CP|champions-league|Ziggo Sport 6
+2026-12-08|21:00|Aston Villa|Paris Saint Germain|champions-league|Ziggo Sport 2
+2026-12-08|21:00|Bayern Munich|Slavia Praha|champions-league|Ziggo Sport 3
+2026-12-08|21:00|Barcelona|Manchester City|champions-league|Ziggo Sport
+2026-12-08|21:00|Manchester United|RB Leipzig|champions-league|Ziggo Sport 5
+2026-12-09|18:45|Real Betis|Como|champions-league|Ziggo Sport;Ziggo Sport 2
+2026-12-09|18:45|Slovan Bratislava|Shakhtar Donetsk|champions-league|Ziggo Sport 3
+2026-12-09|20:00|Rayo Vallecano|Athletic Bilbao|la-liga|Ziggo Sport
+2026-12-09|21:00|Arsenal|Real Madrid|champions-league|Ziggo Sport 2
+2026-12-09|21:00|Borussia Dortmund|Inter|champions-league|Ziggo Sport 5
+2026-12-09|21:00|LASK|Fenerbahce|champions-league|Ziggo Sport 6
+2026-12-09|21:00|Liverpool|Porto|champions-league|Ziggo Sport 3
+2026-12-09|21:00|PSV|Atletico Madrid|champions-league|Ziggo Sport
+2026-12-10|16:30|Kairat Almaty|Universitatea Craiova|conference-league|Ziggo Sport 5
+2026-12-10|18:45|AZ Alkmaar|Sturm Graz|europa-league|Ziggo Sport 2
+2026-12-10|18:45|Ararat-Armenia|NEC Nijmegen|europa-league|Ziggo Sport
+2026-12-10|18:45|Getafe|Inter Club d'Escaldes|conference-league|Ziggo Sport 6
+2026-12-10|18:45|Hapoel Beer Sheva|Juventus|europa-league|Ziggo Sport 3
+2026-12-10|18:45|Anderlecht|Hoffenheim|europa-league|VRT Canvas;Ziggo Sport 5
+2026-12-10|21:00|Aarhus|Twente|conference-league|Ziggo Sport 2;Ziggo Sport 3
+2026-12-10|21:00|Bayer Leverkusen|Besiktas|europa-league|Ziggo Sport 5
+2026-12-10|21:00|Lyon|Union St. Gilloise|europa-league|VRT Canvas
+2026-12-10|21:00|Benfica|OFI|europa-league|Ziggo Sport 6
+2026-12-10|21:00|St. Truiden|Ajax|conference-league|Ziggo Sport
+2026-12-11|20:30|Hamburger SV|Schalke 04|bundesliga|Viaplay
+2026-12-11|20:45|Auxerre|Toulouse|ligue-1|Viaplay
+2026-12-11|21:00|Elche|Sevilla|la-liga|Ziggo Sport 2
+2026-12-12|15:00|Cagliari|Venezia|serie-a|Ziggo Sport 2
+2026-12-12|15:30|Koln|RB Leipzig|bundesliga|Viaplay
+2026-12-12|15:30|Borussia Dortmund|Augsburg|bundesliga|Viaplay
+2026-12-12|15:30|Paderborn|Elversberg|bundesliga|Viaplay
+2026-12-12|15:30|Stuttgart|Union Berlin|bundesliga|Viaplay
+2026-12-12|16:00|Fulham|Brentford|premier-league|Viaplay
+2026-12-12|16:00|Ipswich|Newcastle|premier-league|Viaplay TV;Viaplay
+2026-12-12|16:00|Liverpool|Leeds|premier-league|Viaplay
+2026-12-12|16:15|Villarreal|Rayo Vallecano|la-liga|Ziggo Sport
+2026-12-12|16:30|FC Utrecht|Fortuna Sittard|eredivisie|ESPN 2
+2026-12-12|17:15|Paris Saint Germain|Paris FC|ligue-1|Viaplay
+2026-12-12|18:00|Lecce|Sassuolo|serie-a|Ziggo Sport 2
+2026-12-12|18:30|Borussia Monchengladbach|Eintracht Frankfurt|bundesliga|Viaplay TV;Viaplay
+2026-12-12|18:30|Malaga|Barcelona|la-liga|Ziggo Sport
+2026-12-12|18:30|Manchester City|Chelsea|premier-league|Viaplay
+2026-12-12|18:45|Heerenveen|Go Ahead Eagles|eredivisie|ESPN Extra
+2026-12-12|20:45|Como|Bologna|serie-a|Ziggo Sport 2
+2026-12-12|20:45|Le Havre|Le Mans|ligue-1|Viaplay
+2026-12-12|20:45|Nice|Lens|ligue-1|Viaplay TV;Viaplay
+2026-12-12|20:45|Angers|Strasbourg|ligue-1|Viaplay
+2026-12-12|20:45|Brest|Troyes|ligue-1|Viaplay
+2026-12-12|21:00|PEC Zwolle|Excelsior|eredivisie|ESPN
+2026-12-12|21:00|Real Betis|Racing Santander|la-liga|Ziggo Sport
+2026-12-13|12:15|PSV|Telstar|eredivisie|ESPN
+2026-12-13|12:30|Lazio|AS Roma|serie-a|Ziggo Sport;Ziggo Sport 2
+2026-12-13|13:30|Anderlecht|Charleroi|jupiler-pro-league|DAZN
+2026-12-13|14:00|Atletico Madrid|Valencia|la-liga|Ziggo Sport 5
+2026-12-13|14:30|FC Groningen|Feyenoord|eredivisie|ESPN 2
+2026-12-13|14:30|Willem II|ADO Den Haag|eredivisie|ESPN
+2026-12-13|15:00|Arsenal|Bournemouth|premier-league|Viaplay
+2026-12-13|15:00|Brighton|Everton|premier-league|Viaplay TV;Viaplay
+2026-12-13|15:00|Lorient|Lille|ligue-1|Viaplay
+2026-12-13|15:00|Inter|Torino|serie-a|Ziggo Sport 2
+2026-12-13|15:00|Sunderland|Nottingham Forest|premier-league|Viaplay
+2026-12-13|15:30|Mainz|Freiburg|bundesliga|Viaplay
+2026-12-13|16:00|Club Brugge|Westerlo|jupiler-pro-league|DAZN
+2026-12-13|16:15|Deportivo La Coruna|Athletic Bilbao|la-liga|Ziggo Sport
+2026-12-13|16:45|AZ Alkmaar|NEC Nijmegen|eredivisie|ESPN
+2026-12-13|17:15|Rennes|Monaco|ligue-1|Viaplay
+2026-12-13|17:30|Coventry|Aston Villa|premier-league|Viaplay TV;Prime Video
+2026-12-13|17:30|Hoffenheim|Bayern Munich|bundesliga|Viaplay
+2026-12-13|18:00|Parma|Fiorentina|serie-a|Ziggo Sport 2
+2026-12-13|18:30|Real Sociedad|Getafe|la-liga|Ziggo Sport
+2026-12-13|19:15|Gent|St. Truiden|jupiler-pro-league|DAZN
+2026-12-13|19:30|Werder Bremen|Bayer Leverkusen|bundesliga|Viaplay
+2026-12-13|20:00|Ajax|Cambuur|eredivisie|ESPN
+2026-12-13|20:00|Crystal Palace|Manchester United|premier-league|Prime Video
+2026-12-13|20:45|Lyon|Marseille|ligue-1|Viaplay TV;Viaplay
+2026-12-13|20:45|Napoli|AC Milan|serie-a|Ziggo Sport 2
+2026-12-13|21:00|Real Madrid|Osasuna|la-liga|Ziggo Sport
+2026-12-14|18:30|Atalanta|Genoa|serie-a|Ziggo Sport
+2026-12-14|20:00|FC Emmen|Helmond Sport|eerste-divisie|ESPN 2
+2026-12-14|20:00|FC Volendam|FC Eindhoven|eerste-divisie|ESPN
+2026-12-14|20:45|Juventus|Monza|serie-a|Ziggo Sport 2
+2026-12-14|21:00|Hull City|Tottenham|premier-league|Viaplay;Prime Video
+2026-12-14|21:15|Benfica|Braga|primeira-liga|Ziggo Sport 3
+2026-12-15|20:45|Manchester City|Bradford|efl-cup|Viaplay
