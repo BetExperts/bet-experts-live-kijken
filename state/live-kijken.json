@@ -1403,7 +1403,8 @@
     "home_id": "728",
     "away_id": "531",
     "tv_sig": "Ziggo Sport|TOTO|False|False",
-    "og": "og/rayo-vallecano-athletic-bilbao-live-gratis-kijken-09-12-2026-0d6073.webp"
+    "og": "og/rayo-vallecano-athletic-bilbao-live-gratis-kijken-09-12-2026-0d6073.webp",
+    "og_done": "og/rayo-vallecano-athletic-bilbao-live-gratis-kijken-09-12-2026-0d6073.webp"
   },
   "1635687": {
     "item_id": "6b18493725fe9c04b91b5480",
@@ -1415,7 +1416,8 @@
     "home_id": "40",
     "away_id": "212",
     "tv_sig": "Ziggo Sport 3|Bet365|False|True",
-    "og": "og/liverpool-fc-porto-live-gratis-kijken-09-12-2026-e3684d.webp"
+    "og": "og/liverpool-fc-porto-live-gratis-kijken-09-12-2026-e3684d.webp",
+    "og_done": "og/liverpool-fc-porto-live-gratis-kijken-09-12-2026-e3684d.webp"
   },
   "1635610": {
     "item_id": "6b18493b090fc6b88b7e5dbe",
@@ -1427,7 +1429,8 @@
     "home_id": "42",
     "away_id": "541",
     "tv_sig": "Ziggo Sport 2|Bet365|False|True",
-    "og": "og/arsenal-real-madrid-live-gratis-kijken-09-12-2026-744e4c.webp"
+    "og": "og/arsenal-real-madrid-live-gratis-kijken-09-12-2026-744e4c.webp",
+    "og_done": "og/arsenal-real-madrid-live-gratis-kijken-09-12-2026-744e4c.webp"
   },
   "1635650": {
     "item_id": "6b18493fc0697cab0cd87f31",
@@ -1439,7 +1442,8 @@
     "home_id": "165",
     "away_id": "505",
     "tv_sig": "Ziggo Sport 5|Bet365|False|True",
-    "og": "og/borussia-dortmund-inter-live-gratis-kijken-09-12-2026-649249.webp"
+    "og": "og/borussia-dortmund-inter-live-gratis-kijken-09-12-2026-649249.webp",
+    "og_done": "og/borussia-dortmund-inter-live-gratis-kijken-09-12-2026-649249.webp"
   },
   "1635706": {
     "item_id": "6b1849433a832d181bca4c50",
@@ -1451,7 +1455,8 @@
     "home_id": "197",
     "away_id": "530",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/psv-atletico-madrid-live-gratis-kijken-09-12-2026-84036d.webp"
+    "og": "og/psv-atletico-madrid-live-gratis-kijken-09-12-2026-84036d.webp",
+    "og_done": "og/psv-atletico-madrid-live-gratis-kijken-09-12-2026-84036d.webp"
   },
   "1635676": {
     "item_id": "6b184946dde125a0fa80cb96",
@@ -1463,7 +1468,8 @@
     "home_id": "1026",
     "away_id": "611",
     "tv_sig": "Ziggo Sport 6|Bet365|False|True",
-    "og": "og/lask-linz-fenerbahce-live-gratis-kijken-09-12-2026-81a65b.webp"
+    "og": "og/lask-linz-fenerbahce-live-gratis-kijken-09-12-2026-81a65b.webp",
+    "og_done": "og/lask-linz-fenerbahce-live-gratis-kijken-09-12-2026-81a65b.webp"
   },
   "hub:super-lig-speelronde-15-op-tv-11-december-2026": {
     "item_id": "6b18497ba22b5f82306d1da5",
@@ -1521,6 +1527,7 @@
       ]
     ],
     "ronde": "Regular Season - 15",
-    "og": "og/super-lig-speelronde-15-op-tv-11-december-2026-a8b7a3.webp"
+    "og": "og/super-lig-speelronde-15-op-tv-11-december-2026-a8b7a3.webp",
+    "og_done": "og/super-lig-speelronde-15-op-tv-11-december-2026-a8b7a3.webp"
   }
 }
