@@ -1604,7 +1604,8 @@
     "home_id": "204",
     "away_id": "417",
     "tv_sig": "ESPN|Bet365|False|True",
-    "og": "og/vvv-venlo-rkc-waalwijk-live-gratis-kijken-08-12-2026-7b6fdf.webp"
+    "og": "og/vvv-venlo-rkc-waalwijk-live-gratis-kijken-08-12-2026-7b6fdf.webp",
+    "og_done": "og/vvv-venlo-rkc-waalwijk-live-gratis-kijken-08-12-2026-7b6fdf.webp"
   },
   "hub:bundesliga-speelronde-13-op-tv-11-december-2026": {
     "item_id": "6b185dc6411cbf05c5114f02",
@@ -1662,6 +1663,7 @@
       ]
     ],
     "ronde": "Regular Season - 13",
-    "og": "og/bundesliga-speelronde-13-op-tv-11-december-2026-9c02c7.webp"
+    "og": "og/bundesliga-speelronde-13-op-tv-11-december-2026-9c02c7.webp",
+    "og_done": "og/bundesliga-speelronde-13-op-tv-11-december-2026-9c02c7.webp"
   }
 }
