@@ -6,7 +6,7 @@
     "date": "2026-12-08",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "4bbe522995c7d8dbba8b64cc2bb81f37",
+    "sig": "bdb7dda449054d5f397f3b5620f23da1",
     "pairs": [
       [
         "411",
@@ -96,7 +96,7 @@
     "date": "2026-12-07",
     "league": "super-lig",
     "hub": true,
-    "sig": "24297111637a6f4c333e18bbbe192796",
+    "sig": "e8aecfde7975375d53da5a9763dc672a",
     "pairs": [
       [
         "1007",
@@ -214,7 +214,7 @@
     "date": "2026-12-07",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "f9d4e3aa3ee5d804ada91d006f1527a5",
+    "sig": "c12fd7c03622540fc4bf9814dc69a376",
     "pairs": [
       [
         "409",
@@ -278,7 +278,7 @@
     "date": "2026-12-07",
     "league": "serie-a",
     "hub": true,
-    "sig": "2a77df3c4bb5d8c488371fb29970c9db",
+    "sig": "5af1e3eff1d24b328f5276d2b4b4c64a",
     "pairs": [
       [
         "497",
@@ -460,7 +460,7 @@
     "date": "2026-12-07",
     "league": "la-liga",
     "hub": true,
-    "sig": "eea4b8ba60cfa0583cd9889cfb9488c7",
+    "sig": "915559f5ebc2027a2e3106360ded6954",
     "pairs": [
       [
         "540",
@@ -588,7 +588,7 @@
     "date": "2026-12-09",
     "league": "champions-league",
     "hub": true,
-    "sig": "c0a397c3b77df0186e3d4d01751d7e0a",
+    "sig": "08635b17128635a47570ddffe9247885",
     "pairs": [
       [
         "13976",
@@ -1069,7 +1069,7 @@
     "date": "2026-12-10",
     "league": "conference-league",
     "hub": true,
-    "sig": "4fae3e63bfe827f76f211750239a6fe8",
+    "sig": "669b2846439e96ebb5bd21ebafab75c9",
     "pairs": [
       [
         "632",
@@ -1277,7 +1277,7 @@
     "date": "2026-12-10",
     "league": "europa-league",
     "hub": true,
-    "sig": "78aee25a8aee1635ad28b30a88650064",
+    "sig": "995213e555eaf24781fcddbedf4a4863",
     "pairs": [
       [
         "538",
@@ -1381,7 +1381,7 @@
     "date": "2026-12-09",
     "league": "la-liga",
     "hub": true,
-    "sig": "637749a21d5af92d03b0f380956d8d13",
+    "sig": "7a59c5bdb55ed4cb2190a7fe456e84dc",
     "pairs": [
       [
         "531",
@@ -1478,7 +1478,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "d852e574928f92f175721d6079406802",
+    "sig": "155c0cc099bf5129da10b0d9faa60eb2",
     "pairs": [
       [
         "3579",
@@ -1529,5 +1529,68 @@
     "ronde": "Regular Season - 15",
     "og": "og/super-lig-speelronde-15-op-tv-11-december-2026-a8b7a3.webp",
     "og_done": "og/super-lig-speelronde-15-op-tv-11-december-2026-a8b7a3.webp"
+  },
+  "hub:keuken-kampioen-divisie-speelronde-19-op-tv-11-december-2026": {
+    "item_id": "6b1855983d0ca142308dd224",
+    "slug": "keuken-kampioen-divisie-speelronde-19-op-tv-11-december-2026",
+    "match": "Keuken Kampioen Divisie speelronde 19",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "hub": true,
+    "sig": "150a1f238f784e39969db68e241f25bd",
+    "pairs": [
+      [
+        "199",
+        "409",
+        "2026-12-11"
+      ],
+      [
+        "200",
+        "424",
+        "2026-12-11"
+      ],
+      [
+        "206",
+        "416",
+        "2026-12-11"
+      ],
+      [
+        "208",
+        "411",
+        "2026-12-11"
+      ],
+      [
+        "414",
+        "421",
+        "2026-12-11"
+      ],
+      [
+        "203",
+        "418",
+        "2026-12-11"
+      ],
+      [
+        "204",
+        "419",
+        "2026-12-11"
+      ],
+      [
+        "422",
+        "423",
+        "2026-12-11"
+      ],
+      [
+        "412",
+        "425",
+        "2026-12-11"
+      ],
+      [
+        "417",
+        "428",
+        "2026-12-11"
+      ]
+    ],
+    "ronde": "Regular Season - 19",
+    "og": "og/keuken-kampioen-divisie-speelronde-19-op-tv-11-december-2026-9a290a.webp"
   }
 }
