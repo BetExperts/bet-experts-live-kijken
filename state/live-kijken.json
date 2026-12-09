@@ -6,7 +6,7 @@
     "date": "2026-12-08",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "49e68b388c48b79cc7794aa928eb3c5b",
+    "sig": "3b702c5d14866633693bed4dc8d9e1e7",
     "pairs": [
       [
         "411",
@@ -393,16 +393,21 @@
     "date": "2026-12-09",
     "league": "champions-league",
     "hub": true,
-    "sig": "00b94219bd5a5199b15a6f4239768b35",
+    "sig": "f304e503c64526a1809ffd868edc4a02",
     "pairs": [
+      [
+        "209",
+        "759",
+        "2026-12-08"
+      ],
       [
         "13976",
         "533",
         "2026-12-08"
       ],
       [
-        "209",
-        "759",
+        "492",
+        "569",
         "2026-12-08"
       ],
       [
@@ -416,11 +421,6 @@
         "2026-12-08"
       ],
       [
-        "157",
-        "560",
-        "2026-12-08"
-      ],
-      [
         "66",
         "85",
         "2026-12-08"
@@ -431,23 +431,23 @@
         "2026-12-08"
       ],
       [
-        "492",
-        "569",
-        "2026-12-08"
-      ],
-      [
         "50",
         "529",
         "2026-12-08"
       ],
       [
-        "543",
-        "895",
-        "2026-12-09"
+        "157",
+        "560",
+        "2026-12-08"
       ],
       [
         "550",
         "656",
+        "2026-12-09"
+      ],
+      [
+        "543",
+        "895",
         "2026-12-09"
       ],
       [
@@ -549,7 +549,7 @@
     "date": "2026-12-10",
     "league": "conference-league",
     "hub": true,
-    "sig": "d3bbe7ef1e9eed8302047d022fd17501",
+    "sig": "d707cdb176d5f30d8a855b2c18ea8901",
     "pairs": [
       [
         "632",
@@ -757,7 +757,7 @@
     "date": "2026-12-10",
     "league": "europa-league",
     "hub": true,
-    "sig": "4535dd3cb0f3f022ac786cda75c18bfa",
+    "sig": "cafea29d21382126816aa977e800b45b",
     "pairs": [
       [
         "538",
@@ -861,7 +861,7 @@
     "date": "2026-12-09",
     "league": "la-liga",
     "hub": true,
-    "sig": "bcc72ebcaa40121caf055ec1f6ccca58",
+    "sig": "b24bf6881d565db9c4df7efd6ee62533",
     "pairs": [
       [
         "531",
@@ -958,7 +958,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "73db0f483a4e3e0c1d4f67f65bf8c167",
+    "sig": "24f3778e52b1ffb46e6ba76c47d07a7e",
     "pairs": [
       [
         "3579",
@@ -1017,7 +1017,7 @@
     "date": "2026-12-11",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "9d8d082a5271d07b7a08e31648f515dc",
+    "sig": "54597c49106282ee360e79666943cd4a",
     "pairs": [
       [
         "199",
@@ -1094,7 +1094,7 @@
     "date": "2026-12-13",
     "league": "bundesliga",
     "hub": true,
-    "sig": "279c1d4f78a817de009bf6d07130a71c",
+    "sig": "5c293f1b5bb9b036a75fde17be7c28aa",
     "pairs": [
       [
         "174",
@@ -1153,7 +1153,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "7f54691dd700ea922d0849141abf9b0f",
+    "sig": "a74ba82dca20293fc28ff4bc700b81da",
     "pairs": [
       [
         "494",
@@ -1217,7 +1217,7 @@
     "date": "2026-12-13",
     "league": "ligue-1",
     "hub": true,
-    "sig": "6b2eafedf702cfa9fb7514031ae6542d",
+    "sig": "267894793c552147e6796697700ef5e8",
     "pairs": [
       [
         "108",
@@ -1276,7 +1276,7 @@
     "date": "2026-12-13",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "9b62f1005cb59ec393540144a1ce5711",
+    "sig": "1c82fe420d6cd5b35280ebe5d40ae8ae",
     "pairs": [
       [
         "260",
@@ -1335,7 +1335,7 @@
     "date": "2026-12-13",
     "league": "eredivisie",
     "hub": true,
-    "sig": "8468fab82efb52f7eb43e84df33e0665",
+    "sig": "a8cd96b90b268ef5c3344f4b2d86d19d",
     "pairs": [
       [
         "205",
@@ -1394,7 +1394,7 @@
     "date": "2026-12-14",
     "league": "premier-league",
     "hub": true,
-    "sig": "8ce83bd5970641f167ed86a18df0930c",
+    "sig": "0528940ffa114bad7ea4fe6f466ccf22",
     "pairs": [
       [
         "36",
@@ -1710,5 +1710,68 @@
     "tv_sig": "Ziggo Sport|Bet365|False|True",
     "og": "og/thun-gent-live-gratis-kijken-10-12-2026-a2cc4b.webp",
     "og_done": "og/thun-gent-live-gratis-kijken-10-12-2026-a2cc4b.webp"
+  },
+  "hub:la-liga-speelronde-16-op-tv-11-december-2026": {
+    "item_id": "6b19b7c5286a612b6a2bb6cb",
+    "slug": "la-liga-speelronde-16-op-tv-11-december-2026",
+    "match": "La Liga speelronde 16",
+    "date": "2026-12-14",
+    "league": "la-liga",
+    "hub": true,
+    "sig": "8fabb18dbe46bb1eed2a2ea21992fe52",
+    "pairs": [
+      [
+        "536",
+        "797",
+        "2026-12-11"
+      ],
+      [
+        "539",
+        "542",
+        "2026-12-12"
+      ],
+      [
+        "533",
+        "728",
+        "2026-12-12"
+      ],
+      [
+        "529",
+        "535",
+        "2026-12-12"
+      ],
+      [
+        "4665",
+        "543",
+        "2026-12-12"
+      ],
+      [
+        "530",
+        "532",
+        "2026-12-13"
+      ],
+      [
+        "531",
+        "544",
+        "2026-12-13"
+      ],
+      [
+        "546",
+        "548",
+        "2026-12-13"
+      ],
+      [
+        "541",
+        "727",
+        "2026-12-13"
+      ],
+      [
+        "538",
+        "540",
+        "2026-12-14"
+      ]
+    ],
+    "ronde": "Regular Season - 16",
+    "og": "og/la-liga-speelronde-16-op-tv-11-december-2026-e88ca6.webp"
   }
 }
