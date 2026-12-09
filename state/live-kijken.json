@@ -1384,7 +1384,8 @@
       ]
     ],
     "ronde": "Regular Season - 16",
-    "og": "og/eredivisie-speelronde-16-op-tv-12-december-2026-83215a.webp"
+    "og": "og/eredivisie-speelronde-16-op-tv-12-december-2026-83215a.webp",
+    "og_done": "og/eredivisie-speelronde-16-op-tv-12-december-2026-83215a.webp"
   },
   "hub:premier-league-speelronde-15-op-tv-12-december-2026": {
     "item_id": "6b198c50dc87eab75a619f1d",
@@ -1447,6 +1448,7 @@
       ]
     ],
     "ronde": "Regular Season - 15",
-    "og": "og/premier-league-speelronde-15-op-tv-12-december-2026-cade91.webp"
+    "og": "og/premier-league-speelronde-15-op-tv-12-december-2026-cade91.webp",
+    "og_done": "og/premier-league-speelronde-15-op-tv-12-december-2026-cade91.webp"
   }
 }
