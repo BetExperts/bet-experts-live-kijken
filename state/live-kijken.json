@@ -393,7 +393,7 @@
     "date": "2026-12-09",
     "league": "champions-league",
     "hub": true,
-    "sig": "c56111c780b18262b5cf009650e48b18",
+    "sig": "b2b67986ed04ce72a8a3e926b946831a",
     "pairs": [
       [
         "209",
@@ -549,7 +549,7 @@
     "date": "2026-12-10",
     "league": "conference-league",
     "hub": true,
-    "sig": "3ac49b905240ad2b2e600919789c6b31",
+    "sig": "134ef258572502ef6bc8fc82e48a4e71",
     "pairs": [
       [
         "632",
@@ -757,7 +757,7 @@
     "date": "2026-12-10",
     "league": "europa-league",
     "hub": true,
-    "sig": "e8641cebf2e658d35abe6ea7e2add01c",
+    "sig": "216af8aafb426f560eea740f30cee1b1",
     "pairs": [
       [
         "538",
@@ -861,7 +861,7 @@
     "date": "2026-12-09",
     "league": "la-liga",
     "hub": true,
-    "sig": "54ace820c712c1333cbc4cc91044514a",
+    "sig": "2e97e7f671d80156357718b49c64d052",
     "pairs": [
       [
         "531",
@@ -958,7 +958,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "88a73179e53548d996d1ca0c65fefeb7",
+    "sig": "b563b7f1cf0d4f21840a2a9503d88642",
     "pairs": [
       [
         "3579",
@@ -1017,7 +1017,7 @@
     "date": "2026-12-11",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "800d778bb42db82b4553cc85a3d68c14",
+    "sig": "a7c85305fde99a17200a327abe3228c7",
     "pairs": [
       [
         "199",
@@ -1094,7 +1094,7 @@
     "date": "2026-12-13",
     "league": "bundesliga",
     "hub": true,
-    "sig": "4564a44d9c75f77d85700aaf7ec1d739",
+    "sig": "bc2bff62d5389387563e0df879c03226",
     "pairs": [
       [
         "174",
@@ -1153,7 +1153,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "224ab6762ab00754561f4364757bb3d2",
+    "sig": "effa9c2fda39706ac5c70316bbca6387",
     "pairs": [
       [
         "494",
@@ -1217,7 +1217,7 @@
     "date": "2026-12-13",
     "league": "ligue-1",
     "hub": true,
-    "sig": "7f7705976616ba76662c9aef94cc5cd8",
+    "sig": "4e032e9dab62e4d98cbd23d9f9612714",
     "pairs": [
       [
         "108",
@@ -1276,7 +1276,7 @@
     "date": "2026-12-13",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "8aba5077244a09aa662dcb6c3c17b2f6",
+    "sig": "7e53b71335acf10f20627bc7efacd1e5",
     "pairs": [
       [
         "260",
@@ -1718,7 +1718,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "954253c186aa19e7e68e9cdc5b473f09",
+    "sig": "a71f7d714c2b9f72277c8f9ca87364d1",
     "pairs": [
       [
         "536",
@@ -1774,5 +1774,161 @@
     "ronde": "Regular Season - 16",
     "og": "og/la-liga-speelronde-16-op-tv-11-december-2026-e88ca6.webp",
     "og_done": "og/la-liga-speelronde-16-op-tv-11-december-2026-e88ca6.webp"
+  },
+  "1584494": {
+    "item_id": "6b1aebe0d836818497fdae3a",
+    "slug": "corum-fk-amed-live-gratis-kijken-11-12-2026",
+    "match": "Çorum FK - Amed",
+    "date": "2026-12-11",
+    "league": "super-lig",
+    "provider": "TOTO",
+    "home_id": "6343",
+    "away_id": "3579",
+    "tv_sig": "|TOTO|False|False",
+    "og": "og/corum-fk-amed-live-gratis-kijken-11-12-2026-c0246d.webp"
+  },
+  "1570486": {
+    "item_id": "6b1aebe6c04211f859a26f83",
+    "slug": "elche-sevilla-live-gratis-kijken-11-12-2026",
+    "match": "Elche - Sevilla",
+    "date": "2026-12-11",
+    "league": "la-liga",
+    "provider": "TOTO",
+    "home_id": "797",
+    "away_id": "536",
+    "tv_sig": "Ziggo Sport 2|TOTO|False|False",
+    "og": "og/elche-sevilla-live-gratis-kijken-11-12-2026-0768b2.webp"
+  },
+  "1558701": {
+    "item_id": "6b1aebecdacbc5a16abf35bb",
+    "slug": "genk-oh-leuven-live-gratis-kijken-11-12-2026",
+    "match": "Genk - OH Leuven",
+    "date": "2026-12-11",
+    "league": "jupiler-pro-league",
+    "provider": "711",
+    "home_id": "742",
+    "away_id": "260",
+    "tv_sig": "DAZN|711|False|False",
+    "og": "og/genk-oh-leuven-live-gratis-kijken-11-12-2026-dd79f0.webp"
+  },
+  "1551918": {
+    "item_id": "6b1aebf4b3f512603f81f073",
+    "slug": "de-graafschap-fc-dordrecht-live-gratis-kijken-11-12-2026",
+    "match": "De Graafschap - FC Dordrecht",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "199",
+    "away_id": "409",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/de-graafschap-fc-dordrecht-live-gratis-kijken-11-12-2026-025491.webp"
+  },
+  "1551926": {
+    "item_id": "6b1aebf87c97d7a26c8c8aeb",
+    "slug": "vitesse-helmond-sport-live-gratis-kijken-11-12-2026",
+    "match": "Vitesse - Helmond Sport",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "200",
+    "away_id": "424",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/vitesse-helmond-sport-live-gratis-kijken-11-12-2026-ab2eef.webp"
+  },
+  "1551920": {
+    "item_id": "6b1aebfcf03818cc37c91efa",
+    "slug": "heracles-almelo-volendam-live-gratis-kijken-11-12-2026",
+    "match": "Heracles Almelo - FC Volendam",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "206",
+    "away_id": "416",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/heracles-almelo-volendam-live-gratis-kijken-11-12-2026-c2d097.webp"
+  },
+  "1551919": {
+    "item_id": "6b1aec029843e9d5b6a29feb",
+    "slug": "fc-emmen-jong-psv-live-gratis-kijken-11-12-2026",
+    "match": "FC Emmen - Jong PSV",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "208",
+    "away_id": "411",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/fc-emmen-jong-psv-live-gratis-kijken-11-12-2026-3809d0.webp"
+  },
+  "1551925": {
+    "item_id": "6b1aec0602fe25f807a33bb2",
+    "slug": "roda-jc-fc-den-bosch-live-gratis-kijken-11-12-2026",
+    "match": "Roda JC - FC Den Bosch",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "414",
+    "away_id": "421",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/roda-jc-fc-den-bosch-live-gratis-kijken-11-12-2026-c2a5ed.webp"
+  },
+  "1551922": {
+    "item_id": "6b1aec099fe8d627918e7341",
+    "slug": "jong-az-nac-breda-live-gratis-kijken-11-12-2026",
+    "match": "Jong AZ - NAC Breda",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "418",
+    "away_id": "203",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/jong-az-nac-breda-live-gratis-kijken-11-12-2026-f33147.webp"
+  },
+  "1551917": {
+    "item_id": "6b1aec0dfb5cd191e48f51ea",
+    "slug": "almere-city-vvv-venlo-live-gratis-kijken-11-12-2026",
+    "match": "Almere City - VVV-Venlo",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "419",
+    "away_id": "204",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/almere-city-vvv-venlo-live-gratis-kijken-11-12-2026-c07e59.webp"
+  },
+  "1551924": {
+    "item_id": "6b1aec10dacbc5a16abf425f",
+    "slug": "top-oss-fc-eindhoven-live-gratis-kijken-11-12-2026",
+    "match": "TOP Oss - FC Eindhoven",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "423",
+    "away_id": "422",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/top-oss-fc-eindhoven-live-gratis-kijken-11-12-2026-951340.webp"
+  },
+  "1551921": {
+    "item_id": "6b1aec137b9850b49d1fe0a6",
+    "slug": "jong-ajax-mvv-live-gratis-kijken-11-12-2026",
+    "match": "Jong Ajax - MVV Maastricht",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "425",
+    "away_id": "412",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/jong-ajax-mvv-live-gratis-kijken-11-12-2026-b99662.webp"
+  },
+  "1551923": {
+    "item_id": "6b1aec177f8e563cc78ec5e4",
+    "slug": "jong-fc-utrecht-rkc-waalwijk-live-gratis-kijken-11-12-2026",
+    "match": "Jong FC Utrecht - RKC Waalwijk",
+    "date": "2026-12-11",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "428",
+    "away_id": "417",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/jong-fc-utrecht-rkc-waalwijk-live-gratis-kijken-11-12-2026-e8918a.webp"
   }
 }
