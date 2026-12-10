@@ -393,7 +393,7 @@
     "date": "2026-12-09",
     "league": "champions-league",
     "hub": true,
-    "sig": "b2b67986ed04ce72a8a3e926b946831a",
+    "sig": "c56111c780b18262b5cf009650e48b18",
     "pairs": [
       [
         "209",
@@ -549,7 +549,7 @@
     "date": "2026-12-10",
     "league": "conference-league",
     "hub": true,
-    "sig": "1a60a1e680d3f299e5512b55ed5c511d",
+    "sig": "3ac49b905240ad2b2e600919789c6b31",
     "pairs": [
       [
         "632",
@@ -757,7 +757,7 @@
     "date": "2026-12-10",
     "league": "europa-league",
     "hub": true,
-    "sig": "216af8aafb426f560eea740f30cee1b1",
+    "sig": "e8641cebf2e658d35abe6ea7e2add01c",
     "pairs": [
       [
         "538",
@@ -861,7 +861,7 @@
     "date": "2026-12-09",
     "league": "la-liga",
     "hub": true,
-    "sig": "2e97e7f671d80156357718b49c64d052",
+    "sig": "54ace820c712c1333cbc4cc91044514a",
     "pairs": [
       [
         "531",
@@ -958,7 +958,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "0ee1602e767a93cb361b182656e748c6",
+    "sig": "88a73179e53548d996d1ca0c65fefeb7",
     "pairs": [
       [
         "3579",
@@ -1017,7 +1017,7 @@
     "date": "2026-12-11",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "59ef6d2baf44afa4b1ab30717de2d717",
+    "sig": "800d778bb42db82b4553cc85a3d68c14",
     "pairs": [
       [
         "199",
@@ -1094,7 +1094,7 @@
     "date": "2026-12-13",
     "league": "bundesliga",
     "hub": true,
-    "sig": "bc2bff62d5389387563e0df879c03226",
+    "sig": "4564a44d9c75f77d85700aaf7ec1d739",
     "pairs": [
       [
         "174",
@@ -1153,7 +1153,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "effa9c2fda39706ac5c70316bbca6387",
+    "sig": "224ab6762ab00754561f4364757bb3d2",
     "pairs": [
       [
         "494",
@@ -1217,7 +1217,7 @@
     "date": "2026-12-13",
     "league": "ligue-1",
     "hub": true,
-    "sig": "4e032e9dab62e4d98cbd23d9f9612714",
+    "sig": "7f7705976616ba76662c9aef94cc5cd8",
     "pairs": [
       [
         "108",
@@ -1276,7 +1276,7 @@
     "date": "2026-12-13",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "5965d1817943aea9c35c25b9066d6c78",
+    "sig": "8aba5077244a09aa662dcb6c3c17b2f6",
     "pairs": [
       [
         "260",
@@ -1718,7 +1718,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "46c8babbee440505f0d50a4c0b58cf24",
+    "sig": "954253c186aa19e7e68e9cdc5b473f09",
     "pairs": [
       [
         "536",
