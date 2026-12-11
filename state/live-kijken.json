@@ -958,7 +958,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "ddd32237b593aaf99e946ed9573dcede",
+    "sig": "66d1215ff43794af1bd18a2daa875a0b",
     "pairs": [
       [
         "3579",
@@ -1017,16 +1017,26 @@
     "date": "2026-12-11",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "118ae4d243cb2d1b5706e2cc3072b28f",
+    "sig": "dc224f82421b4ff08e8b735c69b6a310",
     "pairs": [
       [
-        "199",
-        "409",
+        "412",
+        "425",
         "2026-12-11"
       ],
       [
-        "200",
-        "424",
+        "417",
+        "428",
+        "2026-12-11"
+      ],
+      [
+        "422",
+        "423",
+        "2026-12-11"
+      ],
+      [
+        "414",
+        "421",
         "2026-12-11"
       ],
       [
@@ -1040,33 +1050,23 @@
         "2026-12-11"
       ],
       [
-        "414",
-        "421",
-        "2026-12-11"
-      ],
-      [
         "203",
         "418",
         "2026-12-11"
       ],
       [
+        "200",
+        "424",
+        "2026-12-11"
+      ],
+      [
+        "199",
+        "409",
+        "2026-12-11"
+      ],
+      [
         "204",
         "419",
-        "2026-12-11"
-      ],
-      [
-        "422",
-        "423",
-        "2026-12-11"
-      ],
-      [
-        "412",
-        "425",
-        "2026-12-11"
-      ],
-      [
-        "417",
-        "428",
         "2026-12-11"
       ]
     ],
@@ -1094,7 +1094,7 @@
     "date": "2026-12-13",
     "league": "bundesliga",
     "hub": true,
-    "sig": "6b4d60cf0b8f50773aec2c43403f6321",
+    "sig": "e5abe9bac6a3572fff74fdd9f35c2a03",
     "pairs": [
       [
         "174",
@@ -1153,7 +1153,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "4876a6cf653f14bee7c90b3ada92c504",
+    "sig": "9559bed151277b6f847481d7b03595db",
     "pairs": [
       [
         "494",
@@ -1217,7 +1217,7 @@
     "date": "2026-12-13",
     "league": "ligue-1",
     "hub": true,
-    "sig": "9d2f371544456f7d9aa33ddabb85c117",
+    "sig": "26eb9cd06e96888d02431a6c48eb4f47",
     "pairs": [
       [
         "108",
@@ -1276,7 +1276,7 @@
     "date": "2026-12-13",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "f08a485746bd43f2308fa91f1f9d80d3",
+    "sig": "2c9327825551e8ab543a44f4dadb372b",
     "pairs": [
       [
         "260",
@@ -1335,7 +1335,7 @@
     "date": "2026-12-13",
     "league": "eredivisie",
     "hub": true,
-    "sig": "4221a543a21e8f15fb296eda4975ff0d",
+    "sig": "9b87cd61f3cdfa3f0630d49c341c27c4",
     "pairs": [
       [
         "205",
@@ -1394,7 +1394,7 @@
     "date": "2026-12-14",
     "league": "premier-league",
     "hub": true,
-    "sig": "a0ac1230f970b6db0f3e1ce4fe1f466d",
+    "sig": "156042486de9b453b0c6a7792ff46815",
     "pairs": [
       [
         "36",
@@ -1718,7 +1718,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "2002b69bc147f248c9a4580991a5bdc2",
+    "sig": "e55dc0604faf719af0f444b2ee20cc42",
     "pairs": [
       [
         "536",
@@ -2216,5 +2216,53 @@
     "tv_sig": "ESPN|Bet365|False|True",
     "og": "og/pec-zwolle-excelsior-live-gratis-kijken-12-12-2026-3abc99.webp",
     "og_done": "og/pec-zwolle-excelsior-live-gratis-kijken-12-12-2026-3abc99.webp"
+  },
+  "hub:keuken-kampioen-divisie-speelronde-17-op-tv-29-november-2026": {
+    "item_id": "6b1c85a7d98d7ce46c471007",
+    "slug": "keuken-kampioen-divisie-speelronde-17-op-tv-29-november-2026",
+    "match": "Keuken Kampioen Divisie speelronde 17",
+    "date": "2026-12-14",
+    "league": "eerste-divisie",
+    "hub": true,
+    "sig": "aedc1ea3fb9452272c075e0f04fc5b0b",
+    "pairs": [
+      [
+        "199",
+        "414",
+        "2026-11-29"
+      ],
+      [
+        "419",
+        "428",
+        "2026-12-07"
+      ],
+      [
+        "418",
+        "423",
+        "2026-12-07"
+      ],
+      [
+        "200",
+        "409",
+        "2026-12-07"
+      ],
+      [
+        "204",
+        "417",
+        "2026-12-08"
+      ],
+      [
+        "208",
+        "424",
+        "2026-12-14"
+      ],
+      [
+        "416",
+        "422",
+        "2026-12-14"
+      ]
+    ],
+    "ronde": "Regular Season - 17",
+    "og": "og/keuken-kampioen-divisie-speelronde-17-op-tv-29-november-2026-d3e78e.webp"
   }
 }
