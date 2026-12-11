@@ -958,7 +958,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "9c00c3afe04504e8c4d54b1c5077e6d8",
+    "sig": "ddd32237b593aaf99e946ed9573dcede",
     "pairs": [
       [
         "3579",
@@ -1094,7 +1094,7 @@
     "date": "2026-12-13",
     "league": "bundesliga",
     "hub": true,
-    "sig": "5f96e130c03704972bf6c333f71726ca",
+    "sig": "6b4d60cf0b8f50773aec2c43403f6321",
     "pairs": [
       [
         "174",
@@ -1217,7 +1217,7 @@
     "date": "2026-12-13",
     "league": "ligue-1",
     "hub": true,
-    "sig": "462aa1ecd8ca9954b6280d48929e07d0",
+    "sig": "9d2f371544456f7d9aa33ddabb85c117",
     "pairs": [
       [
         "108",
@@ -1276,7 +1276,7 @@
     "date": "2026-12-13",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "ca45f6992dadd2e8fc8bef93fa6d8804",
+    "sig": "f08a485746bd43f2308fa91f1f9d80d3",
     "pairs": [
       [
         "260",
@@ -1335,7 +1335,7 @@
     "date": "2026-12-13",
     "league": "eredivisie",
     "hub": true,
-    "sig": "015051e3bd2586c93c995874a461d551",
+    "sig": "4221a543a21e8f15fb296eda4975ff0d",
     "pairs": [
       [
         "205",
@@ -1394,7 +1394,7 @@
     "date": "2026-12-14",
     "league": "premier-league",
     "hub": true,
-    "sig": "8aa21741bd1283224f55920cd7d75366",
+    "sig": "a0ac1230f970b6db0f3e1ce4fe1f466d",
     "pairs": [
       [
         "36",
@@ -1718,7 +1718,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "f8341cf4845aef9a09f3ad2f371201a6",
+    "sig": "2002b69bc147f248c9a4580991a5bdc2",
     "pairs": [
       [
         "536",
@@ -1943,5 +1943,257 @@
     "tv_sig": "ESPN|Bet365|False|True",
     "og": "og/jong-fc-utrecht-rkc-waalwijk-live-gratis-kijken-11-12-2026-e8918a.webp",
     "og_done": "og/jong-fc-utrecht-rkc-waalwijk-live-gratis-kijken-11-12-2026-e8918a.webp"
+  },
+  "1584495": {
+    "item_id": "6b1c3d65ab5c2518368e9d64",
+    "slug": "erzurumspor-kasimpasa-live-gratis-kijken-12-12-2026",
+    "match": "Erzurumspor FK - Kasımpaşa",
+    "date": "2026-12-12",
+    "league": "super-lig",
+    "provider": "Starcasino",
+    "home_id": "1009",
+    "away_id": "1004",
+    "tv_sig": "|Starcasino|False|False",
+    "og": "og/erzurumspor-kasimpasa-live-gratis-kijken-12-12-2026-6883ad.webp"
+  },
+  "1584493": {
+    "item_id": "6b1c3d69e3f69f97b0dd828d",
+    "slug": "alanyaspor-samsunspor-live-gratis-kijken-12-12-2026",
+    "match": "Alanyaspor - Samsunspor",
+    "date": "2026-12-12",
+    "league": "super-lig",
+    "provider": "Starcasino",
+    "home_id": "996",
+    "away_id": "3603",
+    "tv_sig": "|Starcasino|False|False",
+    "og": "og/alanyaspor-samsunspor-live-gratis-kijken-12-12-2026-478d35.webp"
+  },
+  "1584496": {
+    "item_id": "6b1c3d6ce392741543827d2e",
+    "slug": "eyupspor-galatasaray-live-gratis-kijken-12-12-2026",
+    "match": "Eyüpspor - Galatasaray",
+    "date": "2026-12-12",
+    "league": "super-lig",
+    "provider": "TOTO",
+    "home_id": "3588",
+    "away_id": "645",
+    "tv_sig": "|TOTO|False|False",
+    "og": "og/eyupspor-galatasaray-live-gratis-kijken-12-12-2026-588ea5.webp"
+  },
+  "1570492": {
+    "item_id": "6b1c3d7071437a593efc1de9",
+    "slug": "villarreal-rayo-vallecano-live-gratis-kijken-12-12-2026",
+    "match": "Villarreal - Rayo Vallecano",
+    "date": "2026-12-12",
+    "league": "la-liga",
+    "provider": "TOTO",
+    "home_id": "533",
+    "away_id": "728",
+    "tv_sig": "Ziggo Sport|TOTO|False|False",
+    "og": "og/villarreal-rayo-vallecano-live-gratis-kijken-12-12-2026-10c9ba.webp"
+  },
+  "1570489": {
+    "item_id": "6b1c3d747598bda219bc9611",
+    "slug": "malaga-fc-barcelona-live-gratis-kijken-12-12-2026",
+    "match": "Malaga - Barcelona",
+    "date": "2026-12-12",
+    "league": "la-liga",
+    "provider": "TOTO",
+    "home_id": "535",
+    "away_id": "529",
+    "tv_sig": "Ziggo Sport|TOTO|False|False",
+    "og": "og/malaga-fc-barcelona-live-gratis-kijken-12-12-2026-95b9b6.webp"
+  },
+  "1570484": {
+    "item_id": "6b1c3d777dd2afd8e7b5e9e5",
+    "slug": "real-betis-racing-santander-live-gratis-kijken-12-12-2026",
+    "match": "Real Betis - Racing Santander",
+    "date": "2026-12-12",
+    "league": "la-liga",
+    "provider": "TOTO",
+    "home_id": "543",
+    "away_id": "4665",
+    "tv_sig": "Ziggo Sport|TOTO|False|False",
+    "og": "og/real-betis-racing-santander-live-gratis-kijken-12-12-2026-2f9bc8.webp"
+  },
+  "1558705": {
+    "item_id": "6b1c3d7bf90f64ca3722ee8b",
+    "slug": "la-louviere-antwerp-live-gratis-kijken-12-12-2026",
+    "match": "RAAL La Louvière - Antwerp",
+    "date": "2026-12-12",
+    "league": "jupiler-pro-league",
+    "provider": "711",
+    "home_id": "5902",
+    "away_id": "740",
+    "tv_sig": "DAZN|711|False|False",
+    "og": "og/la-louviere-antwerp-live-gratis-kijken-12-12-2026-35a158.webp"
+  },
+  "1558706": {
+    "item_id": "6b1c3d7fa1ef5f5eaa60c5fb",
+    "slug": "zulte-waregem-standard-liege-live-gratis-kijken-12-12-2026",
+    "match": "Zulte Waregem - Standard Liege",
+    "date": "2026-12-12",
+    "league": "jupiler-pro-league",
+    "provider": "711",
+    "home_id": "600",
+    "away_id": "733",
+    "tv_sig": "DAZN|711|False|False",
+    "og": "og/zulte-waregem-standard-liege-live-gratis-kijken-12-12-2026-a29f19.webp"
+  },
+  "1557514": {
+    "item_id": "6b1c3d83709ff89e8e1e5f19",
+    "slug": "liverpool-leeds-united-live-gratis-kijken-12-12-2026",
+    "match": "Liverpool - Leeds",
+    "date": "2026-12-12",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "40",
+    "away_id": "63",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/liverpool-leeds-united-live-gratis-kijken-12-12-2026-df54c2.webp"
+  },
+  "1557513": {
+    "item_id": "6b1c3d87ab578eccc0eab87d",
+    "slug": "ipswich-town-newcastle-united-live-gratis-kijken-12-12-2026",
+    "match": "Ipswich - Newcastle",
+    "date": "2026-12-12",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "57",
+    "away_id": "34",
+    "tv_sig": "Viaplay TV en Viaplay|Bet365|False|True",
+    "og": "og/ipswich-town-newcastle-united-live-gratis-kijken-12-12-2026-aabfb9.webp"
+  },
+  "1557515": {
+    "item_id": "6b1c3d8aa1ef5f5eaa60c80a",
+    "slug": "manchester-city-chelsea-live-gratis-kijken-12-12-2026",
+    "match": "Manchester City - Chelsea",
+    "date": "2026-12-12",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "50",
+    "away_id": "49",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/manchester-city-chelsea-live-gratis-kijken-12-12-2026-19cbe9.webp"
+  },
+  "1575250": {
+    "item_id": "6b1c3d8d8010e8e8eb8eac81",
+    "slug": "borussia-dortmund-augsburg-live-gratis-kijken-12-12-2026",
+    "match": "Borussia Dortmund - FC Augsburg",
+    "date": "2026-12-12",
+    "league": "bundesliga",
+    "provider": "711",
+    "home_id": "165",
+    "away_id": "170",
+    "tv_sig": "Viaplay|711|False|False",
+    "og": "og/borussia-dortmund-augsburg-live-gratis-kijken-12-12-2026-c360be.webp"
+  },
+  "1575251": {
+    "item_id": "6b1c3d917598bda219bc9e9d",
+    "slug": "stuttgart-union-berlin-live-gratis-kijken-12-12-2026",
+    "match": "VfB Stuttgart - Union Berlin",
+    "date": "2026-12-12",
+    "league": "bundesliga",
+    "provider": "711",
+    "home_id": "172",
+    "away_id": "182",
+    "tv_sig": "Viaplay|711|False|False",
+    "og": "og/stuttgart-union-berlin-live-gratis-kijken-12-12-2026-a8f54f.webp"
+  },
+  "1575254": {
+    "item_id": "6b1c3d95f90f64ca3722f70a",
+    "slug": "fc-koln-rb-leipzig-live-gratis-kijken-12-12-2026",
+    "match": "1. FC Köln - RB Leipzig",
+    "date": "2026-12-12",
+    "league": "bundesliga",
+    "provider": "711",
+    "home_id": "192",
+    "away_id": "173",
+    "tv_sig": "Viaplay|711|False|False",
+    "og": "og/fc-koln-rb-leipzig-live-gratis-kijken-12-12-2026-586d7e.webp"
+  },
+  "1575249": {
+    "item_id": "6b1c3d987f8238624f6868ca",
+    "slug": "borussia-monchengladbach-eintracht-frankfurt-live-gratis-kijken-12-12-2026",
+    "match": "Borussia Mönchengladbach - Eintracht Frankfurt",
+    "date": "2026-12-12",
+    "league": "bundesliga",
+    "provider": "711",
+    "home_id": "163",
+    "away_id": "169",
+    "tv_sig": "Viaplay TV en Viaplay|711|False|False",
+    "og": "og/borussia-monchengladbach-eintracht-frankfurt-live-gratis-kijken-12-12-2026-a2e571.webp"
+  },
+  "1552852": {
+    "item_id": "6b1c3d9c6cd589ebda2a3b12",
+    "slug": "paris-saint-germain-psg-paris-fc-live-gratis-kijken-12-12-2026",
+    "match": "Paris Saint-Germain - Paris FC",
+    "date": "2026-12-12",
+    "league": "ligue-1",
+    "provider": "711",
+    "home_id": "85",
+    "away_id": "114",
+    "tv_sig": "Viaplay|711|False|False",
+    "og": "og/paris-saint-germain-psg-paris-fc-live-gratis-kijken-12-12-2026-49f12d.webp"
+  },
+  "1552851": {
+    "item_id": "6b1c3da029d8fa9e938b2ba6",
+    "slug": "ogc-nice-lens-live-gratis-kijken-12-12-2026",
+    "match": "Nice - Lens",
+    "date": "2026-12-12",
+    "league": "ligue-1",
+    "provider": "Starcasino",
+    "home_id": "84",
+    "away_id": "116",
+    "tv_sig": "Viaplay TV en Viaplay|Starcasino|False|False",
+    "og": "og/ogc-nice-lens-live-gratis-kijken-12-12-2026-266ccb.webp"
+  },
+  "1575568": {
+    "item_id": "6b1c3da3681b04dfd4697842",
+    "slug": "gil-vicente-sporting-cp-live-gratis-kijken-12-12-2026",
+    "match": "GIL Vicente - Sporting Portugal",
+    "date": "2026-12-12",
+    "league": "primeira-liga",
+    "provider": "Bet365",
+    "home_id": "762",
+    "away_id": "228",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/gil-vicente-sporting-cp-live-gratis-kijken-12-12-2026-bc4e3d.webp"
+  },
+  "1552258": {
+    "item_id": "6b1c3da8e7f5de877d9f26e4",
+    "slug": "fc-utrecht-fortuna-sittard-live-gratis-kijken-12-12-2026",
+    "match": "FC Utrecht - Fortuna Sittard",
+    "date": "2026-12-12",
+    "league": "eredivisie",
+    "provider": "Bet365",
+    "home_id": "207",
+    "away_id": "205",
+    "tv_sig": "ESPN 2|Bet365|False|True",
+    "og": "og/fc-utrecht-fortuna-sittard-live-gratis-kijken-12-12-2026-98d1e6.webp"
+  },
+  "1552255": {
+    "item_id": "6b1c3daa71437a593efc2e5b",
+    "slug": "heerenveen-go-ahead-eagles-live-gratis-kijken-12-12-2026",
+    "match": "sc Heerenveen - Go Ahead Eagles",
+    "date": "2026-12-12",
+    "league": "eredivisie",
+    "provider": "Bet365",
+    "home_id": "210",
+    "away_id": "410",
+    "tv_sig": "ESPN Extra|Bet365|False|True",
+    "og": "og/heerenveen-go-ahead-eagles-live-gratis-kijken-12-12-2026-6f695a.webp"
+  },
+  "1552260": {
+    "item_id": "6b1c3dae206eaa02f2b6695b",
+    "slug": "pec-zwolle-excelsior-live-gratis-kijken-12-12-2026",
+    "match": "PEC Zwolle - Excelsior",
+    "date": "2026-12-12",
+    "league": "eredivisie",
+    "provider": "Bet365",
+    "home_id": "193",
+    "away_id": "196",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/pec-zwolle-excelsior-live-gratis-kijken-12-12-2026-3abc99.webp"
   }
 }
