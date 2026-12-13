@@ -2679,7 +2679,8 @@
     "home_id": "3573",
     "away_id": "549",
     "tv_sig": "|TOTO|False|False",
-    "og": "og/gaziantep-besiktas-live-gratis-kijken-14-12-2026-0c4121.webp"
+    "og": "og/gaziantep-besiktas-live-gratis-kijken-14-12-2026-0c4121.webp",
+    "og_done": "og/gaziantep-besiktas-live-gratis-kijken-14-12-2026-0c4121.webp"
   },
   "1550227": {
     "item_id": "6b1ee075a84604c63b4db2fa",
@@ -2691,7 +2692,8 @@
     "home_id": "499",
     "away_id": "495",
     "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/atalanta-genoa-live-gratis-kijken-14-12-2026-177abd.webp"
+    "og": "og/atalanta-genoa-live-gratis-kijken-14-12-2026-177abd.webp",
+    "og_done": "og/atalanta-genoa-live-gratis-kijken-14-12-2026-177abd.webp"
   },
   "1550231": {
     "item_id": "6b1ee078fb5c3b30128db84e",
@@ -2703,7 +2705,8 @@
     "home_id": "496",
     "away_id": "1579",
     "tv_sig": "Ziggo Sport 2|Bet365|False|True",
-    "og": "og/juventus-monza-live-gratis-kijken-14-12-2026-525ef3.webp"
+    "og": "og/juventus-monza-live-gratis-kijken-14-12-2026-525ef3.webp",
+    "og_done": "og/juventus-monza-live-gratis-kijken-14-12-2026-525ef3.webp"
   },
   "1557512": {
     "item_id": "6b1ee07bba86a38607129530",
@@ -2715,7 +2718,8 @@
     "home_id": "64",
     "away_id": "47",
     "tv_sig": "Viaplay en Prime Video|Bet365|False|True",
-    "og": "og/hull-city-tottenham-live-gratis-kijken-14-12-2026-c0fc35.webp"
+    "og": "og/hull-city-tottenham-live-gratis-kijken-14-12-2026-c0fc35.webp",
+    "og_done": "og/hull-city-tottenham-live-gratis-kijken-14-12-2026-c0fc35.webp"
   },
   "1575564": {
     "item_id": "6b1ee07ea6d6b6275ee863d6",
@@ -2727,7 +2731,8 @@
     "home_id": "211",
     "away_id": "217",
     "tv_sig": "Ziggo Sport 3|Bet365|False|True",
-    "og": "og/benfica-sporting-braga-live-gratis-kijken-14-12-2026-8bbab9.webp"
+    "og": "og/benfica-sporting-braga-live-gratis-kijken-14-12-2026-8bbab9.webp",
+    "og_done": "og/benfica-sporting-braga-live-gratis-kijken-14-12-2026-8bbab9.webp"
   },
   "1551904": {
     "item_id": "6b1ee08258d6cc311fe00ea2",
@@ -2739,7 +2744,8 @@
     "home_id": "208",
     "away_id": "424",
     "tv_sig": "ESPN|Bet365|False|True",
-    "og": "og/fc-emmen-helmond-sport-live-gratis-kijken-14-12-2026-99abcf.webp"
+    "og": "og/fc-emmen-helmond-sport-live-gratis-kijken-14-12-2026-99abcf.webp",
+    "og_done": "og/fc-emmen-helmond-sport-live-gratis-kijken-14-12-2026-99abcf.webp"
   },
   "1551905": {
     "item_id": "6b1ee085dcd4bf0df8caafdb",
@@ -2751,6 +2757,7 @@
     "home_id": "416",
     "away_id": "422",
     "tv_sig": "ESPN|Bet365|False|True",
-    "og": "og/volendam-fc-eindhoven-live-gratis-kijken-14-12-2026-de8b37.webp"
+    "og": "og/volendam-fc-eindhoven-live-gratis-kijken-14-12-2026-de8b37.webp",
+    "og_done": "og/volendam-fc-eindhoven-live-gratis-kijken-14-12-2026-de8b37.webp"
   }
 }
