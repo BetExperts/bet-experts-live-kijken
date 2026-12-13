@@ -958,7 +958,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "f6f9b29708984fe47b801f1cc4e99f4d",
+    "sig": "a90686598684c24d6dc80bfb5e5f0ce2",
     "pairs": [
       [
         "3579",
@@ -1094,17 +1094,12 @@
     "date": "2026-12-13",
     "league": "bundesliga",
     "hub": true,
-    "sig": "b53eead18124431d326deec40cec92c4",
+    "sig": "dd4fb0f8a5a688a3c878f391671cdbc5",
     "pairs": [
       [
         "174",
         "175",
         "2026-12-11"
-      ],
-      [
-        "172",
-        "182",
-        "2026-12-12"
       ],
       [
         "1660",
@@ -1119,6 +1114,11 @@
       [
         "173",
         "192",
+        "2026-12-12"
+      ],
+      [
+        "172",
+        "182",
         "2026-12-12"
       ],
       [
@@ -1153,7 +1153,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "e2dba162e91af7be76bac6481b3d8d36",
+    "sig": "a79130a405a973eb00064c57d445a94f",
     "pairs": [
       [
         "494",
@@ -1217,7 +1217,7 @@
     "date": "2026-12-13",
     "league": "ligue-1",
     "hub": true,
-    "sig": "0ba4130cf3469e9ce4ecf00a92d503d8",
+    "sig": "ac440863d9d1f3f5848c9dfb6121eaed",
     "pairs": [
       [
         "108",
@@ -1235,6 +1235,11 @@
         "2026-12-12"
       ],
       [
+        "106",
+        "110",
+        "2026-12-12"
+      ],
+      [
         "116",
         "84",
         "2026-12-12"
@@ -1242,11 +1247,6 @@
       [
         "77",
         "95",
-        "2026-12-12"
-      ],
-      [
-        "106",
-        "110",
         "2026-12-12"
       ],
       [
@@ -1276,7 +1276,7 @@
     "date": "2026-12-13",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "8376d752d4b8cf27eee0c2f002c7f0da",
+    "sig": "5bec417ad45b58aff62f840e8d59a273",
     "pairs": [
       [
         "260",
@@ -1335,7 +1335,7 @@
     "date": "2026-12-13",
     "league": "eredivisie",
     "hub": true,
-    "sig": "7f032c055dbe826be39e94a24e09672e",
+    "sig": "2d22a649c57c2ddda57093b2cee34910",
     "pairs": [
       [
         "205",
@@ -1358,13 +1358,13 @@
         "2026-12-13"
       ],
       [
-        "202",
-        "209",
+        "195",
+        "198",
         "2026-12-13"
       ],
       [
-        "195",
-        "198",
+        "202",
+        "209",
         "2026-12-13"
       ],
       [
@@ -1394,7 +1394,7 @@
     "date": "2026-12-14",
     "league": "premier-league",
     "hub": true,
-    "sig": "cbfe192c162b9953f6064792a7097d14",
+    "sig": "b56b929b6ef4ba59ff13985d126ffec1",
     "pairs": [
       [
         "36",
@@ -1718,7 +1718,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "fabe9f028418d8b027551f512eac5584",
+    "sig": "1a950cb27625d52a0182bf367b820e7c",
     "pairs": [
       [
         "536",
@@ -2224,7 +2224,7 @@
     "date": "2026-12-14",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "0a714d34e01aa3c1ebbcc4e7a8630fab",
+    "sig": "7cb977e380b5cb308188dc9e6d218fe3",
     "pairs": [
       [
         "199",
@@ -2668,5 +2668,89 @@
     "tv_sig": "ESPN|Bet365|False|True",
     "og": "og/ajax-sc-cambuur-live-gratis-kijken-13-12-2026-e6c911.webp",
     "og_done": "og/ajax-sc-cambuur-live-gratis-kijken-13-12-2026-e6c911.webp"
+  },
+  "1584498": {
+    "item_id": "6b1ee070d9c0e59655fd9a53",
+    "slug": "gaziantep-besiktas-live-gratis-kijken-14-12-2026",
+    "match": "Gaziantep FK - Beşiktaş",
+    "date": "2026-12-14",
+    "league": "super-lig",
+    "provider": "TOTO",
+    "home_id": "3573",
+    "away_id": "549",
+    "tv_sig": "|TOTO|False|False",
+    "og": "og/gaziantep-besiktas-live-gratis-kijken-14-12-2026-0c4121.webp"
+  },
+  "1550227": {
+    "item_id": "6b1ee075a84604c63b4db2fa",
+    "slug": "atalanta-genoa-live-gratis-kijken-14-12-2026",
+    "match": "Atalanta - Genoa",
+    "date": "2026-12-14",
+    "league": "serie-a",
+    "provider": "Bet365",
+    "home_id": "499",
+    "away_id": "495",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/atalanta-genoa-live-gratis-kijken-14-12-2026-177abd.webp"
+  },
+  "1550231": {
+    "item_id": "6b1ee078fb5c3b30128db84e",
+    "slug": "juventus-monza-live-gratis-kijken-14-12-2026",
+    "match": "Juventus - Monza",
+    "date": "2026-12-14",
+    "league": "serie-a",
+    "provider": "Bet365",
+    "home_id": "496",
+    "away_id": "1579",
+    "tv_sig": "Ziggo Sport 2|Bet365|False|True",
+    "og": "og/juventus-monza-live-gratis-kijken-14-12-2026-525ef3.webp"
+  },
+  "1557512": {
+    "item_id": "6b1ee07bba86a38607129530",
+    "slug": "hull-city-tottenham-live-gratis-kijken-14-12-2026",
+    "match": "Hull City - Tottenham",
+    "date": "2026-12-14",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "64",
+    "away_id": "47",
+    "tv_sig": "Viaplay en Prime Video|Bet365|False|True",
+    "og": "og/hull-city-tottenham-live-gratis-kijken-14-12-2026-c0fc35.webp"
+  },
+  "1575564": {
+    "item_id": "6b1ee07ea6d6b6275ee863d6",
+    "slug": "benfica-sporting-braga-live-gratis-kijken-14-12-2026",
+    "match": "Benfica - SC Braga",
+    "date": "2026-12-14",
+    "league": "primeira-liga",
+    "provider": "Bet365",
+    "home_id": "211",
+    "away_id": "217",
+    "tv_sig": "Ziggo Sport 3|Bet365|False|True",
+    "og": "og/benfica-sporting-braga-live-gratis-kijken-14-12-2026-8bbab9.webp"
+  },
+  "1551904": {
+    "item_id": "6b1ee08258d6cc311fe00ea2",
+    "slug": "fc-emmen-helmond-sport-live-gratis-kijken-14-12-2026",
+    "match": "FC Emmen - Helmond Sport",
+    "date": "2026-12-14",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "208",
+    "away_id": "424",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/fc-emmen-helmond-sport-live-gratis-kijken-14-12-2026-99abcf.webp"
+  },
+  "1551905": {
+    "item_id": "6b1ee085dcd4bf0df8caafdb",
+    "slug": "volendam-fc-eindhoven-live-gratis-kijken-14-12-2026",
+    "match": "FC Volendam - FC Eindhoven",
+    "date": "2026-12-14",
+    "league": "eerste-divisie",
+    "provider": "Bet365",
+    "home_id": "416",
+    "away_id": "422",
+    "tv_sig": "ESPN|Bet365|False|True",
+    "og": "og/volendam-fc-eindhoven-live-gratis-kijken-14-12-2026-de8b37.webp"
   }
 }
