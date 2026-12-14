@@ -1153,7 +1153,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "0d08788a72d40e17c9a5f2adaf885b9b",
+    "sig": "d7956dbccf7757f21d9ee068d9776cfc",
     "pairs": [
       [
         "494",
@@ -1276,7 +1276,7 @@
     "date": "2026-12-13",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "f5b8d8ec071abaf938cdabad1fa2e4a2",
+    "sig": "68f29e854df30b902ec46d21c8fc6ce6",
     "pairs": [
       [
         "260",
@@ -1332,10 +1332,10 @@
     "item_id": "6b198c4cc9a965d17b7bdad8",
     "slug": "eredivisie-speelronde-16-op-tv-12-december-2026",
     "match": "Eredivisie speelronde 16",
-    "date": "2026-12-13",
+    "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "f5e2fbfcad753fdadaf751ef71ad484c",
+    "sig": "8a1be56c49ed8c70785538c6626e7ff4",
     "pairs": [
       [
         "205",
@@ -1373,14 +1373,14 @@
         "2026-12-13"
       ],
       [
-        "415",
-        "426",
-        "2026-12-13"
-      ],
-      [
         "194",
         "420",
         "2026-12-13"
+      ],
+      [
+        "415",
+        "426",
+        "2027-02-06"
       ]
     ],
     "ronde": "Regular Season - 16",
@@ -1394,7 +1394,7 @@
     "date": "2026-12-14",
     "league": "premier-league",
     "hub": true,
-    "sig": "30933a3b7991086b50d0dc41751e4331",
+    "sig": "4dfa1e4b574063fbf5e72cdaf1007a51",
     "pairs": [
       [
         "36",
@@ -1718,7 +1718,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "35a45c9a35ef795e87a5c08046400f01",
+    "sig": "11c3a002c9c1361c85a6cd4872909844",
     "pairs": [
       [
         "536",
@@ -2224,7 +2224,7 @@
     "date": "2026-12-14",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "27d560a547bf14eb015e0d46eb9bac68",
+    "sig": "642e12dc55a292196e59e2e186b35091",
     "pairs": [
       [
         "199",
