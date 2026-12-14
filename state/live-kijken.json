@@ -958,7 +958,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "7ece3db0ade73caafa4e932ef87b4a98",
+    "sig": "e5d8d538b538788ca34f96b9eaa1740e",
     "pairs": [
       [
         "3579",
@@ -2759,5 +2759,17 @@
     "tv_sig": "ESPN|Bet365|False|True",
     "og": "og/volendam-fc-eindhoven-live-gratis-kijken-14-12-2026-de8b37.webp",
     "og_done": "og/volendam-fc-eindhoven-live-gratis-kijken-14-12-2026-de8b37.webp"
+  },
+  "1647903": {
+    "item_id": "6b2031efb6ea256f8008acfb",
+    "slug": "manchester-city-bradford-live-gratis-kijken-15-12-2026",
+    "match": "Manchester City - Bradford",
+    "date": "2026-12-15",
+    "league": "efl-cup",
+    "provider": "Bet365",
+    "home_id": "50",
+    "away_id": "1343",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/manchester-city-bradford-live-gratis-kijken-15-12-2026-50fdfb.webp"
   }
 }
