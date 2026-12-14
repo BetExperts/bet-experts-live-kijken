@@ -958,7 +958,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "7ece3db0ade73caafa4e932ef87b4a98",
+    "sig": "0f188a61f44cfc74b3e044790038cbd8",
     "pairs": [
       [
         "3579",
@@ -1094,7 +1094,7 @@
     "date": "2026-12-13",
     "league": "bundesliga",
     "hub": true,
-    "sig": "45a7c87b293ae128c13c970fc8203ee9",
+    "sig": "81d647e7e30f9c38b2caecb530683637",
     "pairs": [
       [
         "174",
@@ -1153,7 +1153,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "203533986d0643b578bbf1c1eb7a9d85",
+    "sig": "fba70f92f9e0e5b5ea7272997d4eaea3",
     "pairs": [
       [
         "494",
@@ -1217,7 +1217,7 @@
     "date": "2026-12-13",
     "league": "ligue-1",
     "hub": true,
-    "sig": "a2b86ad47f122dc0d8348a4669fabfaf",
+    "sig": "7e087d9e69aa190f0db4aaf6d94c7a52",
     "pairs": [
       [
         "108",
@@ -1276,7 +1276,7 @@
     "date": "2026-12-13",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "01b262272c96c8175061085879bb1082",
+    "sig": "75c10458cbd69e5481d427739aac2200",
     "pairs": [
       [
         "260",
@@ -1335,7 +1335,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "8a1be56c49ed8c70785538c6626e7ff4",
+    "sig": "0be18a87ddebb310f1d523115c66654f",
     "pairs": [
       [
         "205",
@@ -1394,16 +1394,11 @@
     "date": "2026-12-14",
     "league": "premier-league",
     "hub": true,
-    "sig": "3ac3de9bbad1f00b2951ea71205b3b0d",
+    "sig": "ef115d1e0914c902884b09aebd26ec84",
     "pairs": [
       [
         "36",
         "55",
-        "2026-12-12"
-      ],
-      [
-        "34",
-        "57",
         "2026-12-12"
       ],
       [
@@ -1412,18 +1407,23 @@
         "2026-12-12"
       ],
       [
+        "34",
+        "57",
+        "2026-12-12"
+      ],
+      [
         "49",
         "50",
         "2026-12-12"
       ],
       [
-        "35",
-        "42",
+        "45",
+        "51",
         "2026-12-13"
       ],
       [
-        "45",
-        "51",
+        "35",
+        "42",
         "2026-12-13"
       ],
       [
@@ -1718,7 +1718,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "73e92c0814271712b63e27350e35e58d",
+    "sig": "b4af3cf08017b528ca129cd5ad20918f",
     "pairs": [
       [
         "536",
@@ -2772,5 +2772,151 @@
     "tv_sig": "Viaplay|Bet365|False|True",
     "og": "og/manchester-city-bradford-live-gratis-kijken-15-12-2026-50fdfb.webp",
     "og_done": "og/manchester-city-bradford-live-gratis-kijken-15-12-2026-50fdfb.webp"
+  },
+  "hub:keuken-kampioen-divisie-speelronde-17-op-tv-7-december-2026": {
+    "item_id": "6b205658331e5674a6fc22fb",
+    "slug": "keuken-kampioen-divisie-speelronde-17-op-tv-7-december-2026",
+    "match": "Keuken Kampioen Divisie speelronde 17",
+    "date": "2026-12-14",
+    "league": "eerste-divisie",
+    "hub": true,
+    "sig": "543fd51d0a69ebd62179768e0b03ae55",
+    "pairs": [
+      [
+        "419",
+        "428",
+        "2026-12-07"
+      ],
+      [
+        "418",
+        "423",
+        "2026-12-07"
+      ],
+      [
+        "200",
+        "409",
+        "2026-12-07"
+      ],
+      [
+        "204",
+        "417",
+        "2026-12-08"
+      ],
+      [
+        "208",
+        "424",
+        "2026-12-14"
+      ],
+      [
+        "416",
+        "422",
+        "2026-12-14"
+      ]
+    ],
+    "ronde": "Regular Season - 17",
+    "og": "og/keuken-kampioen-divisie-speelronde-17-op-tv-7-december-2026-64fa9c.webp"
+  },
+  "hub:conference-league-speelronde-6-op-tv-17-december-2026": {
+    "item_id": "6b205661331e5674a6fc2652",
+    "slug": "conference-league-speelronde-6-op-tv-17-december-2026",
+    "match": "Conference League speelronde 6",
+    "date": "2026-12-17",
+    "league": "conference-league",
+    "hub": true,
+    "sig": "e8aba8065a3f34794589ee8f3d9d6ed3",
+    "pairs": [
+      [
+        "667",
+        "91",
+        "2026-12-17"
+      ],
+      [
+        "194",
+        "546",
+        "2026-12-17"
+      ],
+      [
+        "217",
+        "3327",
+        "2026-12-17"
+      ],
+      [
+        "397",
+        "608",
+        "2026-12-17"
+      ],
+      [
+        "1165",
+        "398",
+        "2026-12-17"
+      ],
+      [
+        "415",
+        "664",
+        "2026-12-17"
+      ],
+      [
+        "2240",
+        "499",
+        "2026-12-17"
+      ],
+      [
+        "598",
+        "998",
+        "2026-12-17"
+      ],
+      [
+        "606",
+        "735",
+        "2026-12-17"
+      ],
+      [
+        "51",
+        "617",
+        "2026-12-17"
+      ],
+      [
+        "319",
+        "631",
+        "2026-12-17"
+      ],
+      [
+        "400",
+        "632",
+        "2026-12-17"
+      ],
+      [
+        "1012",
+        "853",
+        "2026-12-17"
+      ],
+      [
+        "1122",
+        "3502",
+        "2026-12-17"
+      ],
+      [
+        "3342",
+        "406",
+        "2026-12-17"
+      ],
+      [
+        "10124",
+        "3364",
+        "2026-12-17"
+      ],
+      [
+        "254",
+        "3403",
+        "2026-12-17"
+      ],
+      [
+        "160",
+        "3872",
+        "2026-12-17"
+      ]
+    ],
+    "ronde": "League Stage - 6",
+    "og": "og/conference-league-speelronde-6-op-tv-17-december-2026-3aae43.webp"
   }
 }
