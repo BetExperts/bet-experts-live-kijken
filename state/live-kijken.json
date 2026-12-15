@@ -1505,7 +1505,8 @@
       ]
     ],
     "ronde": "Regular Season - 14",
-    "og": "og/bundesliga-speelronde-14-op-tv-18-december-2026-943e66.webp"
+    "og": "og/bundesliga-speelronde-14-op-tv-18-december-2026-943e66.webp",
+    "og_done": "og/bundesliga-speelronde-14-op-tv-18-december-2026-943e66.webp"
   },
   "hub:jupiler-pro-league-speelronde-15-op-tv-18-december-2026": {
     "item_id": "6b21b3b8a6040a6494956171",
@@ -1563,6 +1564,7 @@
       ]
     ],
     "ronde": "Regular Season - 15",
-    "og": "og/jupiler-pro-league-speelronde-15-op-tv-18-december-2026-b0699d.webp"
+    "og": "og/jupiler-pro-league-speelronde-15-op-tv-18-december-2026-b0699d.webp",
+    "og_done": "og/jupiler-pro-league-speelronde-15-op-tv-18-december-2026-b0699d.webp"
   }
 }
