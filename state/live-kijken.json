@@ -6,7 +6,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "51d26c5a0844125026309536ff722460",
+    "sig": "89160ccd41b006955063068fdfee393f",
     "pairs": [
       [
         "3579",
@@ -124,7 +124,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "4e149d6b0efeb6e9e5b88c4e28b37249",
+    "sig": "437fa59bc85fdcd36aa7db5481036293",
     "pairs": [
       [
         "494",
@@ -306,7 +306,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "e97433b834b0829063f7ca9b2cc97679",
+    "sig": "7f0ae49205e9d0aeee37b5bcab54b04d",
     "pairs": [
       [
         "205",
@@ -365,7 +365,7 @@
     "date": "2026-12-14",
     "league": "premier-league",
     "hub": true,
-    "sig": "5f5cbc33711a7ae0f381d94d2d39b6eb",
+    "sig": "62db98a14989d02221dd0ac3c081ad60",
     "pairs": [
       [
         "36",
@@ -429,7 +429,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "a1f46108046e83d4a6d91eb19fb8adc9",
+    "sig": "da9a70167586703d362e594993587be2",
     "pairs": [
       [
         "536",
@@ -1049,7 +1049,7 @@
     "date": "2026-12-14",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "8b21e4949d49c91836534b64914dd5a4",
+    "sig": "6a882b4a626582c3be917cc0feeb4cef",
     "pairs": [
       [
         "419",
@@ -1093,7 +1093,7 @@
     "date": "2026-12-17",
     "league": "conference-league",
     "hub": true,
-    "sig": "e1dfc8e2ed95f8ae675be7f2602013d0",
+    "sig": "a2f851cf51de4a768875f01c09bb4742",
     "pairs": [
       [
         "667",
@@ -1210,7 +1210,7 @@
     "date": "2026-12-20",
     "league": "serie-a",
     "hub": true,
-    "sig": "f75fac357114cb37e2aeff8c76686255",
+    "sig": "6fc8af4bf6eda51eb4e4209ab223a7bc",
     "pairs": [
       [
         "487",
@@ -1274,7 +1274,7 @@
     "date": "2026-12-21",
     "league": "super-lig",
     "hub": true,
-    "sig": "2b76a4e914b76d7623c28fe0a78ccd08",
+    "sig": "70c105d0d5a3a8272ecc0911ddd8562a",
     "pairs": [
       [
         "1004",
@@ -1325,5 +1325,126 @@
     "ronde": "Regular Season - 16",
     "og": "og/super-lig-speelronde-16-op-tv-18-december-2026-db2349.webp",
     "og_done": "og/super-lig-speelronde-16-op-tv-18-december-2026-db2349.webp"
+  },
+  "hub:eredivisie-speelronde-17-op-tv-18-december-2026": {
+    "item_id": "6b2192bc8c8a94d616ab1387",
+    "slug": "eredivisie-speelronde-17-op-tv-18-december-2026",
+    "match": "Eredivisie speelronde 17",
+    "date": "2026-12-20",
+    "league": "eredivisie",
+    "hub": true,
+    "sig": "93a7bb3e7af3f11d2b5b92261ceaf957",
+    "pairs": [
+      [
+        "195",
+        "427",
+        "2026-12-18"
+      ],
+      [
+        "196",
+        "201",
+        "2026-12-19"
+      ],
+      [
+        "205",
+        "426",
+        "2026-12-19"
+      ],
+      [
+        "207",
+        "210",
+        "2026-12-19"
+      ],
+      [
+        "198",
+        "413",
+        "2026-12-20"
+      ],
+      [
+        "209",
+        "415",
+        "2026-12-20"
+      ],
+      [
+        "202",
+        "420",
+        "2026-12-20"
+      ],
+      [
+        "194",
+        "410",
+        "2026-12-20"
+      ],
+      [
+        "193",
+        "197",
+        "2026-12-20"
+      ]
+    ],
+    "ronde": "Regular Season - 17",
+    "og": "og/eredivisie-speelronde-17-op-tv-18-december-2026-0dfe98.webp"
+  },
+  "hub:keuken-kampioen-divisie-speelronde-20-op-tv-18-december-2026": {
+    "item_id": "6b2192c0f8526167f830d24b",
+    "slug": "keuken-kampioen-divisie-speelronde-20-op-tv-18-december-2026",
+    "match": "Keuken Kampioen Divisie speelronde 20",
+    "date": "2026-12-19",
+    "league": "eerste-divisie",
+    "hub": true,
+    "sig": "f596e0a0a5839899bf722e3d8c5abab4",
+    "pairs": [
+      [
+        "199",
+        "206",
+        "2026-12-18"
+      ],
+      [
+        "203",
+        "414",
+        "2026-12-18"
+      ],
+      [
+        "409",
+        "421",
+        "2026-12-18"
+      ],
+      [
+        "411",
+        "422",
+        "2026-12-18"
+      ],
+      [
+        "412",
+        "423",
+        "2026-12-18"
+      ],
+      [
+        "208",
+        "416",
+        "2026-12-18"
+      ],
+      [
+        "417",
+        "425",
+        "2026-12-18"
+      ],
+      [
+        "418",
+        "424",
+        "2026-12-18"
+      ],
+      [
+        "204",
+        "428",
+        "2026-12-19"
+      ],
+      [
+        "200",
+        "419",
+        "2026-12-19"
+      ]
+    ],
+    "ronde": "Regular Season - 20",
+    "og": "og/keuken-kampioen-divisie-speelronde-20-op-tv-18-december-2026-f023fa.webp"
   }
 }
