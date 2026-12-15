@@ -1200,7 +1200,8 @@
     "home_id": "40",
     "away_id": "35",
     "tv_sig": "Viaplay|Bet365|False|True",
-    "og": "og/liverpool-bournemouth-live-gratis-kijken-16-12-2026-345226.webp"
+    "og": "og/liverpool-bournemouth-live-gratis-kijken-16-12-2026-345226.webp",
+    "og_done": "og/liverpool-bournemouth-live-gratis-kijken-16-12-2026-345226.webp"
   },
   "hub:serie-a-speelronde-16-op-tv-18-december-2026": {
     "item_id": "6b2183d3d9ea79d7bb50d29e",
@@ -1263,7 +1264,8 @@
       ]
     ],
     "ronde": "Regular Season - 16",
-    "og": "og/serie-a-speelronde-16-op-tv-18-december-2026-964419.webp"
+    "og": "og/serie-a-speelronde-16-op-tv-18-december-2026-964419.webp",
+    "og_done": "og/serie-a-speelronde-16-op-tv-18-december-2026-964419.webp"
   },
   "hub:super-lig-speelronde-16-op-tv-18-december-2026": {
     "item_id": "6b2183d68bca361e88320f0f",
@@ -1321,6 +1323,7 @@
       ]
     ],
     "ronde": "Regular Season - 16",
-    "og": "og/super-lig-speelronde-16-op-tv-18-december-2026-db2349.webp"
+    "og": "og/super-lig-speelronde-16-op-tv-18-december-2026-db2349.webp",
+    "og_done": "og/super-lig-speelronde-16-op-tv-18-december-2026-db2349.webp"
   }
 }
