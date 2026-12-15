@@ -958,7 +958,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "0f188a61f44cfc74b3e044790038cbd8",
+    "sig": "73fba713a13e9ff8ded4bd9c02a83c9a",
     "pairs": [
       [
         "3579",
@@ -1153,7 +1153,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "fba70f92f9e0e5b5ea7272997d4eaea3",
+    "sig": "11dbdeec139981936581db985568ff2b",
     "pairs": [
       [
         "494",
@@ -1335,7 +1335,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "0be18a87ddebb310f1d523115c66654f",
+    "sig": "c56e2679717dc5b029ff9b159d9d82bd",
     "pairs": [
       [
         "205",
@@ -1394,16 +1394,11 @@
     "date": "2026-12-14",
     "league": "premier-league",
     "hub": true,
-    "sig": "ef115d1e0914c902884b09aebd26ec84",
+    "sig": "b860cb676280ea139b93148fd5589eb8",
     "pairs": [
       [
         "36",
         "55",
-        "2026-12-12"
-      ],
-      [
-        "40",
-        "63",
         "2026-12-12"
       ],
       [
@@ -1412,18 +1407,23 @@
         "2026-12-12"
       ],
       [
+        "40",
+        "63",
+        "2026-12-12"
+      ],
+      [
         "49",
         "50",
         "2026-12-12"
       ],
       [
-        "45",
-        "51",
+        "35",
+        "42",
         "2026-12-13"
       ],
       [
-        "35",
-        "42",
+        "45",
+        "51",
         "2026-12-13"
       ],
       [
@@ -1718,7 +1718,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "b4af3cf08017b528ca129cd5ad20918f",
+    "sig": "810888f363ece8ea25ff2dedc66077bb",
     "pairs": [
       [
         "536",
@@ -2780,7 +2780,7 @@
     "date": "2026-12-14",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "543fd51d0a69ebd62179768e0b03ae55",
+    "sig": "02fbb7c2a211572f94fa00acd59bd737",
     "pairs": [
       [
         "419",
@@ -2824,7 +2824,7 @@
     "date": "2026-12-17",
     "league": "conference-league",
     "hub": true,
-    "sig": "e8aba8065a3f34794589ee8f3d9d6ed3",
+    "sig": "47fc884feb4c79b35cf21a5a2dd1947f",
     "pairs": [
       [
         "667",
