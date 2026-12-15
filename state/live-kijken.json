@@ -6,7 +6,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "6aa4410bf0d3cbf5446b7b9ea976ab8b",
+    "sig": "51d26c5a0844125026309536ff722460",
     "pairs": [
       [
         "3579",
@@ -124,7 +124,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "3897c1869ae5bf4c4a6f8c42f505928e",
+    "sig": "4e149d6b0efeb6e9e5b88c4e28b37249",
     "pairs": [
       [
         "494",
@@ -306,7 +306,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "5e88a790e256a09e11996189d7df4f69",
+    "sig": "e97433b834b0829063f7ca9b2cc97679",
     "pairs": [
       [
         "205",
@@ -365,7 +365,7 @@
     "date": "2026-12-14",
     "league": "premier-league",
     "hub": true,
-    "sig": "242f03351fd6c9c20ce35e98fefcf7a6",
+    "sig": "5f5cbc33711a7ae0f381d94d2d39b6eb",
     "pairs": [
       [
         "36",
@@ -429,7 +429,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "2c8bbec1ae2eb91b393e5a6939d88fc0",
+    "sig": "a1f46108046e83d4a6d91eb19fb8adc9",
     "pairs": [
       [
         "536",
@@ -1049,7 +1049,7 @@
     "date": "2026-12-14",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "600dd57117f68e7d1497320e71063004",
+    "sig": "8b21e4949d49c91836534b64914dd5a4",
     "pairs": [
       [
         "419",
@@ -1093,7 +1093,7 @@
     "date": "2026-12-17",
     "league": "conference-league",
     "hub": true,
-    "sig": "47fc884feb4c79b35cf21a5a2dd1947f",
+    "sig": "e1dfc8e2ed95f8ae675be7f2602013d0",
     "pairs": [
       [
         "667",
@@ -1189,5 +1189,138 @@
     "ronde": "League Stage - 6",
     "og": "og/conference-league-speelronde-6-op-tv-17-december-2026-3aae43.webp",
     "og_done": "og/conference-league-speelronde-6-op-tv-17-december-2026-3aae43.webp"
+  },
+  "1647902": {
+    "item_id": "6b218372004bd3880ddddc68",
+    "slug": "liverpool-bournemouth-live-gratis-kijken-16-12-2026",
+    "match": "Liverpool - Bournemouth",
+    "date": "2026-12-16",
+    "league": "efl-cup",
+    "provider": "Bet365",
+    "home_id": "40",
+    "away_id": "35",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/liverpool-bournemouth-live-gratis-kijken-16-12-2026-345226.webp"
+  },
+  "hub:serie-a-speelronde-16-op-tv-18-december-2026": {
+    "item_id": "6b2183d3d9ea79d7bb50d29e",
+    "slug": "serie-a-speelronde-16-op-tv-18-december-2026",
+    "match": "Serie A speelronde 16",
+    "date": "2026-12-20",
+    "league": "serie-a",
+    "hub": true,
+    "sig": "f75fac357114cb37e2aeff8c76686255",
+    "pairs": [
+      [
+        "487",
+        "512",
+        "2026-12-18"
+      ],
+      [
+        "505",
+        "867",
+        "2026-12-18"
+      ],
+      [
+        "488",
+        "523",
+        "2026-12-19"
+      ],
+      [
+        "489",
+        "895",
+        "2026-12-19"
+      ],
+      [
+        "496",
+        "497",
+        "2026-12-19"
+      ],
+      [
+        "500",
+        "502",
+        "2026-12-20"
+      ],
+      [
+        "490",
+        "503",
+        "2026-12-20"
+      ],
+      [
+        "1579",
+        "517",
+        "2026-12-20"
+      ],
+      [
+        "494",
+        "495",
+        "2026-12-20"
+      ],
+      [
+        "492",
+        "499",
+        "2026-12-20"
+      ]
+    ],
+    "ronde": "Regular Season - 16",
+    "og": "og/serie-a-speelronde-16-op-tv-18-december-2026-964419.webp"
+  },
+  "hub:super-lig-speelronde-16-op-tv-18-december-2026": {
+    "item_id": "6b2183d68bca361e88320f0f",
+    "slug": "super-lig-speelronde-16-op-tv-18-december-2026",
+    "match": "Süper Lig speelronde 16",
+    "date": "2026-12-21",
+    "league": "super-lig",
+    "hub": true,
+    "sig": "2b76a4e914b76d7623c28fe0a78ccd08",
+    "pairs": [
+      [
+        "1004",
+        "611",
+        "2026-12-18"
+      ],
+      [
+        "3579",
+        "994",
+        "2026-12-18"
+      ],
+      [
+        "3588",
+        "607",
+        "2026-12-19"
+      ],
+      [
+        "1009",
+        "564",
+        "2026-12-19"
+      ],
+      [
+        "645",
+        "996",
+        "2026-12-19"
+      ],
+      [
+        "6343",
+        "997",
+        "2026-12-20"
+      ],
+      [
+        "3573",
+        "3603",
+        "2026-12-20"
+      ],
+      [
+        "1007",
+        "549",
+        "2026-12-20"
+      ],
+      [
+        "7411",
+        "998",
+        "2026-12-21"
+      ]
+    ],
+    "ronde": "Regular Season - 16",
+    "og": "og/super-lig-speelronde-16-op-tv-18-december-2026-db2349.webp"
   }
 }
