@@ -6,7 +6,7 @@
     "date": "2026-12-14",
     "league": "super-lig",
     "hub": true,
-    "sig": "89160ccd41b006955063068fdfee393f",
+    "sig": "e2220d12de3f21e0409979afddc01b30",
     "pairs": [
       [
         "3579",
@@ -124,7 +124,7 @@
     "date": "2026-12-14",
     "league": "serie-a",
     "hub": true,
-    "sig": "437fa59bc85fdcd36aa7db5481036293",
+    "sig": "988ad9c4701347e6df9754e126419bb6",
     "pairs": [
       [
         "494",
@@ -306,7 +306,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "7f0ae49205e9d0aeee37b5bcab54b04d",
+    "sig": "920767029f87014349411eccd87d2df1",
     "pairs": [
       [
         "205",
@@ -365,7 +365,7 @@
     "date": "2026-12-14",
     "league": "premier-league",
     "hub": true,
-    "sig": "62db98a14989d02221dd0ac3c081ad60",
+    "sig": "0c292ef0ff00ea87995a37c3b64db19d",
     "pairs": [
       [
         "36",
@@ -429,7 +429,7 @@
     "date": "2026-12-14",
     "league": "la-liga",
     "hub": true,
-    "sig": "da9a70167586703d362e594993587be2",
+    "sig": "ba1227c0c6b4cb37b1ddf27d86823a87",
     "pairs": [
       [
         "536",
@@ -1049,7 +1049,7 @@
     "date": "2026-12-14",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "6a882b4a626582c3be917cc0feeb4cef",
+    "sig": "6f5de2149ed228f6c947c3a6665f2063",
     "pairs": [
       [
         "419",
@@ -1093,7 +1093,7 @@
     "date": "2026-12-17",
     "league": "conference-league",
     "hub": true,
-    "sig": "a2f851cf51de4a768875f01c09bb4742",
+    "sig": "9f89f5d0d9a02941506c1a0f69bbbbb6",
     "pairs": [
       [
         "667",
@@ -1210,7 +1210,7 @@
     "date": "2026-12-20",
     "league": "serie-a",
     "hub": true,
-    "sig": "6fc8af4bf6eda51eb4e4209ab223a7bc",
+    "sig": "63b23e000304a2764c7cc2d54722c0a5",
     "pairs": [
       [
         "487",
@@ -1274,7 +1274,7 @@
     "date": "2026-12-21",
     "league": "super-lig",
     "hub": true,
-    "sig": "70c105d0d5a3a8272ecc0911ddd8562a",
+    "sig": "158ec2e9218e2c90abf35e46e9ff6ce1",
     "pairs": [
       [
         "1004",
@@ -1333,7 +1333,7 @@
     "date": "2026-12-20",
     "league": "eredivisie",
     "hub": true,
-    "sig": "93a7bb3e7af3f11d2b5b92261ceaf957",
+    "sig": "d9ea476affdf023ce589842e37af6597",
     "pairs": [
       [
         "195",
@@ -1392,7 +1392,7 @@
     "date": "2026-12-19",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "f596e0a0a5839899bf722e3d8c5abab4",
+    "sig": "12151c6b4113f577ba3093c6337d3356",
     "pairs": [
       [
         "199",
@@ -1448,5 +1448,121 @@
     "ronde": "Regular Season - 20",
     "og": "og/keuken-kampioen-divisie-speelronde-20-op-tv-18-december-2026-f023fa.webp",
     "og_done": "og/keuken-kampioen-divisie-speelronde-20-op-tv-18-december-2026-f023fa.webp"
+  },
+  "hub:bundesliga-speelronde-14-op-tv-18-december-2026": {
+    "item_id": "6b21b3b4a47394690ed5637c",
+    "slug": "bundesliga-speelronde-14-op-tv-18-december-2026",
+    "match": "Bundesliga speelronde 14",
+    "date": "2026-12-20",
+    "league": "bundesliga",
+    "hub": true,
+    "sig": "89d3f7305064dd7a431c823b0e049d79",
+    "pairs": [
+      [
+        "157",
+        "162",
+        "2026-12-18"
+      ],
+      [
+        "164",
+        "192",
+        "2026-12-19"
+      ],
+      [
+        "168",
+        "169",
+        "2026-12-19"
+      ],
+      [
+        "170",
+        "185",
+        "2026-12-19"
+      ],
+      [
+        "1660",
+        "175",
+        "2026-12-19"
+      ],
+      [
+        "165",
+        "173",
+        "2026-12-19"
+      ],
+      [
+        "160",
+        "172",
+        "2026-12-20"
+      ],
+      [
+        "167",
+        "182",
+        "2026-12-20"
+      ],
+      [
+        "163",
+        "174",
+        "2026-12-20"
+      ]
+    ],
+    "ronde": "Regular Season - 14",
+    "og": "og/bundesliga-speelronde-14-op-tv-18-december-2026-943e66.webp"
+  },
+  "hub:jupiler-pro-league-speelronde-15-op-tv-18-december-2026": {
+    "item_id": "6b21b3b8a6040a6494956171",
+    "slug": "jupiler-pro-league-speelronde-15-op-tv-18-december-2026",
+    "match": "Jupiler Pro League speelronde 15",
+    "date": "2026-12-20",
+    "league": "jupiler-pro-league",
+    "hub": true,
+    "sig": "4a3835bd996bde2d2486a7724c5f7cab",
+    "pairs": [
+      [
+        "260",
+        "740",
+        "2026-12-18"
+      ],
+      [
+        "266",
+        "738",
+        "2026-12-19"
+      ],
+      [
+        "600",
+        "741",
+        "2026-12-19"
+      ],
+      [
+        "259",
+        "5902",
+        "2026-12-19"
+      ],
+      [
+        "736",
+        "742",
+        "2026-12-19"
+      ],
+      [
+        "554",
+        "733",
+        "2026-12-20"
+      ],
+      [
+        "734",
+        "735",
+        "2026-12-20"
+      ],
+      [
+        "1393",
+        "569",
+        "2026-12-20"
+      ],
+      [
+        "261",
+        "631",
+        "2026-12-20"
+      ]
+    ],
+    "ronde": "Regular Season - 15",
+    "og": "og/jupiler-pro-league-speelronde-15-op-tv-18-december-2026-b0699d.webp"
   }
 }
