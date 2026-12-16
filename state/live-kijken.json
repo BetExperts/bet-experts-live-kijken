@@ -129,7 +129,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "49d97d918146945e4c189c4ab755c8b5",
+    "sig": "2e9ac204bacdfc8e9a04be4cdc0900e9",
     "pairs": [
       [
         "205",
@@ -513,7 +513,7 @@
     "date": "2026-12-17",
     "league": "conference-league",
     "hub": true,
-    "sig": "fbb24fd8fda28c7505f0a22caed63cfa",
+    "sig": "12d584eac9cd1bb18780ded3047c792b",
     "pairs": [
       [
         "667",
@@ -630,7 +630,7 @@
     "date": "2026-12-20",
     "league": "serie-a",
     "hub": true,
-    "sig": "4e3c9861fa001c5a67ebd52c348a6c98",
+    "sig": "a5b4bc17a33e8f8f7c0365d227fb3416",
     "pairs": [
       [
         "487",
@@ -694,7 +694,7 @@
     "date": "2026-12-21",
     "league": "super-lig",
     "hub": true,
-    "sig": "886abf520f751f0bb16d042d3e17b7af",
+    "sig": "9b5ee8906c006cfbc41175efb3c51620",
     "pairs": [
       [
         "1004",
@@ -753,7 +753,7 @@
     "date": "2026-12-20",
     "league": "eredivisie",
     "hub": true,
-    "sig": "b3e251138512c4ae489bdedb7022b92f",
+    "sig": "20af3c8630fe74f6d9fb9de3bd7c54d0",
     "pairs": [
       [
         "195",
@@ -812,7 +812,7 @@
     "date": "2026-12-19",
     "league": "eerste-divisie",
     "hub": true,
-    "sig": "8be65cc1c84ad90113c1c0bc6e8c69a6",
+    "sig": "c29919ff110056cf3326b9d14882df39",
     "pairs": [
       [
         "199",
@@ -876,7 +876,7 @@
     "date": "2026-12-20",
     "league": "bundesliga",
     "hub": true,
-    "sig": "dfe5753d4fd27994ea1c24d0e76da9f7",
+    "sig": "6af6afcd7a8b6a37ba5c859dbbdd903a",
     "pairs": [
       [
         "157",
@@ -935,7 +935,7 @@
     "date": "2026-12-20",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "0acb41bda5aacf2cc82320994f3bba7f",
+    "sig": "81ddfa035f3ffcc056ba5a86b0031cfb",
     "pairs": [
       [
         "260",
@@ -986,5 +986,131 @@
     "ronde": "Regular Season - 15",
     "og": "og/jupiler-pro-league-speelronde-15-op-tv-18-december-2026-b0699d.webp",
     "og_done": "og/jupiler-pro-league-speelronde-15-op-tv-18-december-2026-b0699d.webp"
+  },
+  "hub:premier-league-speelronde-16-op-tv-19-december-2026": {
+    "item_id": "6b22d50fe89c5b194f778db1",
+    "slug": "premier-league-speelronde-16-op-tv-19-december-2026",
+    "match": "Premier League speelronde 16",
+    "date": "2026-12-21",
+    "league": "premier-league",
+    "hub": true,
+    "sig": "aa8e77920a596fa227f85891b0da14f8",
+    "pairs": [
+      [
+        "34",
+        "55",
+        "2026-12-19"
+      ],
+      [
+        "1346",
+        "35",
+        "2026-12-19"
+      ],
+      [
+        "50",
+        "64",
+        "2026-12-19"
+      ],
+      [
+        "36",
+        "63",
+        "2026-12-19"
+      ],
+      [
+        "40",
+        "47",
+        "2026-12-19"
+      ],
+      [
+        "51",
+        "57",
+        "2026-12-20"
+      ],
+      [
+        "45",
+        "65",
+        "2026-12-20"
+      ],
+      [
+        "52",
+        "746",
+        "2026-12-20"
+      ],
+      [
+        "33",
+        "42",
+        "2026-12-20"
+      ],
+      [
+        "49",
+        "66",
+        "2026-12-21"
+      ]
+    ],
+    "ronde": "Regular Season - 16",
+    "og": "og/premier-league-speelronde-16-op-tv-19-december-2026-8feb51.webp"
+  },
+  "hub:la-liga-speelronde-17-op-tv-19-december-2026": {
+    "item_id": "6b22d5101470eebd19ebf53e",
+    "slug": "la-liga-speelronde-17-op-tv-19-december-2026",
+    "match": "La Liga speelronde 17",
+    "date": "2026-12-21",
+    "league": "la-liga",
+    "hub": true,
+    "sig": "a3b768c7394afe0ca3bc142599d52119",
+    "pairs": [
+      [
+        "4665",
+        "536",
+        "2026-12-19"
+      ],
+      [
+        "532",
+        "540",
+        "2026-12-19"
+      ],
+      [
+        "533",
+        "727",
+        "2026-12-19"
+      ],
+      [
+        "529",
+        "548",
+        "2026-12-19"
+      ],
+      [
+        "535",
+        "728",
+        "2026-12-20"
+      ],
+      [
+        "530",
+        "538",
+        "2026-12-20"
+      ],
+      [
+        "542",
+        "797",
+        "2026-12-20"
+      ],
+      [
+        "539",
+        "546",
+        "2026-12-20"
+      ],
+      [
+        "541",
+        "544",
+        "2026-12-20"
+      ],
+      [
+        "531",
+        "543",
+        "2026-12-21"
+      ]
+    ],
+    "ronde": "Regular Season - 17",
+    "og": "og/la-liga-speelronde-17-op-tv-19-december-2026-2187f7.webp"
   }
 }
