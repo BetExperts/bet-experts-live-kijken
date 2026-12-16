@@ -1048,7 +1048,8 @@
       ]
     ],
     "ronde": "Regular Season - 16",
-    "og": "og/premier-league-speelronde-16-op-tv-19-december-2026-8feb51.webp"
+    "og": "og/premier-league-speelronde-16-op-tv-19-december-2026-8feb51.webp",
+    "og_done": "og/premier-league-speelronde-16-op-tv-19-december-2026-8feb51.webp"
   },
   "hub:la-liga-speelronde-17-op-tv-19-december-2026": {
     "item_id": "6b22d5101470eebd19ebf53e",
@@ -1111,6 +1112,7 @@
       ]
     ],
     "ronde": "Regular Season - 17",
-    "og": "og/la-liga-speelronde-17-op-tv-19-december-2026-2187f7.webp"
+    "og": "og/la-liga-speelronde-17-op-tv-19-december-2026-2187f7.webp",
+    "og_done": "og/la-liga-speelronde-17-op-tv-19-december-2026-2187f7.webp"
   }
 }
