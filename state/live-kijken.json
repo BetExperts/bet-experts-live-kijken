@@ -513,7 +513,7 @@
     "date": "2026-12-17",
     "league": "conference-league",
     "hub": true,
-    "sig": "5b71e22bc9287e2f0ae0f7e7bd3991fd",
+    "sig": "ea2a868b99eade6f85ee420283961982",
     "pairs": [
       [
         "667",
@@ -630,7 +630,7 @@
     "date": "2026-12-20",
     "league": "serie-a",
     "hub": true,
-    "sig": "b05d8085f291265c3b94a9c76bf2a0f4",
+    "sig": "a5b4bc17a33e8f8f7c0365d227fb3416",
     "pairs": [
       [
         "487",
@@ -753,7 +753,7 @@
     "date": "2026-12-20",
     "league": "eredivisie",
     "hub": true,
-    "sig": "b3e251138512c4ae489bdedb7022b92f",
+    "sig": "20af3c8630fe74f6d9fb9de3bd7c54d0",
     "pairs": [
       [
         "195",
@@ -876,7 +876,7 @@
     "date": "2026-12-20",
     "league": "bundesliga",
     "hub": true,
-    "sig": "b984cffb6e7465f995b31d4c201b18c7",
+    "sig": "6af6afcd7a8b6a37ba5c859dbbdd903a",
     "pairs": [
       [
         "157",
@@ -994,7 +994,7 @@
     "date": "2026-12-21",
     "league": "premier-league",
     "hub": true,
-    "sig": "1403c6a430455eb0d4dd8a96e80b7bc8",
+    "sig": "aa8e77920a596fa227f85891b0da14f8",
     "pairs": [
       [
         "34",
@@ -1058,7 +1058,7 @@
     "date": "2026-12-21",
     "league": "la-liga",
     "hub": true,
-    "sig": "d1b583eb3fe9bb0f8de14b6e09fa439a",
+    "sig": "a3b768c7394afe0ca3bc142599d52119",
     "pairs": [
       [
         "4665",
@@ -1114,5 +1114,101 @@
     "ronde": "Regular Season - 17",
     "og": "og/la-liga-speelronde-17-op-tv-19-december-2026-2187f7.webp",
     "og_done": "og/la-liga-speelronde-17-op-tv-19-december-2026-2187f7.webp"
+  },
+  "1636380": {
+    "item_id": "6b239dfa199a7c52f29fc3c4",
+    "slug": "ajax-getafe-live-gratis-kijken-17-12-2026",
+    "match": "Ajax - Getafe",
+    "date": "2026-12-17",
+    "league": "conference-league",
+    "provider": "Bet365",
+    "home_id": "194",
+    "away_id": "546",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/ajax-getafe-live-gratis-kijken-17-12-2026-c334b3.webp"
+  },
+  "1636390": {
+    "item_id": "6b239dffc7ecd6d1082b4d3f",
+    "slug": "sporting-braga-egnatia-live-gratis-kijken-17-12-2026",
+    "match": "SC Braga - Egnatia Rrogozhinë",
+    "date": "2026-12-17",
+    "league": "conference-league",
+    "provider": "Bet365",
+    "home_id": "217",
+    "away_id": "3327",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/sporting-braga-egnatia-live-gratis-kijken-17-12-2026-12aeab.webp"
+  },
+  "1636479": {
+    "item_id": "6b239e06b1d12ab0951bdee1",
+    "slug": "fc-twente-kairat-almaty-live-gratis-kijken-17-12-2026",
+    "match": "FC Twente - Kairat Almaty",
+    "date": "2026-12-17",
+    "league": "conference-league",
+    "provider": "Bet365",
+    "home_id": "415",
+    "away_id": "664",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/fc-twente-kairat-almaty-live-gratis-kijken-17-12-2026-bb1624.webp"
+  },
+  "1636384": {
+    "item_id": "6b239e0acd9c8d2c9fd7a673",
+    "slug": "atalanta-mjallby-aif-live-gratis-kijken-17-12-2026",
+    "match": "Atalanta - Mjallby AIF",
+    "date": "2026-12-17",
+    "league": "conference-league",
+    "provider": "Bet365",
+    "home_id": "499",
+    "away_id": "2240",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/atalanta-mjallby-aif-live-gratis-kijken-17-12-2026-64fc63.webp"
+  },
+  "1636446": {
+    "item_id": "6b239e0dd2d2dfd0a62c8ebb",
+    "slug": "lugano-sint-truidense-live-gratis-kijken-17-12-2026",
+    "match": "FC Lugano - St. Truiden",
+    "date": "2026-12-17",
+    "league": "conference-league",
+    "provider": "Bet365",
+    "home_id": "606",
+    "away_id": "735",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/lugano-sint-truidense-live-gratis-kijken-17-12-2026-8ccaaf.webp"
+  },
+  "1636463": {
+    "item_id": "6b239e113382ca6fcdd7ad68",
+    "slug": "panathinaikos-brighton-live-gratis-kijken-17-12-2026",
+    "match": "Panathinaikos - Brighton",
+    "date": "2026-12-17",
+    "league": "conference-league",
+    "provider": "Bet365",
+    "home_id": "617",
+    "away_id": "51",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/panathinaikos-brighton-live-gratis-kijken-17-12-2026-cdf9a9.webp"
+  },
+  "1636413": {
+    "item_id": "6b239e1593093281e8dbdbb2",
+    "slug": "gent-brann-live-gratis-kijken-17-12-2026",
+    "match": "Gent - Brann",
+    "date": "2026-12-17",
+    "league": "conference-league",
+    "provider": "Bet365",
+    "home_id": "631",
+    "away_id": "319",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/gent-brann-live-gratis-kijken-17-12-2026-189469.webp"
+  },
+  "1636481": {
+    "item_id": "6b239e18140ea5822755c2d1",
+    "slug": "universitatea-craiova-copenhagen-live-gratis-kijken-17-12-2026",
+    "match": "Universitatea Craiova - FC Copenhagen",
+    "date": "2026-12-17",
+    "league": "conference-league",
+    "provider": "Bet365",
+    "home_id": "632",
+    "away_id": "400",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/universitatea-craiova-copenhagen-live-gratis-kijken-17-12-2026-f631a4.webp"
   }
 }
