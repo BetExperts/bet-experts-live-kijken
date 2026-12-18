@@ -630,7 +630,7 @@
     "date": "2026-12-20",
     "league": "serie-a",
     "hub": true,
-    "sig": "9ae3b5a3756dfce34e221bbad7fb7ed3",
+    "sig": "0233c99e51346293640844269c0c039d",
     "pairs": [
       [
         "487",
@@ -694,7 +694,7 @@
     "date": "2026-12-21",
     "league": "super-lig",
     "hub": true,
-    "sig": "36741b75b80478e1d1cb55215034e4f2",
+    "sig": "6b43e01682b12a73a31fd22d1c02b339",
     "pairs": [
       [
         "1004",
@@ -876,7 +876,7 @@
     "date": "2026-12-20",
     "league": "bundesliga",
     "hub": true,
-    "sig": "7ea8e889e6702b898d447bc2386e146b",
+    "sig": "40dc4561370eb899cb00e35f83cc07cf",
     "pairs": [
       [
         "157",
@@ -994,7 +994,7 @@
     "date": "2026-12-21",
     "league": "premier-league",
     "hub": true,
-    "sig": "1403c6a430455eb0d4dd8a96e80b7bc8",
+    "sig": "a14a25dddd55826aad1f81c8a154bce1",
     "pairs": [
       [
         "34",
@@ -1058,7 +1058,7 @@
     "date": "2026-12-21",
     "league": "la-liga",
     "hub": true,
-    "sig": "d1b583eb3fe9bb0f8de14b6e09fa439a",
+    "sig": "8814e044bc486ec6efd782802f3cd71a",
     "pairs": [
       [
         "4665",
