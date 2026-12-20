@@ -6,7 +6,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "d7e3a29d5096cccf3a7fa4d7237dc196",
+    "sig": "7155724692e8d76f650efbe35c939fe6",
     "pairs": [
       [
         "205",
@@ -29,13 +29,13 @@
         "2026-12-13"
       ],
       [
-        "202",
-        "209",
+        "195",
+        "198",
         "2026-12-13"
       ],
       [
-        "195",
-        "198",
+        "202",
+        "209",
         "2026-12-13"
       ],
       [
@@ -65,7 +65,7 @@
     "date": "2026-12-20",
     "league": "serie-a",
     "hub": true,
-    "sig": "77b837857c905ce0563ad9b55a1cdca2",
+    "sig": "68578f9e49732129d083a42a7517536b",
     "pairs": [
       [
         "487",
@@ -129,7 +129,7 @@
     "date": "2026-12-21",
     "league": "super-lig",
     "hub": true,
-    "sig": "fc4498e6ba49934cc9015e0cf60666e1",
+    "sig": "93e2eda67aed501b8ed9d562451d09f6",
     "pairs": [
       [
         "1004",
@@ -188,7 +188,7 @@
     "date": "2026-12-20",
     "league": "eredivisie",
     "hub": true,
-    "sig": "4caef878f61feda796a3cbe406d59113",
+    "sig": "2fb017c1e63fa9297d13438063eed1d1",
     "pairs": [
       [
         "195",
@@ -216,13 +216,13 @@
         "2026-12-20"
       ],
       [
-        "202",
-        "420",
+        "209",
+        "415",
         "2026-12-20"
       ],
       [
-        "209",
-        "415",
+        "202",
+        "420",
         "2026-12-20"
       ],
       [
@@ -311,7 +311,7 @@
     "date": "2026-12-20",
     "league": "bundesliga",
     "hub": true,
-    "sig": "35b80fa08a2bfb86069f578d075cd293",
+    "sig": "9330f21b4c5f968ac4a0dfa4a67ca7bc",
     "pairs": [
       [
         "157",
@@ -370,7 +370,7 @@
     "date": "2026-12-20",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "f8b0427382930f00c454e1775e23c1d2",
+    "sig": "384b9c50c7bc804de6bcfba5e5bf02be",
     "pairs": [
       [
         "260",
@@ -388,13 +388,13 @@
         "2026-12-19"
       ],
       [
-        "736",
-        "742",
+        "259",
+        "5902",
         "2026-12-19"
       ],
       [
-        "259",
-        "5902",
+        "736",
+        "742",
         "2026-12-19"
       ],
       [
@@ -429,7 +429,7 @@
     "date": "2026-12-21",
     "league": "premier-league",
     "hub": true,
-    "sig": "b1a850553b2c39b1b1e67f75ab9002f4",
+    "sig": "f0ca67758364e99724de7a4b669c61a6",
     "pairs": [
       [
         "34",
@@ -493,7 +493,7 @@
     "date": "2026-12-21",
     "league": "la-liga",
     "hub": true,
-    "sig": "6a97e7df9b9fa04725fe6251b5acadb4",
+    "sig": "a0e3c8b313954600674ca5a97d2e06ec",
     "pairs": [
       [
         "4665",
@@ -1225,5 +1225,65 @@
     "tv_sig": "ESPN|Bet365|False|True",
     "og": "og/psv-pec-zwolle-live-gratis-kijken-20-12-2026-34957c.webp",
     "og_done": "og/psv-pec-zwolle-live-gratis-kijken-20-12-2026-34957c.webp"
+  },
+  "1584510": {
+    "item_id": "6b281ae1f3fb831f136f03fa",
+    "slug": "trabzonspor-kocaelispor-live-gratis-kijken-21-12-2026",
+    "match": "Trabzonspor - Kocaelispor",
+    "date": "2026-12-21",
+    "league": "super-lig",
+    "provider": "TOTO",
+    "home_id": "998",
+    "away_id": "7411",
+    "tv_sig": "|TOTO|False|False",
+    "og": "og/trabzonspor-kocaelispor-live-gratis-kijken-21-12-2026-27661e.webp"
+  },
+  "1570494": {
+    "item_id": "6b281ae5c17be5c49674edfa",
+    "slug": "athletic-bilbao-real-betis-live-gratis-kijken-21-12-2026",
+    "match": "Athletic Club - Real Betis",
+    "date": "2026-12-21",
+    "league": "la-liga",
+    "provider": "TOTO",
+    "home_id": "531",
+    "away_id": "543",
+    "tv_sig": "Ziggo Sport|TOTO|False|False",
+    "og": "og/athletic-bilbao-real-betis-live-gratis-kijken-21-12-2026-4559de.webp"
+  },
+  "1557521": {
+    "item_id": "6b281ae8ad5013c4537db4a2",
+    "slug": "chelsea-aston-villa-live-gratis-kijken-21-12-2026",
+    "match": "Chelsea - Aston Villa",
+    "date": "2026-12-21",
+    "league": "premier-league",
+    "provider": "Bet365",
+    "home_id": "49",
+    "away_id": "66",
+    "tv_sig": "Viaplay|Bet365|False|True",
+    "og": "og/chelsea-aston-villa-live-gratis-kijken-21-12-2026-a924a3.webp"
+  },
+  "1575578": {
+    "item_id": "6b281aec5db8f18948fb101f",
+    "slug": "rio-ave-benfica-live-gratis-kijken-21-12-2026",
+    "match": "Rio Ave - Benfica",
+    "date": "2026-12-21",
+    "league": "primeira-liga",
+    "provider": "Bet365",
+    "home_id": "226",
+    "away_id": "211",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/rio-ave-benfica-live-gratis-kijken-21-12-2026-5eb69e.webp"
+  },
+  "1575576": {
+    "item_id": "6b281af02207023c6fb768d2",
+    "slug": "fc-famalicao-fc-porto-live-gratis-kijken-21-12-2026",
+    "match": "Famalicao - FC Porto",
+    "date": "2026-12-21",
+    "league": "primeira-liga",
+    "provider": "Bet365",
+    "home_id": "242",
+    "away_id": "212",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/fc-famalicao-fc-porto-live-gratis-kijken-21-12-2026-1e63d5.webp"
   }
 }
