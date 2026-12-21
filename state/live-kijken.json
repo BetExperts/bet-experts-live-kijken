@@ -6,7 +6,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "1216d597b982ab0bdf5c7e7539d68ac2",
+    "sig": "e58c0e53d5c3fcf23ecd495a4255961a",
     "pairs": [
       [
         "205",
@@ -129,7 +129,7 @@
     "date": "2026-12-21",
     "league": "super-lig",
     "hub": true,
-    "sig": "24ef9f64c69ef504b1c1611d55c8a42b",
+    "sig": "59997e7cf32b67b23f2b11d795f797f0",
     "pairs": [
       [
         "1004",
@@ -188,7 +188,7 @@
     "date": "2026-12-20",
     "league": "eredivisie",
     "hub": true,
-    "sig": "8769438d2617503f0a44eef58edc2aab",
+    "sig": "502c19bdcbc3385e7e714fb4dc325e56",
     "pairs": [
       [
         "195",
@@ -311,7 +311,7 @@
     "date": "2026-12-20",
     "league": "bundesliga",
     "hub": true,
-    "sig": "402b6460fc80a3ca794096843e43eeae",
+    "sig": "3f4c5f7b3c7731c01e8336f425514638",
     "pairs": [
       [
         "157",
@@ -370,7 +370,7 @@
     "date": "2026-12-20",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "2784cef740ce6a1b1afe5ff7ef7a9bea",
+    "sig": "fc866bfac285dc7144ada92484d53caa",
     "pairs": [
       [
         "260",
@@ -429,7 +429,7 @@
     "date": "2026-12-21",
     "league": "premier-league",
     "hub": true,
-    "sig": "46b71eec7362580d2f590c733a7a978d",
+    "sig": "ce6473bb24fa1119fb547610ed90fd4a",
     "pairs": [
       [
         "34",
