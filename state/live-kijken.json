@@ -429,7 +429,7 @@
     "date": "2026-12-21",
     "league": "premier-league",
     "hub": true,
-    "sig": "5107af3b653d0e551733239d4591bb3c",
+    "sig": "8394c350c091e4b8c51fc27ebd5c91c5",
     "pairs": [
       [
         "34",
@@ -493,7 +493,7 @@
     "date": "2026-12-21",
     "league": "la-liga",
     "hub": true,
-    "sig": "5eaa921dfc8ca42ec18e1ee9ef70ee50",
+    "sig": "58d219aa0a26e5e7a2a89249923ad598",
     "pairs": [
       [
         "4665",
@@ -1121,5 +1121,53 @@
     "tv_sig": "Ziggo Sport|Bet365|False|True",
     "og": "og/sporting-cp-estoril-live-gratis-kijken-22-12-2026-d1c644.webp",
     "og_done": "og/sporting-cp-estoril-live-gratis-kijken-22-12-2026-d1c644.webp"
+  },
+  "1654401": {
+    "item_id": "6b2a3f7a3aa9b3d7f09c8723",
+    "slug": "fenerbahce-24-erzincanspor-live-gratis-kijken-22-12-2026",
+    "match": "Fenerbahçe - 24 Erzincanspor",
+    "date": "2026-12-22",
+    "league": "turkiye-kupasi",
+    "provider": "Bet365",
+    "home_id": "611",
+    "away_id": "7392",
+    "tv_sig": "|Bet365|False|False",
+    "og": "og/fenerbahce-24-erzincanspor-live-gratis-kijken-22-12-2026-222f44.webp"
+  },
+  "1654410": {
+    "item_id": "6b2a3fad0a68634780293360",
+    "slug": "trabzonspor-sebat-genclikspor-live-gratis-kijken-24-12-2026",
+    "match": "Trabzonspor - Sebat Gençlikspor",
+    "date": "2026-12-24",
+    "league": "turkiye-kupasi",
+    "provider": "Bet365",
+    "home_id": "998",
+    "away_id": "22010",
+    "tv_sig": "|Bet365|False|False",
+    "og": "og/trabzonspor-sebat-genclikspor-live-gratis-kijken-24-12-2026-b19a8c.webp"
+  },
+  "1654399": {
+    "item_id": "6b2a3fb0b33306f8f058f738",
+    "slug": "besiktas-eskisehirspor-live-gratis-kijken-24-12-2026",
+    "match": "Beşiktaş - Eskişehirspor",
+    "date": "2026-12-24",
+    "league": "turkiye-kupasi",
+    "provider": "Bet365",
+    "home_id": "549",
+    "away_id": "3572",
+    "tv_sig": "|Bet365|False|False",
+    "og": "og/besiktas-eskisehirspor-live-gratis-kijken-24-12-2026-61b6bb.webp"
+  },
+  "1654402": {
+    "item_id": "6b2a40396f72c063235f5db2",
+    "slug": "galatasaray-mus-sport-klubu-live-gratis-kijken-23-12-2026",
+    "match": "Galatasaray - Muş Sport Klübü",
+    "date": "2026-12-23",
+    "league": "turkiye-kupasi",
+    "provider": "Bet365",
+    "home_id": "645",
+    "away_id": "6536",
+    "tv_sig": "|Bet365|False|False",
+    "og": "og/galatasaray-mus-sport-klubu-live-gratis-kijken-23-12-2026-b1fa1d.webp"
   }
 }
