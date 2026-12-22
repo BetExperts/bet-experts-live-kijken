@@ -429,7 +429,7 @@
     "date": "2026-12-21",
     "league": "premier-league",
     "hub": true,
-    "sig": "4e03e6477630bb96a3f91c4b256a8c03",
+    "sig": "5107af3b653d0e551733239d4591bb3c",
     "pairs": [
       [
         "34",
@@ -493,7 +493,7 @@
     "date": "2026-12-21",
     "league": "la-liga",
     "hub": true,
-    "sig": "577f9d9fd5bc7f1543a94b0460bd1f34",
+    "sig": "5eaa921dfc8ca42ec18e1ee9ef70ee50",
     "pairs": [
       [
         "4665",
@@ -1095,5 +1095,29 @@
     "tv_sig": "Ziggo Sport|Bet365|False|True",
     "og": "og/fc-famalicao-fc-porto-live-gratis-kijken-21-12-2026-1e63d5.webp",
     "og_done": "og/fc-famalicao-fc-porto-live-gratis-kijken-21-12-2026-1e63d5.webp"
+  },
+  "1575574": {
+    "item_id": "6b2a357202b30e2421ba59a5",
+    "slug": "sporting-braga-academico-viseu-live-gratis-kijken-22-12-2026",
+    "match": "SC Braga - Academico Viseu",
+    "date": "2026-12-22",
+    "league": "primeira-liga",
+    "provider": "Bet365",
+    "home_id": "217",
+    "away_id": "238",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/sporting-braga-academico-viseu-live-gratis-kijken-22-12-2026-e01161.webp"
+  },
+  "1575580": {
+    "item_id": "6b2a357658e8e787bda4b35f",
+    "slug": "sporting-cp-estoril-live-gratis-kijken-22-12-2026",
+    "match": "Sporting Portugal - Estoril",
+    "date": "2026-12-22",
+    "league": "primeira-liga",
+    "provider": "Bet365",
+    "home_id": "228",
+    "away_id": "230",
+    "tv_sig": "Ziggo Sport|Bet365|False|True",
+    "og": "og/sporting-cp-estoril-live-gratis-kijken-22-12-2026-d1c644.webp"
   }
 }
