@@ -493,7 +493,7 @@
     "date": "2026-12-21",
     "league": "la-liga",
     "hub": true,
-    "sig": "58d219aa0a26e5e7a2a89249923ad598",
+    "sig": "b3ed92c624f4c4bff678f4b2487ffb79",
     "pairs": [
       [
         "4665",
@@ -1184,6 +1184,7 @@
     "home_id": "2939",
     "away_id": "2929",
     "tv_sig": "|Bet365|False|False",
-    "og": "og/al-nassr-al-ahli-live-gratis-kijken-23-12-2026-274bba.webp"
+    "og": "og/al-nassr-al-ahli-live-gratis-kijken-23-12-2026-274bba.webp",
+    "og_done": "og/al-nassr-al-ahli-live-gratis-kijken-23-12-2026-274bba.webp"
   }
 }
