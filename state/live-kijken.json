@@ -462,7 +462,8 @@
       ]
     ],
     "ronde": "Regular Season - 17",
-    "og": "og/premier-league-speelronde-17-op-tv-26-december-2026-a5107e.webp"
+    "og": "og/premier-league-speelronde-17-op-tv-26-december-2026-a5107e.webp",
+    "og_done": "og/premier-league-speelronde-17-op-tv-26-december-2026-a5107e.webp"
   },
   "hub:jupiler-pro-league-speelronde-16-op-tv-26-december-2026": {
     "item_id": "6b2bd8b7249f5ae574b47cb8",
@@ -520,6 +521,7 @@
       ]
     ],
     "ronde": "Regular Season - 16",
-    "og": "og/jupiler-pro-league-speelronde-16-op-tv-26-december-2026-c17e47.webp"
+    "og": "og/jupiler-pro-league-speelronde-16-op-tv-26-december-2026-c17e47.webp",
+    "og_done": "og/jupiler-pro-league-speelronde-16-op-tv-26-december-2026-c17e47.webp"
   }
 }
