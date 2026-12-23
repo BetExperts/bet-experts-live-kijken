@@ -6,7 +6,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "a765114445ec0c576737496a21e40d83",
+    "sig": "33909303eade92ab7e1c2fd6004af53b",
     "pairs": [
       [
         "205",
@@ -400,5 +400,126 @@
     "tv_sig": "|Bet365|False|False",
     "og": "og/al-nassr-al-ahli-live-gratis-kijken-23-12-2026-274bba.webp",
     "og_done": "og/al-nassr-al-ahli-live-gratis-kijken-23-12-2026-274bba.webp"
+  },
+  "hub:premier-league-speelronde-17-op-tv-26-december-2026": {
+    "item_id": "6b2bd8b6ee70e8bcda7f14f7",
+    "slug": "premier-league-speelronde-17-op-tv-26-december-2026",
+    "match": "Premier League speelronde 17",
+    "date": "2026-12-27",
+    "league": "premier-league",
+    "hub": true,
+    "sig": "cbd590334c0992f9e62b3ea67ae600b5",
+    "pairs": [
+      [
+        "63",
+        "66",
+        "2026-12-26"
+      ],
+      [
+        "36",
+        "51",
+        "2026-12-26"
+      ],
+      [
+        "45",
+        "746",
+        "2026-12-26"
+      ],
+      [
+        "35",
+        "47",
+        "2026-12-26"
+      ],
+      [
+        "55",
+        "57",
+        "2026-12-26"
+      ],
+      [
+        "40",
+        "64",
+        "2026-12-26"
+      ],
+      [
+        "34",
+        "50",
+        "2026-12-26"
+      ],
+      [
+        "1346",
+        "49",
+        "2026-12-27"
+      ],
+      [
+        "33",
+        "65",
+        "2026-12-27"
+      ],
+      [
+        "42",
+        "52",
+        "2026-12-27"
+      ]
+    ],
+    "ronde": "Regular Season - 17",
+    "og": "og/premier-league-speelronde-17-op-tv-26-december-2026-a5107e.webp"
+  },
+  "hub:jupiler-pro-league-speelronde-16-op-tv-26-december-2026": {
+    "item_id": "6b2bd8b7249f5ae574b47cb8",
+    "slug": "jupiler-pro-league-speelronde-16-op-tv-26-december-2026",
+    "match": "Jupiler Pro League speelronde 16",
+    "date": "2026-12-27",
+    "league": "jupiler-pro-league",
+    "hub": true,
+    "sig": "2730c6e89cc8eb361eb4b604276251d4",
+    "pairs": [
+      [
+        "569",
+        "736",
+        "2026-12-26"
+      ],
+      [
+        "734",
+        "741",
+        "2026-12-26"
+      ],
+      [
+        "260",
+        "261",
+        "2026-12-26"
+      ],
+      [
+        "1393",
+        "733",
+        "2026-12-26"
+      ],
+      [
+        "5902",
+        "738",
+        "2026-12-26"
+      ],
+      [
+        "554",
+        "735",
+        "2026-12-27"
+      ],
+      [
+        "259",
+        "742",
+        "2026-12-27"
+      ],
+      [
+        "631",
+        "740",
+        "2026-12-27"
+      ],
+      [
+        "266",
+        "600",
+        "2026-12-27"
+      ]
+    ],
+    "ronde": "Regular Season - 16",
+    "og": "og/jupiler-pro-league-speelronde-16-op-tv-26-december-2026-c17e47.webp"
   }
 }
