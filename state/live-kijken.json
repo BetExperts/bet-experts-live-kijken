@@ -1,527 +1,527 @@
 {
-  "hub:eredivisie-speelronde-16-op-tv-12-december-2026": {
-    "item_id": "6b198c4cc9a965d17b7bdad8",
-    "slug": "eredivisie-speelronde-16-op-tv-12-december-2026",
-    "match": "Eredivisie speelronde 16",
-    "date": "2027-02-06",
-    "league": "eredivisie",
-    "hub": true,
-    "sig": "33909303eade92ab7e1c2fd6004af53b",
-    "pairs": [
-      [
-        "205",
-        "207",
-        "2026-12-12"
-      ],
-      [
-        "210",
-        "410",
-        "2026-12-12"
-      ],
-      [
-        "193",
-        "196",
-        "2026-12-12"
-      ],
-      [
-        "197",
-        "427",
-        "2026-12-13"
-      ],
-      [
-        "195",
-        "198",
-        "2026-12-13"
-      ],
-      [
-        "202",
-        "209",
-        "2026-12-13"
-      ],
-      [
-        "201",
-        "413",
-        "2026-12-13"
-      ],
-      [
-        "194",
-        "420",
-        "2026-12-13"
-      ],
-      [
-        "415",
-        "426",
-        "2027-02-06"
-      ]
-    ],
-    "ronde": "Regular Season - 16",
-    "og": "og/eredivisie-speelronde-16-op-tv-12-december-2026-83215a.webp",
-    "og_done": "og/eredivisie-speelronde-16-op-tv-12-december-2026-83215a.webp"
-  },
-  "hub:super-lig-speelronde-16-op-tv-18-december-2026": {
-    "item_id": "6b2183d68bca361e88320f0f",
-    "slug": "super-lig-speelronde-16-op-tv-18-december-2026",
-    "match": "Süper Lig speelronde 16",
-    "date": "2026-12-21",
-    "league": "super-lig",
-    "hub": true,
-    "sig": "260536fbd5d8ff4f7bb65adea1ca2303",
-    "pairs": [
-      [
-        "1004",
-        "611",
-        "2026-12-18"
-      ],
-      [
-        "3579",
-        "994",
-        "2026-12-18"
-      ],
-      [
-        "3588",
-        "607",
-        "2026-12-19"
-      ],
-      [
-        "1009",
-        "564",
-        "2026-12-19"
-      ],
-      [
-        "645",
-        "996",
-        "2026-12-19"
-      ],
-      [
-        "6343",
-        "997",
-        "2026-12-20"
-      ],
-      [
-        "3573",
-        "3603",
-        "2026-12-20"
-      ],
-      [
-        "1007",
-        "549",
-        "2026-12-20"
-      ],
-      [
-        "7411",
-        "998",
-        "2026-12-21"
-      ]
-    ],
-    "ronde": "Regular Season - 16",
-    "og": "og/super-lig-speelronde-16-op-tv-18-december-2026-db2349.webp",
-    "og_done": "og/super-lig-speelronde-16-op-tv-18-december-2026-db2349.webp"
-  },
-  "hub:premier-league-speelronde-16-op-tv-19-december-2026": {
-    "item_id": "6b22d50fe89c5b194f778db1",
-    "slug": "premier-league-speelronde-16-op-tv-19-december-2026",
-    "match": "Premier League speelronde 16",
-    "date": "2026-12-21",
-    "league": "premier-league",
-    "hub": true,
-    "sig": "8394c350c091e4b8c51fc27ebd5c91c5",
-    "pairs": [
-      [
-        "34",
-        "55",
-        "2026-12-19"
-      ],
-      [
-        "36",
-        "63",
-        "2026-12-19"
-      ],
-      [
-        "1346",
-        "35",
-        "2026-12-19"
-      ],
-      [
-        "50",
-        "64",
-        "2026-12-19"
-      ],
-      [
-        "40",
-        "47",
-        "2026-12-19"
-      ],
-      [
-        "45",
-        "65",
-        "2026-12-20"
-      ],
-      [
-        "52",
-        "746",
-        "2026-12-20"
-      ],
-      [
-        "51",
-        "57",
-        "2026-12-20"
-      ],
-      [
-        "33",
-        "42",
-        "2026-12-20"
-      ],
-      [
-        "49",
-        "66",
-        "2026-12-21"
-      ]
-    ],
-    "ronde": "Regular Season - 16",
-    "og": "og/premier-league-speelronde-16-op-tv-19-december-2026-8feb51.webp",
-    "og_done": "og/premier-league-speelronde-16-op-tv-19-december-2026-8feb51.webp"
-  },
-  "hub:la-liga-speelronde-17-op-tv-19-december-2026": {
-    "item_id": "6b22d5101470eebd19ebf53e",
-    "slug": "la-liga-speelronde-17-op-tv-19-december-2026",
-    "match": "La Liga speelronde 17",
-    "date": "2026-12-21",
-    "league": "la-liga",
-    "hub": true,
-    "sig": "3c76057cc38932bf984507051f229be1",
-    "pairs": [
-      [
-        "4665",
-        "536",
-        "2026-12-19"
-      ],
-      [
-        "532",
-        "540",
-        "2026-12-19"
-      ],
-      [
-        "533",
-        "727",
-        "2026-12-19"
-      ],
-      [
-        "529",
-        "548",
-        "2026-12-19"
-      ],
-      [
-        "535",
-        "728",
-        "2026-12-20"
-      ],
-      [
-        "530",
-        "538",
-        "2026-12-20"
-      ],
-      [
-        "539",
-        "546",
-        "2026-12-20"
-      ],
-      [
-        "542",
-        "797",
-        "2026-12-20"
-      ],
-      [
-        "541",
-        "544",
-        "2026-12-20"
-      ],
-      [
-        "531",
-        "543",
-        "2026-12-21"
-      ]
-    ],
-    "ronde": "Regular Season - 17",
-    "og": "og/la-liga-speelronde-17-op-tv-19-december-2026-2187f7.webp",
-    "og_done": "og/la-liga-speelronde-17-op-tv-19-december-2026-2187f7.webp"
-  },
-  "1584510": {
-    "item_id": "6b281ae1f3fb831f136f03fa",
-    "slug": "trabzonspor-kocaelispor-live-gratis-kijken-21-12-2026",
-    "match": "Trabzonspor - Kocaelispor",
-    "date": "2026-12-21",
-    "league": "super-lig",
-    "provider": "TOTO",
-    "home_id": "998",
-    "away_id": "7411",
-    "tv_sig": "|TOTO|False|False",
-    "og": "og/trabzonspor-kocaelispor-live-gratis-kijken-21-12-2026-27661e.webp",
-    "og_done": "og/trabzonspor-kocaelispor-live-gratis-kijken-21-12-2026-27661e.webp"
-  },
-  "1570494": {
-    "item_id": "6b281ae5c17be5c49674edfa",
-    "slug": "athletic-bilbao-real-betis-live-gratis-kijken-21-12-2026",
-    "match": "Athletic Club - Real Betis",
-    "date": "2026-12-21",
-    "league": "la-liga",
-    "provider": "TOTO",
-    "home_id": "531",
-    "away_id": "543",
-    "tv_sig": "Ziggo Sport|TOTO|False|False",
-    "og": "og/athletic-bilbao-real-betis-live-gratis-kijken-21-12-2026-4559de.webp",
-    "og_done": "og/athletic-bilbao-real-betis-live-gratis-kijken-21-12-2026-4559de.webp"
-  },
-  "1557521": {
-    "item_id": "6b281ae8ad5013c4537db4a2",
-    "slug": "chelsea-aston-villa-live-gratis-kijken-21-12-2026",
-    "match": "Chelsea - Aston Villa",
-    "date": "2026-12-21",
-    "league": "premier-league",
-    "provider": "Bet365",
-    "home_id": "49",
-    "away_id": "66",
-    "tv_sig": "Viaplay|Bet365|False|True",
-    "og": "og/chelsea-aston-villa-live-gratis-kijken-21-12-2026-a924a3.webp",
-    "og_done": "og/chelsea-aston-villa-live-gratis-kijken-21-12-2026-a924a3.webp"
-  },
-  "1575578": {
-    "item_id": "6b281aec5db8f18948fb101f",
-    "slug": "rio-ave-benfica-live-gratis-kijken-21-12-2026",
-    "match": "Rio Ave - Benfica",
-    "date": "2026-12-21",
-    "league": "primeira-liga",
-    "provider": "Bet365",
-    "home_id": "226",
-    "away_id": "211",
-    "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/rio-ave-benfica-live-gratis-kijken-21-12-2026-5eb69e.webp",
-    "og_done": "og/rio-ave-benfica-live-gratis-kijken-21-12-2026-5eb69e.webp"
-  },
-  "1575576": {
-    "item_id": "6b281af02207023c6fb768d2",
-    "slug": "fc-famalicao-fc-porto-live-gratis-kijken-21-12-2026",
-    "match": "Famalicao - FC Porto",
-    "date": "2026-12-21",
-    "league": "primeira-liga",
-    "provider": "Bet365",
-    "home_id": "242",
-    "away_id": "212",
-    "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/fc-famalicao-fc-porto-live-gratis-kijken-21-12-2026-1e63d5.webp",
-    "og_done": "og/fc-famalicao-fc-porto-live-gratis-kijken-21-12-2026-1e63d5.webp"
-  },
-  "1575574": {
-    "item_id": "6b2a357202b30e2421ba59a5",
-    "slug": "sporting-braga-academico-viseu-live-gratis-kijken-22-12-2026",
-    "match": "SC Braga - Academico Viseu",
-    "date": "2026-12-22",
-    "league": "primeira-liga",
-    "provider": "Bet365",
-    "home_id": "217",
-    "away_id": "238",
-    "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/sporting-braga-academico-viseu-live-gratis-kijken-22-12-2026-e01161.webp",
-    "og_done": "og/sporting-braga-academico-viseu-live-gratis-kijken-22-12-2026-e01161.webp"
-  },
-  "1575580": {
-    "item_id": "6b2a357658e8e787bda4b35f",
-    "slug": "sporting-cp-estoril-live-gratis-kijken-22-12-2026",
-    "match": "Sporting Portugal - Estoril",
-    "date": "2026-12-22",
-    "league": "primeira-liga",
-    "provider": "Bet365",
-    "home_id": "228",
-    "away_id": "230",
-    "tv_sig": "Ziggo Sport|Bet365|False|True",
-    "og": "og/sporting-cp-estoril-live-gratis-kijken-22-12-2026-d1c644.webp",
-    "og_done": "og/sporting-cp-estoril-live-gratis-kijken-22-12-2026-d1c644.webp"
-  },
-  "1654401": {
-    "item_id": "6b2a3f7a3aa9b3d7f09c8723",
-    "slug": "fenerbahce-24-erzincanspor-live-gratis-kijken-22-12-2026",
-    "match": "Fenerbahçe - 24 Erzincanspor",
-    "date": "2026-12-22",
-    "league": "turkiye-kupasi",
-    "provider": "Bet365",
-    "home_id": "611",
-    "away_id": "7392",
-    "tv_sig": "|Bet365|False|False",
-    "og": "og/fenerbahce-24-erzincanspor-live-gratis-kijken-22-12-2026-222f44.webp",
-    "og_done": "og/fenerbahce-24-erzincanspor-live-gratis-kijken-22-12-2026-222f44.webp"
-  },
-  "1654410": {
-    "item_id": "6b2a3fad0a68634780293360",
-    "slug": "trabzonspor-sebat-genclikspor-live-gratis-kijken-24-12-2026",
-    "match": "Trabzonspor - Sebat Gençlikspor",
-    "date": "2026-12-24",
-    "league": "turkiye-kupasi",
-    "provider": "Bet365",
-    "home_id": "998",
-    "away_id": "22010",
-    "tv_sig": "|Bet365|False|False",
-    "og": "og/trabzonspor-sebat-genclikspor-live-gratis-kijken-24-12-2026-b19a8c.webp",
-    "og_done": "og/trabzonspor-sebat-genclikspor-live-gratis-kijken-24-12-2026-b19a8c.webp"
-  },
-  "1654399": {
-    "item_id": "6b2a3fb0b33306f8f058f738",
-    "slug": "besiktas-eskisehirspor-live-gratis-kijken-24-12-2026",
-    "match": "Beşiktaş - Eskişehirspor",
-    "date": "2026-12-24",
-    "league": "turkiye-kupasi",
-    "provider": "Bet365",
-    "home_id": "549",
-    "away_id": "3572",
-    "tv_sig": "|Bet365|False|False",
-    "og": "og/besiktas-eskisehirspor-live-gratis-kijken-24-12-2026-61b6bb.webp",
-    "og_done": "og/besiktas-eskisehirspor-live-gratis-kijken-24-12-2026-61b6bb.webp"
-  },
-  "1654402": {
-    "item_id": "6b2a40396f72c063235f5db2",
-    "slug": "galatasaray-mus-sport-klubu-live-gratis-kijken-23-12-2026",
-    "match": "Galatasaray - Muş Sport Klübü",
-    "date": "2026-12-23",
-    "league": "turkiye-kupasi",
-    "provider": "Bet365",
-    "home_id": "645",
-    "away_id": "6536",
-    "tv_sig": "|Bet365|False|False",
-    "og": "og/galatasaray-mus-sport-klubu-live-gratis-kijken-23-12-2026-b1fa1d.webp",
-    "og_done": "og/galatasaray-mus-sport-klubu-live-gratis-kijken-23-12-2026-b1fa1d.webp"
-  },
-  "1660710": {
-    "item_id": "6b2a7888e21796f1547a328a",
-    "slug": "al-nassr-al-ahli-live-gratis-kijken-23-12-2026",
-    "match": "Al-Nassr - Al-Ahli Jeddah",
-    "date": "2026-12-23",
-    "league": "saudi-super-cup",
-    "provider": "Bet365",
-    "home_id": "2939",
-    "away_id": "2929",
-    "tv_sig": "|Bet365|False|False",
-    "og": "og/al-nassr-al-ahli-live-gratis-kijken-23-12-2026-274bba.webp",
-    "og_done": "og/al-nassr-al-ahli-live-gratis-kijken-23-12-2026-274bba.webp"
-  },
-  "hub:premier-league-speelronde-17-op-tv-26-december-2026": {
-    "item_id": "6b2bd8b6ee70e8bcda7f14f7",
-    "slug": "premier-league-speelronde-17-op-tv-26-december-2026",
-    "match": "Premier League speelronde 17",
-    "date": "2026-12-27",
-    "league": "premier-league",
-    "hub": true,
-    "sig": "4c82dbe98697b21c331b10e00b93747e",
-    "pairs": [
-      [
-        "63",
-        "66",
-        "2026-12-26"
-      ],
-      [
-        "36",
-        "51",
-        "2026-12-26"
-      ],
-      [
-        "45",
-        "746",
-        "2026-12-26"
-      ],
-      [
-        "35",
-        "47",
-        "2026-12-26"
-      ],
-      [
-        "55",
-        "57",
-        "2026-12-26"
-      ],
-      [
-        "40",
-        "64",
-        "2026-12-26"
-      ],
-      [
-        "34",
-        "50",
-        "2026-12-26"
-      ],
-      [
-        "1346",
-        "49",
-        "2026-12-27"
-      ],
-      [
-        "33",
-        "65",
-        "2026-12-27"
-      ],
-      [
-        "42",
-        "52",
-        "2026-12-27"
-      ]
-    ],
-    "ronde": "Regular Season - 17",
-    "og": "og/premier-league-speelronde-17-op-tv-26-december-2026-a5107e.webp",
-    "og_done": "og/premier-league-speelronde-17-op-tv-26-december-2026-a5107e.webp"
-  },
-  "hub:jupiler-pro-league-speelronde-16-op-tv-26-december-2026": {
-    "item_id": "6b2bd8b7249f5ae574b47cb8",
-    "slug": "jupiler-pro-league-speelronde-16-op-tv-26-december-2026",
-    "match": "Jupiler Pro League speelronde 16",
-    "date": "2026-12-27",
-    "league": "jupiler-pro-league",
-    "hub": true,
-    "sig": "2730c6e89cc8eb361eb4b604276251d4",
-    "pairs": [
-      [
-        "569",
-        "736",
-        "2026-12-26"
-      ],
-      [
-        "734",
-        "741",
-        "2026-12-26"
-      ],
-      [
-        "260",
-        "261",
-        "2026-12-26"
-      ],
-      [
-        "1393",
-        "733",
-        "2026-12-26"
-      ],
-      [
-        "5902",
-        "738",
-        "2026-12-26"
-      ],
-      [
-        "554",
-        "735",
-        "2026-12-27"
-      ],
-      [
-        "259",
-        "742",
-        "2026-12-27"
-      ],
-      [
-        "631",
-        "740",
-        "2026-12-27"
-      ],
-      [
-        "266",
-        "600",
-        "2026-12-27"
-      ]
-    ],
-    "ronde": "Regular Season - 16",
-    "og": "og/jupiler-pro-league-speelronde-16-op-tv-26-december-2026-c17e47.webp",
-    "og_done": "og/jupiler-pro-league-speelronde-16-op-tv-26-december-2026-c17e47.webp"
-  }
+ "hub:eredivisie-speelronde-16-op-tv-12-december-2026": {
+  "item_id": "6b198c4cc9a965d17b7bdad8",
+  "slug": "eredivisie-speelronde-16-op-tv-12-december-2026",
+  "match": "Eredivisie speelronde 16",
+  "date": "2027-02-06",
+  "league": "eredivisie",
+  "hub": true,
+  "sig": "308561502eaaeccdd2bd0951ef2ae614",
+  "pairs": [
+   [
+    "205",
+    "207",
+    "2026-12-12"
+   ],
+   [
+    "210",
+    "410",
+    "2026-12-12"
+   ],
+   [
+    "193",
+    "196",
+    "2026-12-12"
+   ],
+   [
+    "197",
+    "427",
+    "2026-12-13"
+   ],
+   [
+    "195",
+    "198",
+    "2026-12-13"
+   ],
+   [
+    "202",
+    "209",
+    "2026-12-13"
+   ],
+   [
+    "201",
+    "413",
+    "2026-12-13"
+   ],
+   [
+    "194",
+    "420",
+    "2026-12-13"
+   ],
+   [
+    "415",
+    "426",
+    "2027-02-06"
+   ]
+  ],
+  "ronde": "Regular Season - 16",
+  "og": "og/eredivisie-speelronde-16-op-tv-12-december-2026-83215a.webp",
+  "og_done": "og/eredivisie-speelronde-16-op-tv-12-december-2026-83215a.webp"
+ },
+ "hub:super-lig-speelronde-16-op-tv-18-december-2026": {
+  "item_id": "6b2183d68bca361e88320f0f",
+  "slug": "super-lig-speelronde-16-op-tv-18-december-2026",
+  "match": "Süper Lig speelronde 16",
+  "date": "2026-12-21",
+  "league": "super-lig",
+  "hub": true,
+  "sig": "260536fbd5d8ff4f7bb65adea1ca2303",
+  "pairs": [
+   [
+    "1004",
+    "611",
+    "2026-12-18"
+   ],
+   [
+    "3579",
+    "994",
+    "2026-12-18"
+   ],
+   [
+    "3588",
+    "607",
+    "2026-12-19"
+   ],
+   [
+    "1009",
+    "564",
+    "2026-12-19"
+   ],
+   [
+    "645",
+    "996",
+    "2026-12-19"
+   ],
+   [
+    "6343",
+    "997",
+    "2026-12-20"
+   ],
+   [
+    "3573",
+    "3603",
+    "2026-12-20"
+   ],
+   [
+    "1007",
+    "549",
+    "2026-12-20"
+   ],
+   [
+    "7411",
+    "998",
+    "2026-12-21"
+   ]
+  ],
+  "ronde": "Regular Season - 16",
+  "og": "og/super-lig-speelronde-16-op-tv-18-december-2026-db2349.webp",
+  "og_done": "og/super-lig-speelronde-16-op-tv-18-december-2026-db2349.webp"
+ },
+ "hub:premier-league-speelronde-16-op-tv-19-december-2026": {
+  "item_id": "6b22d50fe89c5b194f778db1",
+  "slug": "premier-league-speelronde-16-op-tv-19-december-2026",
+  "match": "Premier League speelronde 16",
+  "date": "2026-12-21",
+  "league": "premier-league",
+  "hub": true,
+  "sig": "8394c350c091e4b8c51fc27ebd5c91c5",
+  "pairs": [
+   [
+    "34",
+    "55",
+    "2026-12-19"
+   ],
+   [
+    "36",
+    "63",
+    "2026-12-19"
+   ],
+   [
+    "1346",
+    "35",
+    "2026-12-19"
+   ],
+   [
+    "50",
+    "64",
+    "2026-12-19"
+   ],
+   [
+    "40",
+    "47",
+    "2026-12-19"
+   ],
+   [
+    "45",
+    "65",
+    "2026-12-20"
+   ],
+   [
+    "52",
+    "746",
+    "2026-12-20"
+   ],
+   [
+    "51",
+    "57",
+    "2026-12-20"
+   ],
+   [
+    "33",
+    "42",
+    "2026-12-20"
+   ],
+   [
+    "49",
+    "66",
+    "2026-12-21"
+   ]
+  ],
+  "ronde": "Regular Season - 16",
+  "og": "og/premier-league-speelronde-16-op-tv-19-december-2026-8feb51.webp",
+  "og_done": "og/premier-league-speelronde-16-op-tv-19-december-2026-8feb51.webp"
+ },
+ "hub:la-liga-speelronde-17-op-tv-19-december-2026": {
+  "item_id": "6b22d5101470eebd19ebf53e",
+  "slug": "la-liga-speelronde-17-op-tv-19-december-2026",
+  "match": "La Liga speelronde 17",
+  "date": "2026-12-21",
+  "league": "la-liga",
+  "hub": true,
+  "sig": "3c76057cc38932bf984507051f229be1",
+  "pairs": [
+   [
+    "4665",
+    "536",
+    "2026-12-19"
+   ],
+   [
+    "532",
+    "540",
+    "2026-12-19"
+   ],
+   [
+    "533",
+    "727",
+    "2026-12-19"
+   ],
+   [
+    "529",
+    "548",
+    "2026-12-19"
+   ],
+   [
+    "535",
+    "728",
+    "2026-12-20"
+   ],
+   [
+    "530",
+    "538",
+    "2026-12-20"
+   ],
+   [
+    "539",
+    "546",
+    "2026-12-20"
+   ],
+   [
+    "542",
+    "797",
+    "2026-12-20"
+   ],
+   [
+    "541",
+    "544",
+    "2026-12-20"
+   ],
+   [
+    "531",
+    "543",
+    "2026-12-21"
+   ]
+  ],
+  "ronde": "Regular Season - 17",
+  "og": "og/la-liga-speelronde-17-op-tv-19-december-2026-2187f7.webp",
+  "og_done": "og/la-liga-speelronde-17-op-tv-19-december-2026-2187f7.webp"
+ },
+ "1584510": {
+  "item_id": "6b281ae1f3fb831f136f03fa",
+  "slug": "trabzonspor-kocaelispor-live-gratis-kijken-21-12-2026",
+  "match": "Trabzonspor - Kocaelispor",
+  "date": "2026-12-21",
+  "league": "super-lig",
+  "provider": "TOTO",
+  "home_id": "998",
+  "away_id": "7411",
+  "tv_sig": "|TOTO|False|False",
+  "og": "og/trabzonspor-kocaelispor-live-gratis-kijken-21-12-2026-27661e.webp",
+  "og_done": "og/trabzonspor-kocaelispor-live-gratis-kijken-21-12-2026-27661e.webp"
+ },
+ "1570494": {
+  "item_id": "6b281ae5c17be5c49674edfa",
+  "slug": "athletic-bilbao-real-betis-live-gratis-kijken-21-12-2026",
+  "match": "Athletic Club - Real Betis",
+  "date": "2026-12-21",
+  "league": "la-liga",
+  "provider": "TOTO",
+  "home_id": "531",
+  "away_id": "543",
+  "tv_sig": "Ziggo Sport|TOTO|False|False",
+  "og": "og/athletic-bilbao-real-betis-live-gratis-kijken-21-12-2026-4559de.webp",
+  "og_done": "og/athletic-bilbao-real-betis-live-gratis-kijken-21-12-2026-4559de.webp"
+ },
+ "1557521": {
+  "item_id": "6b281ae8ad5013c4537db4a2",
+  "slug": "chelsea-aston-villa-live-gratis-kijken-21-12-2026",
+  "match": "Chelsea - Aston Villa",
+  "date": "2026-12-21",
+  "league": "premier-league",
+  "provider": "Bet365",
+  "home_id": "49",
+  "away_id": "66",
+  "tv_sig": "Viaplay|Bet365|False|True",
+  "og": "og/chelsea-aston-villa-live-gratis-kijken-21-12-2026-a924a3.webp",
+  "og_done": "og/chelsea-aston-villa-live-gratis-kijken-21-12-2026-a924a3.webp"
+ },
+ "1575578": {
+  "item_id": "6b281aec5db8f18948fb101f",
+  "slug": "rio-ave-benfica-live-gratis-kijken-21-12-2026",
+  "match": "Rio Ave - Benfica",
+  "date": "2026-12-21",
+  "league": "primeira-liga",
+  "provider": "Bet365",
+  "home_id": "226",
+  "away_id": "211",
+  "tv_sig": "Ziggo Sport|Bet365|False|True",
+  "og": "og/rio-ave-benfica-live-gratis-kijken-21-12-2026-5eb69e.webp",
+  "og_done": "og/rio-ave-benfica-live-gratis-kijken-21-12-2026-5eb69e.webp"
+ },
+ "1575576": {
+  "item_id": "6b281af02207023c6fb768d2",
+  "slug": "fc-famalicao-fc-porto-live-gratis-kijken-21-12-2026",
+  "match": "Famalicao - FC Porto",
+  "date": "2026-12-21",
+  "league": "primeira-liga",
+  "provider": "Bet365",
+  "home_id": "242",
+  "away_id": "212",
+  "tv_sig": "Ziggo Sport|Bet365|False|True",
+  "og": "og/fc-famalicao-fc-porto-live-gratis-kijken-21-12-2026-1e63d5.webp",
+  "og_done": "og/fc-famalicao-fc-porto-live-gratis-kijken-21-12-2026-1e63d5.webp"
+ },
+ "1575574": {
+  "item_id": "6b2a357202b30e2421ba59a5",
+  "slug": "sporting-braga-academico-viseu-live-gratis-kijken-22-12-2026",
+  "match": "SC Braga - Academico Viseu",
+  "date": "2026-12-22",
+  "league": "primeira-liga",
+  "provider": "Bet365",
+  "home_id": "217",
+  "away_id": "238",
+  "tv_sig": "Ziggo Sport|Bet365|False|True",
+  "og": "og/sporting-braga-academico-viseu-live-gratis-kijken-22-12-2026-e01161.webp",
+  "og_done": "og/sporting-braga-academico-viseu-live-gratis-kijken-22-12-2026-e01161.webp"
+ },
+ "1575580": {
+  "item_id": "6b2a357658e8e787bda4b35f",
+  "slug": "sporting-cp-estoril-live-gratis-kijken-22-12-2026",
+  "match": "Sporting Portugal - Estoril",
+  "date": "2026-12-22",
+  "league": "primeira-liga",
+  "provider": "Bet365",
+  "home_id": "228",
+  "away_id": "230",
+  "tv_sig": "Ziggo Sport|Bet365|False|True",
+  "og": "og/sporting-cp-estoril-live-gratis-kijken-22-12-2026-d1c644.webp",
+  "og_done": "og/sporting-cp-estoril-live-gratis-kijken-22-12-2026-d1c644.webp"
+ },
+ "1654401": {
+  "item_id": "6b2a3f7a3aa9b3d7f09c8723",
+  "slug": "fenerbahce-24-erzincanspor-live-gratis-kijken-22-12-2026",
+  "match": "Fenerbahçe - 24 Erzincanspor",
+  "date": "2026-12-22",
+  "league": "turkiye-kupasi",
+  "provider": "Bet365",
+  "home_id": "611",
+  "away_id": "7392",
+  "tv_sig": "|Bet365|False|False",
+  "og": "og/fenerbahce-24-erzincanspor-live-gratis-kijken-22-12-2026-222f44.webp",
+  "og_done": "og/fenerbahce-24-erzincanspor-live-gratis-kijken-22-12-2026-222f44.webp"
+ },
+ "1654410": {
+  "item_id": "6b2a3fad0a68634780293360",
+  "slug": "trabzonspor-sebat-genclikspor-live-gratis-kijken-24-12-2026",
+  "match": "Trabzonspor - Sebat Gençlikspor",
+  "date": "2026-12-24",
+  "league": "turkiye-kupasi",
+  "provider": "Bet365",
+  "home_id": "998",
+  "away_id": "22010",
+  "tv_sig": "|Bet365|False|False",
+  "og": "og/trabzonspor-sebat-genclikspor-live-gratis-kijken-24-12-2026-b19a8c.webp",
+  "og_done": "og/trabzonspor-sebat-genclikspor-live-gratis-kijken-24-12-2026-b19a8c.webp"
+ },
+ "1654399": {
+  "item_id": "6b2a3fb0b33306f8f058f738",
+  "slug": "besiktas-eskisehirspor-live-gratis-kijken-24-12-2026",
+  "match": "Beşiktaş - Eskişehirspor",
+  "date": "2026-12-24",
+  "league": "turkiye-kupasi",
+  "provider": "Bet365",
+  "home_id": "549",
+  "away_id": "3572",
+  "tv_sig": "|Bet365|False|False",
+  "og": "og/besiktas-eskisehirspor-live-gratis-kijken-24-12-2026-61b6bb.webp",
+  "og_done": "og/besiktas-eskisehirspor-live-gratis-kijken-24-12-2026-61b6bb.webp"
+ },
+ "1654402": {
+  "item_id": "6b2a40396f72c063235f5db2",
+  "slug": "galatasaray-mus-sport-klubu-live-gratis-kijken-23-12-2026",
+  "match": "Galatasaray - Muş Sport Klübü",
+  "date": "2026-12-23",
+  "league": "turkiye-kupasi",
+  "provider": "Bet365",
+  "home_id": "645",
+  "away_id": "6536",
+  "tv_sig": "|Bet365|False|False",
+  "og": "og/galatasaray-mus-sport-klubu-live-gratis-kijken-23-12-2026-b1fa1d.webp",
+  "og_done": "og/galatasaray-mus-sport-klubu-live-gratis-kijken-23-12-2026-b1fa1d.webp"
+ },
+ "1660710": {
+  "item_id": "6b2a7888e21796f1547a328a",
+  "slug": "al-nassr-al-ahli-live-gratis-kijken-23-12-2026",
+  "match": "Al-Nassr - Al-Ahli Jeddah",
+  "date": "2026-12-23",
+  "league": "saudi-super-cup",
+  "provider": "Bet365",
+  "home_id": "2939",
+  "away_id": "2929",
+  "tv_sig": "|Bet365|False|False",
+  "og": "og/al-nassr-al-ahli-live-gratis-kijken-23-12-2026-274bba.webp",
+  "og_done": "og/al-nassr-al-ahli-live-gratis-kijken-23-12-2026-274bba.webp"
+ },
+ "hub:premier-league-speelronde-17-op-tv-26-december-2026": {
+  "item_id": "6b2bd8b6ee70e8bcda7f14f7",
+  "slug": "premier-league-speelronde-17-op-tv-26-december-2026",
+  "match": "Premier League speelronde 17",
+  "date": "2026-12-27",
+  "league": "premier-league",
+  "hub": true,
+  "sig": "cbd590334c0992f9e62b3ea67ae600b5",
+  "pairs": [
+   [
+    "63",
+    "66",
+    "2026-12-26"
+   ],
+   [
+    "36",
+    "51",
+    "2026-12-26"
+   ],
+   [
+    "45",
+    "746",
+    "2026-12-26"
+   ],
+   [
+    "35",
+    "47",
+    "2026-12-26"
+   ],
+   [
+    "55",
+    "57",
+    "2026-12-26"
+   ],
+   [
+    "40",
+    "64",
+    "2026-12-26"
+   ],
+   [
+    "34",
+    "50",
+    "2026-12-26"
+   ],
+   [
+    "1346",
+    "49",
+    "2026-12-27"
+   ],
+   [
+    "33",
+    "65",
+    "2026-12-27"
+   ],
+   [
+    "42",
+    "52",
+    "2026-12-27"
+   ]
+  ],
+  "ronde": "Regular Season - 17",
+  "og": "og/premier-league-speelronde-17-op-tv-26-december-2026-a5107e.webp",
+  "og_done": "og/premier-league-speelronde-17-op-tv-26-december-2026-a5107e.webp"
+ },
+ "hub:jupiler-pro-league-speelronde-16-op-tv-26-december-2026": {
+  "item_id": "6b2bd8b7249f5ae574b47cb8",
+  "slug": "jupiler-pro-league-speelronde-16-op-tv-26-december-2026",
+  "match": "Jupiler Pro League speelronde 16",
+  "date": "2026-12-27",
+  "league": "jupiler-pro-league",
+  "hub": true,
+  "sig": "2730c6e89cc8eb361eb4b604276251d4",
+  "pairs": [
+   [
+    "569",
+    "736",
+    "2026-12-26"
+   ],
+   [
+    "734",
+    "741",
+    "2026-12-26"
+   ],
+   [
+    "260",
+    "261",
+    "2026-12-26"
+   ],
+   [
+    "1393",
+    "733",
+    "2026-12-26"
+   ],
+   [
+    "5902",
+    "738",
+    "2026-12-26"
+   ],
+   [
+    "554",
+    "735",
+    "2026-12-27"
+   ],
+   [
+    "259",
+    "742",
+    "2026-12-27"
+   ],
+   [
+    "631",
+    "740",
+    "2026-12-27"
+   ],
+   [
+    "266",
+    "600",
+    "2026-12-27"
+   ]
+  ],
+  "ronde": "Regular Season - 16",
+  "og": "og/jupiler-pro-league-speelronde-16-op-tv-26-december-2026-c17e47.webp",
+  "og_done": "og/jupiler-pro-league-speelronde-16-op-tv-26-december-2026-c17e47.webp"
+ }
 }
