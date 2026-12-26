@@ -1,0 +1,52 @@
+# Week 53 (27 december 2026 t/m 2 januari 2027), aangeleverd door Jasper op 26-12-2026.
+# datum|tijd|thuis|uit|competitie|zender1;zender2   (NL-tijd)
+2026-12-27|13:30|Anderlecht|St. Truiden|jupiler-pro-league|DAZN
+2026-12-27|15:00|Coventry|Chelsea|premier-league|Viaplay TV;Viaplay
+2026-12-27|17:30|Manchester United|Nottingham Forest|premier-league|Viaplay
+2026-12-27|18:30|Gent|Antwerp|jupiler-pro-league|DAZN
+2026-12-27|20:00|Crystal Palace|Arsenal|premier-league|Viaplay
+2026-12-28|21:45|FC Porto|Nacional|primeira-liga|Ziggo Sport
+2026-12-29|19:00|Wrexham|Blackburn|championship|Viaplay TV;Viaplay
+2026-12-29|20:30|Hull City|Leeds|premier-league|Viaplay
+2026-12-29|20:30|Tottenham|Brighton|premier-league|Viaplay
+2026-12-29|20:45|Middlesbrough|Bolton|championship|Viaplay
+2026-12-29|21:15|Everton|Manchester City|premier-league|Viaplay
+2026-12-29|21:15|Southampton|West Ham|championship|Viaplay TV;Viaplay
+2026-12-29|21:45|Benfica|Sporting CP|primeira-liga|Ziggo Sport
+2026-12-30|20:30|Coventry|Brentford|premier-league|Viaplay
+2026-12-30|20:30|Crystal Palace|Bournemouth|premier-league|Viaplay
+2026-12-30|20:30|Fulham|Arsenal|premier-league|Viaplay
+2026-12-30|20:30|Manchester United|Sunderland|premier-league|Prime Video
+2026-12-30|20:30|Newcastle|Nottingham Forest|premier-league|Viaplay TV;Viaplay
+2026-12-30|21:15|Aston Villa|Liverpool|premier-league|Viaplay
+2026-12-30|21:15|Ipswich|Chelsea|premier-league|Viaplay
+2026-12-31|18:00|Al-Ittihad|Al Taawon|saudi-pro-league|OneFootball
+2027-01-01|13:30|Millwall|Wolves|championship|Viaplay TV;Viaplay
+2027-01-01|15:00|NEOM|Al-Ahli Jeddah|saudi-pro-league|OneFootball
+2027-01-01|16:00|Accrington|Shrewsbury|league-two|Viaplay
+2027-01-01|16:00|Wrexham|Bolton|championship|Viaplay TV;Viaplay
+2027-01-01|17:30|Al-Nassr|Al-Hilal|saudi-pro-league|OneFootball
+2027-01-01|18:30|Burnley|Sheffield Utd|championship|Viaplay TV;Viaplay
+2027-01-01|21:00|Leeds|Everton|premier-league|Viaplay TV;Viaplay
+2027-01-02|12:30|Cagliari|Genoa|serie-a|Ziggo Sport 2
+2027-01-02|13:30|Brighton|Manchester United|premier-league|Prime Video
+2027-01-02|14:00|Rayo Vallecano|Atletico Madrid|la-liga|Ziggo Sport
+2027-01-02|15:00|Fiorentina|Lazio|serie-a|Ziggo Sport 2
+2027-01-02|15:55|Al Diriyah|Al-Shabab|saudi-pro-league|OneFootball
+2027-01-02|16:00|Arsenal|Ipswich|premier-league|Viaplay
+2027-01-02|16:00|Brentford|Crystal Palace|premier-league|Viaplay TV;Viaplay
+2027-01-02|16:00|Liverpool|Coventry|premier-league|Viaplay
+2027-01-02|16:00|Nottingham Forest|Fulham|premier-league|Viaplay
+2027-01-02|16:00|Sunderland|Hull City|premier-league|Viaplay
+2027-01-02|16:15|Levante|Valencia|la-liga|Ziggo Sport 3
+2027-01-02|17:00|Brest|Marseille|ligue-1|Viaplay
+2027-01-02|17:30|Al-Qadisiyah|Al Khaleej|saudi-pro-league|OneFootball
+2027-01-02|18:00|AS Roma|Frosinone|serie-a|Ziggo Sport
+2027-01-02|18:30|Bournemouth|Aston Villa|premier-league|Viaplay TV;Viaplay
+2027-01-02|18:30|Real Sociedad|Osasuna|la-liga|Ziggo Sport 2
+2027-01-02|20:45|Monza|AC Milan|serie-a|Ziggo Sport 2
+2027-01-02|21:00|Monaco|Nice|ligue-1|Viaplay TV;Viaplay
+2027-01-02|21:00|Troyes|Rennes|ligue-1|Viaplay
+2027-01-02|21:00|Lorient|Auxerre|ligue-1|Viaplay
+2027-01-02|21:00|Espanyol|Barcelona|la-liga|Ziggo Sport
+2027-01-02|21:00|Toulouse|Angers|ligue-1|Viaplay
