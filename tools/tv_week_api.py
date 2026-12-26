@@ -30,7 +30,7 @@ for d, t, h, a, c, tv in R:
     if len(k) != 1: mis.append((d, t, h, a, c, [(f["teams"]["home"]["name"], f["teams"]["away"]["name"]) for f in FX[d] if f["league"]["id"] == LG[c]][:12])); continue
     f = k[0]; ko = dt.datetime.fromisoformat(f["fixture"]["date"]).astimezone(NL)
     if f"{ko:%H:%M}" != t: print(f"  ? tijd: gids {t}, API {ko:%H:%M}  {h} - {a}")
-    e = {"wedstrijd": f"{f['teams']['home']['name']} - {f['teams']['away']['name']}", "tv": " en ".join(", ".join(tv.split(";")).rsplit(", ", 1)), "datum": d, "aftrap": f"{ko:%Y-%m-%dT%H:%M}", "comp": NAAM[c], "bron": f"weekgids {bron.stem} (Jasper)"}
+    e = {"wedstrijd": f"{f['teams']['home']['name']} - {f['teams']['away']['name']}", "tv": " en ".join(", ".join(tv.split(";")).rsplit(", ", 1)), "datum": d, "aftrap": f"{ko:%Y-%m-%dT%H:%M}", "comp": NAAM[c], "teams": [f["teams"]["home"]["id"], f["teams"]["away"]["id"]], "bron": f"weekgids {bron.stem} (Jasper)"}
     i = str(f["fixture"]["id"]); o = D.get(i)
     if o is None: n += 1
     elif o.get("tv") != e["tv"]: g += 1; print(f"  ~ {i} {e['wedstrijd']}: {o.get('tv')} -> {e['tv']}")

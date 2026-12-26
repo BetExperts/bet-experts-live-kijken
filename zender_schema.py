@@ -84,7 +84,8 @@ def _cards_hand():
             continue
         ko = datetime.fromisoformat(e["aftrap"]).replace(tzinfo=AMS)
         out.append({"titel": (e.get("wedstrijd") or "").replace(" - ", " – "), "ko": ko, "comp": e.get("comp") or "",
-                    "zenders": [z.strip() for z in re.split(r",| en ", e["tv"]) if z.strip()], "sport": "voetbal"})
+                    "zenders": [z.strip() for z in re.split(r",| en ", e["tv"]) if z.strip()], "sport": "voetbal",
+                    "ids": e.get("teams") or ["", ""]})
     return out
 
 
@@ -122,7 +123,7 @@ def main():
             dub["streams"] = sorted(set(dub["streams"]) | set(st))
             continue
         items.append({"titel": c["titel"], "ko": c["ko"], "comp": c["comp"], "sport": c["sport"],
-                      "zenders": tv, "streams": st, "slug": None})
+                      "zenders": tv, "streams": st, "slug": None, "ids": c.get("ids") or ["", ""]})
     # eigen live-kijken-artikelen: exacte zender + link (ook als de gids de wedstrijd niet heeft)
     for fid, e in WF.load_state().items():
         if fid.startswith("hub:") or not e.get("tv_sig") or e.get("draft"):
@@ -141,7 +142,8 @@ def main():
     items.sort(key=lambda i: i["ko"])
     out = [{"ko": i["ko"].astimezone(timezone.utc).isoformat(), "titel": i["titel"], "comp": i["comp"],
             "sport": i["sport"], "zenders": i["zenders"], "streams": i["streams"],
-            "url": f"/nieuws/{i['slug']}" if i["slug"] else None} for i in items]
+            "url": f"/nieuws/{i['slug']}" if i["slug"] else None,
+            "h": str(i["ids"][0]), "a": str(i["ids"][1])} for i in items]
     json.dump({"bijgewerkt": now.isoformat(), "uitzendingen": out}, open(UIT, "w", encoding="utf-8"),
               ensure_ascii=False, indent=0)
     print(f"zender-schema: {len(out)} uitzendingen ({sum(1 for o in out if o['url'])} met eigen artikel)")
