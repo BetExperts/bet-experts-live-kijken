@@ -1,4 +1,86 @@
 {
-"bijgewerkt": "2026-12-26T18:14:12.265723+00:00",
-"uitzendingen": []
+"bijgewerkt": "2026-12-26T18:36:28.406574+00:00",
+"uitzendingen": [
+{
+"ko": "2026-12-26T17:30:00+00:00",
+"titel": "Hull City – Liverpool",
+"comp": "premier-league",
+"sport": "voetbal",
+"zenders": [
+"Viaplay TV",
+"Viaplay",
+"Prime Video"
+],
+"streams": [],
+"url": null
+},
+{
+"ko": "2026-12-26T20:00:00+00:00",
+"titel": "Newcastle – Manchester City",
+"comp": "premier-league",
+"sport": "voetbal",
+"zenders": [
+"Viaplay",
+"Prime Video"
+],
+"streams": [],
+"url": null
+},
+{
+"ko": "2026-12-27T12:30:00+00:00",
+"titel": "Anderlecht – St. Truiden",
+"comp": "jupiler-pro-league",
+"sport": "voetbal",
+"zenders": [
+"DAZN"
+],
+"streams": [],
+"url": null
+},
+{
+"ko": "2026-12-27T14:00:00+00:00",
+"titel": "Coventry – Chelsea",
+"comp": "premier-league",
+"sport": "voetbal",
+"zenders": [
+"Viaplay TV",
+"Viaplay"
+],
+"streams": [],
+"url": null
+},
+{
+"ko": "2026-12-27T16:30:00+00:00",
+"titel": "Manchester United – Nottingham Forest",
+"comp": "premier-league",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null
+},
+{
+"ko": "2026-12-27T17:30:00+00:00",
+"titel": "Gent – Antwerp",
+"comp": "jupiler-pro-league",
+"sport": "voetbal",
+"zenders": [
+"DAZN"
+],
+"streams": [],
+"url": null
+},
+{
+"ko": "2026-12-27T19:00:00+00:00",
+"titel": "Crystal Palace – Arsenal",
+"comp": "premier-league",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null
+}
+]
 }
