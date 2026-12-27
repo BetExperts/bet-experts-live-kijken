@@ -209,10 +209,20 @@ def kop(d, top=34, H=INKT, A=INKT):
     return f'''<div class="a" style="left:48px;right:48px;top:{top}px;display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:27px">
     <span style="display:flex;align-items:center;gap:16px;color:{letter(H)}">{c}{E(d.get("comp") or "")}</span><span style="color:{letter(A)}">{E(d.get("wanneer") or "")}</span></div>'''
 
-def oddvak(o, h, breed=0):
-    """de odd in een groen vak (Jasper 27-12-2026); in een lijst zijn alle vakken even breed"""
-    t = nl(o); f = round(h * .6); w = breed or round(h * 1.72); w = max(w, round(f * .62 * len(t) + h * .4))
-    return f'<span class="p" style="flex:none;display:flex;align-items:center;justify-content:center;width:{w}px;height:{h}px;border-radius:{round(h * .24)}px;background:#169A47;color:#fff;font-size:{f}px;line-height:1;letter-spacing:-.3px;font-variant-numeric:tabular-nums">{E(t)}</span>'
+try: BMK = json.loads((ASSETS / "bookmakers.json").read_text(encoding="utf-8"))            # naam, CMS-id of optie-id (veld bookmaker-wedtip-1..4) -> assets/icoon/<x>.png
+except Exception: BMK = {}
+def merk(x):
+    """"Bet365", "888-sport" of een id uit het CMS -> sleutel van het vierkante icoon, of "" """
+    x = str(x or "").strip(); return BMK.get(x) or BMK.get(x.lower()) or ""
+def oddvak(o, h, breed=0, bm=""):
+    """de odd zoals op de site: vierkant bookmakericoon en odd samen in een donker vak met dun randje (Jasper 28-12-2026, in plaats van het groene vak).
+    bm = naam of id van de bookmaker; zonder bookmaker alleen de odd. In een lijst zijn alle vakken even breed."""
+    t = nl(o); f = round(h * .47); ic = round(h * .7); src = icoon(merk(bm)) if merk(bm) else ""; w = max(breed, round(f * .62 * len(t) + h * .5) + (ic + round(h * .06) if src else 0))
+    im = f'<img src="{src}" style="flex:none;width:{ic}px;height:{ic}px;border-radius:{round(ic * .24)}px">' if src else ""
+    return f'''<span style="flex:none;display:flex;align-items:center;justify-content:{"space-between" if src else "center"};width:{w}px;height:{h}px;padding:0 {round(h * .24)}px 0 {round(h * (.13 if src else .24))}px;border:2px solid rgba(255,255,255,.24);border-radius:{round(h * .27)}px;background:rgba(255,255,255,.07)">{im}<b class="p" style="font-size:{f}px;line-height:1;letter-spacing:-.4px;color:#fff;font-variant-numeric:tabular-nums">{E(t)}</b></span>'''
+def oddbreed(h, odds, bms):
+    """een breedte voor alle vakken in een lijst"""
+    return round(h * .47 * .62 * max(len(nl(o)) for o in odds) + h * .5) + (round(h * .7) + round(h * .06) if any(merk(b) for b in bms) else 0)
 
 # ------------------------------------------------------------------ voorbeschouwing
 def wedstrijd(d):
@@ -231,9 +241,9 @@ def wedstrijd(d):
 
 # ------------------------------------------------------------------ wedtips bij een duel
 def tips(d):
-    H, A = kl(d); T = d["tips"][:4]; n = len(T); hg = {1: 190, 2: 118, 3: 84, 4: 66}[n]; fs = {1: 56, 2: 41, 3: 34, 4: 28}[n]; q = {1: 116, 2: 82, 3: 62, 4: 50}[n]
+    H, A = kl(d); T = d["tips"][:4]; n = len(T); hg = {1: 190, 2: 118, 3: 84, 4: 66}[n]; fs = {1: 56, 2: 41, 3: 34, 4: 28}[n]; q = {1: 124, 2: 92, 3: 70, 4: 56}[n]; T = [(*t, "")[:3] for t in T]; br = oddbreed(q, [t[1] for t in T], [t[2] for t in T])   # (tip, odd, bookmaker)
     rij = "".join(f'''<div style="display:flex;align-items:center;gap:26px;height:{hg}px;{"border-top:1px solid rgba(255,255,255,.14)" if i else ""}"><span class="p fit" data-een="{round(fs * .8)}" data-h="{hg - 10}" style="flex:1;min-width:0;font-size:{fs}px;line-height:1.16;font-weight:600;text-wrap:balance">{E(tip_nl(t))}</span>
-      {oddvak(o, q)}</div>''' for i, (t, o) in enumerate(T))
+      {oddvak(o, q, br, m)}</div>''' for i, (t, o, m) in enumerate(T))
     club = lambda k, logo, naam, r: f'''<div class="a" style="{'right' if r else 'left'}:48px;top:104px;width:500px;display:flex;align-items:center;gap:22px;{'flex-direction:row-reverse;text-align:right' if r else ''}">
       {beeld(logo, naam, 122, k)}<div class="p fit" style="flex:1;min-width:0;font-size:42px;line-height:1.12;overflow:hidden;color:{letter(k)}" data-h="104">{E(naam)}</div></div>'''
     return f'''<div class="k" style="width:1200px;height:630px">
@@ -245,11 +255,11 @@ def tips(d):
 
 # ------------------------------------------------------------------ lijst met tips (NBA, tennis, darts)
 def lijst(d):
-    R = d["rijen"][:4]; hg = {2: 128, 3: 98, 4: 76}[len(R)]
+    R = [(*r, "")[:5] for r in d["rijen"][:4]]; hg = {1: 150, 2: 128, 3: 98, 4: 76}[len(R)]; q = {1: 96, 2: 90, 3: 72, 4: 58}[len(R)]; br = oddbreed(q, [r[3] for r in R], [r[4] for r in R])   # rij = (logo's, tip, onder, odd, bookmaker)
     rij = "".join(f'''<div style="display:flex;align-items:center;gap:22px;height:{hg}px;border-top:1px solid rgba(255,255,255,.14)">
       <span style="display:flex;flex:none;gap:10px">{"".join(f'<span class="cl" style="width:66px;height:66px"><img src="{E(x)}" style="width:52px;height:52px"></span>' for x in r[0])}</span>
       <span style="flex:1;min-width:0"><b class="p fit" style="display:block;font-size:34px;line-height:1.2;white-space:nowrap;overflow:hidden">{E(nl(r[1]))}</b><span style="font-weight:600;font-size:21px;color:#A9B7C2">{E(r[2])}</span></span>
-      {oddvak(r[3], {2: 78, 3: 64, 4: 54}[len(R)])}</div>''' for r in R)
+      {oddvak(r[3], q, br, r[4])}</div>''' for r in R)
     return f'''<div class="k" style="width:1200px;height:630px"><div class="f" style="clip-path:polygon(0 0,1200px 0,1200px 150px,0 236px);background:linear-gradient(180deg,{hx(meng(rgb(d["kleur"]), WIT, .05))},{hx(meng(rgb(d["kleur"]), INKT, .2))})"></div>
     <div class="a" style="left:48px;right:48px;top:34px;display:flex;align-items:center;gap:26px"><span class="cl" style="flex:none;width:112px;height:112px;border-radius:26px"><img src="{E(d["merk"])}" style="width:84px;height:84px"></span>
       <span><span class="p" style="display:block;font-size:58px;line-height:1.1;letter-spacing:-.5px">{E(d["titel"])}</span><span style="font-weight:600;font-size:27px;color:rgba(255,255,255,.88)">{E(d["sub"])}</span></span></div>
@@ -257,17 +267,17 @@ def lijst(d):
 
 # ------------------------------------------------------------------ artikel met een kerngetal en drie feiten (KAART-dict uit live-kijken-agent/specials)
 def feiten(d):
-    """kop (mag <br>/<em>), eyebrow, stand, gap (het getal), gap_label, gap_sub, regels [(naam, waarde, toelichting)], logo, kleur 'groen' of leeg (= rood, een tekort)"""
+    """kop (mag <br>/<em>), eyebrow, stand, gap (het getal), gap_label, gap_sub, regels [(naam, waarde, toelichting, bookmaker)], logo, kleur 'groen' of leeg (= rood, een tekort)"""
     schoon = lambda t: E(html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", " ", str(t)))).strip())
-    G = (22, 154, 71) if d.get("kleur", "groen") == "groen" else (196, 32, 46); R = d["regels"][:4]; hg = {1: 128, 2: 118, 3: 92, 4: 72}[len(R)]
-    def waarde(b):                                                                                    # "Gawlas +2,5 sets 1,66" -> tekst en de odd in een vak
+    G = (22, 154, 71) if d.get("kleur", "groen") == "groen" else (196, 32, 46); R = [(*r, "")[:4] for r in d["regels"][:4]]; hg = {1: 128, 2: 118, 3: 92, 4: 72}[len(R)]
+    def waarde(b, bm):                                                                                    # "Gawlas +2,5 sets 1,66" -> tekst en de odd in een vak
         m = re.match(r"(.*\S)\s+@?(\d{1,2}[.,]\d\d)$", b)
-        if m: return f'<span class="p" style="flex:none;font-size:28px;font-weight:600;white-space:nowrap">{nl(m[1])}</span>{oddvak(m[2], 58)}'
+        if m and not re.search(r"\d[.,]\d\d\s*[–-]$", m[1]): return f'<span class="p" style="flex:none;font-size:28px;font-weight:600;white-space:nowrap">{nl(m[1])}</span>{oddvak(m[2], 62, 0, bm)}'
         return f'<span class="p" style="flex:none;font-size:{36 if len(b) < 14 else 30}px;color:#4CC97A;white-space:nowrap">{nl(b)}</span>'
     sub = " · ".join(dict.fromkeys(x for x in (schoon(d.get("eyebrow", "")), schoon(d.get("stand", ""))) if x))
     rij = "".join(f'''<div style="display:flex;align-items:center;gap:30px;height:{hg}px;border-top:1px solid rgba(255,255,255,.14)">
       <span style="flex:1;min-width:0"><b class="p fit" style="display:block;font-size:32px;line-height:1.2;white-space:nowrap;overflow:hidden">{nl(schoon(a))}</b>{f'<span class="fit" style="display:block;font-weight:600;font-size:21px;line-height:1.35;color:#A9B7C2;white-space:nowrap;overflow:hidden">{nl(schoon(c))}</span>' if c else ""}</span>
-      {waarde(schoon(b))}</div>''' for a, b, c in R)
+      {waarde(schoon(b), bm)}</div>''' for a, b, c, bm in R)
     logo = f'<img src="{E(d["logo"])}" style="flex:none;height:92px;max-width:150px;object-fit:contain">' if d.get("logo") else ""
     top = 538 - hg * len(R) - 8
     return f'''<div class="k" style="width:1200px;height:630px"><div class="f" style="clip-path:polygon(0 0,1200px 0,1200px {top - 78}px,0 {top - 10}px);background:linear-gradient(180deg,{hx(meng(G, WIT, .06))},{hx(meng(G, INKT, .22))})">{MERK1("#fff").replace("<svg ", '<svg class="a" style="right:300px;top:-240px;height:760px;width:auto;opacity:.07" ', 1)}</div>
@@ -435,7 +445,7 @@ def s_wedstrijd(d):
     rij = lambda top, logo, naam, r, k: f'''<div class="a" style="left:72px;right:72px;top:{top}px;display:flex;align-items:center;gap:40px;{'flex-direction:row-reverse;text-align:right' if r else ''}">{beeld(logo, naam, 290, k)}
       <div class="p fit" data-h="230" style="flex:1;min-width:0;font-size:86px;line-height:1.08;letter-spacing:-1px;color:{letter(k)}">{E(naam)}</div></div>'''
     tip = f'''<div class="a" style="left:72px;right:72px;top:1334px;height:176px;border-radius:32px;background:rgba(255,255,255,.08);display:flex;align-items:center;gap:30px;padding:0 40px"><div style="flex:1;min-width:0"><div style="font-weight:600;font-size:29px;color:#A9B7C2">Onze wedtip</div>
-      <div class="p fit" data-h="104" style="margin-top:6px;font-size:42px;line-height:1.2;font-weight:600">{E(tip_nl(d["tip"]))}</div></div><div style="flex:none;display:flex;flex-direction:column;align-items:center;gap:14px">{oddvak(d["odd"], 80 if d.get("bm") else 104, 176)}{f'<img src="{E(d["bm"])}" style="height:32px;max-width:176px;object-fit:contain">' if d.get("bm") else ""}</div></div>''' if d.get("tip") else ""
+      <div class="p fit" data-h="104" style="margin-top:6px;font-size:42px;line-height:1.2;font-weight:600">{E(tip_nl(d["tip"]))}</div></div>{oddvak(d["odd"], 112, 0, d.get("bm"))}</div>''' if d.get("tip") else ""
     return f'''<div class="k" style="width:1080px;height:1920px">{vlak(H, d["hl"], "0 0,1080px 0,1080px 594px,0 744px", "width:1100px;right:-330px;top:-160px")}{vlak(A, d["al"], "0 744px,1080px 594px,1080px 1020px,0 1170px", "width:1000px;left:-300px;top:420px")}
     <div class="f" style="clip-path:polygon(0 740px,1080px 590px,1080px 598px,0 748px);background:#0A1017"></div>
     <div class="a" style="left:72px;right:72px;top:250px;display:flex;align-items:center;justify-content:space-between;color:{letter(H)}">{LOGO1(54, letter(H))}<span style="display:flex;align-items:center;gap:18px;font-weight:700;font-size:32px">{E(d["comp"])}{clogo(d["cl"], 72, 56, "border-radius:20px") if d.get("cl") else ""}</span></div>
