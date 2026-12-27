@@ -2,11 +2,9 @@ name: Club-deelafbeeldingen
 
 # Dagelijks de share images van de clubpagina's verversen (vorm, stand, volgende wedstrijd).
 # Alleen clubs waarvan de gegevens veranderd zijn worden opnieuw gemaakt en in Webflow bijgewerkt.
-# Niet op het hele uur: GitHub laat geplande runs op :00 vaak vallen.
+# Sinds 27-12-2026 draait dit op de Mac (run_club_og.sh, LaunchAgent com.betexperts.clubkaarten): de nieuwe kaarten worden met Chrome
+# gemaakt en staan in deelkaarten/ buiten deze repo. Geen schema meer op GitHub, anders komen de oude kaarten terug.
 on:
-  schedule:
-    - cron: "41 5 * * *"     # ochtend (na de nachtelijke uitslagen)
-    - cron: "41 22 * * *"    # avond (na de wedstrijden van de dag)
   workflow_dispatch:
 
 permissions:
@@ -28,7 +26,7 @@ jobs:
         env:
           WEBFLOW_TOKEN: ${{ secrets.WEBFLOW_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python club_og.py
+        run: echo 'draait op de Mac, zie run_club_og.sh'; exit 1
       - name: State bewaren
         run: |
           git config user.name "club-og-bot"

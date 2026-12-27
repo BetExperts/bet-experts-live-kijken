@@ -6,6 +6,8 @@ Twee varianten (ontwerp gebruiker, 10 okt 2026):
   (2 calls per competitie: stand + programma);
 - statisch: 'Programma / Uitslagen / Beste odds / Selectie' voor clubs zonder stand (bv. toernooien).
 
+Sinds 27-12-2026 in de nieuwe huisstijl (deelkaarten/ontwerp.py, functie club) en op de Mac (LaunchAgent com.betexperts.clubkaarten,
+2x per dag) in plaats van op GitHub. render_dynamisch/render_statisch hieronder zijn het oude ontwerp en worden niet meer gebruikt.
 Alleen clubs die geïndexeerd worden (robots-meta zonder 'noindex'). Een afbeelding wordt alleen opnieuw gemaakt en
 geüpload als de gegevens veranderd zijn (state/club_og.json). Hosting: de gewijzigde bestanden gaan als orphan-commit
 naar branch 'og-clubs' (force-push, dus geen groeiende repo); Webflow kopieert de afbeelding naar zijn eigen CDN.
@@ -26,11 +28,11 @@ import lk_webflow as WF
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CID = "65de2291746345c7cd323dc5"                 # Clubs-collectie
-STATE = os.path.join(HERE, "state", "club_og.json")
+STATE = os.path.join(HERE, "state", "club_og_v2.json")      # v2: draait op de Mac (LaunchAgent com.betexperts.clubkaarten), niet meer op GitHub
 CACHE = os.path.join(HERE, ".cache", "club_logos")
 BRANCH = "og-clubs"
 RAW = "https://raw.githubusercontent.com/BetExperts/bet-experts-live-kijken/" + BRANCH + "/"
-VERSIE = "v1"                                    # ophogen bij een ontwerpwijziging -> alles opnieuw
+VERSIE = "v2"                                    # ophogen bij een ontwerpwijziging -> alles opnieuw
 NL = ZoneInfo("Europe/Amsterdam")
 X = 100
 NATIONAAL = {"afrika-cup-kwalificatie", "concacaf-nations-league", "nations-league", "world-cup"}
@@ -43,6 +45,8 @@ LAND = {"Netherlands": "Nederland", "England": "Engeland", "Spain": "Spanje", "I
         "Iceland": "IJsland", "Switzerland": "Zwitserland"}
 DAG = ["ma", "di", "wo", "do", "vr", "za", "zo"]
 MND = ["jan", "feb", "mrt", "apr", "mei", "jun", "jul", "aug", "sep", "okt", "nov", "dec"]
+DAGEN = "maandag dinsdag woensdag donderdag vrijdag zaterdag zondag".split()
+MAANDEN = "januari februari maart april mei juni juli augustus september oktober november december".split()
 VORM = {"W": ("W", (22, 150, 72)), "D": ("G", (52, 60, 70)), "L": ("V", (176, 96, 88))}
 
 
@@ -86,12 +90,13 @@ def data_voor(fd, namen):
                 a = namen.get(str(f["teams"]["away"]["id"])) or f["teams"]["away"]["name"]
                 volgende = {"titel": f"{h} – {a}", "ko": ko.astimezone(NL)}
                 break
+    hier = bool(row) or any(tid in (str(f["teams"]["home"]["id"]), str(f["teams"]["away"]["id"])) for f in up + rec)      # speelt de club echt in deze competitie?
     land = None
     for f in up + rec:
         land = LAND.get((f.get("league") or {}).get("country"))
         if land:
             break
-    return {"row": row, "volgende": volgende, "land": land, "nationaal": slug in NATIONAAL}
+    return {"row": row, "volgende": volgende, "land": land if hier else None, "hier": hier, "nationaal": slug in NATIONAAL}
 
 
 def _logo_pad(fd):
@@ -282,10 +287,57 @@ def _voet(d):
 
 def handtekening(fd, info):
     row, vw = info["row"] or {}, info["volgende"]
-    deel = [VERSIE, fd["name"], (fd.get("logo") or {}).get("url"), fd.get("competitie-eigen-land"), info.get("land"),
+    deel = [VERSIE, fd["name"], (fd.get("logo") or {}).get("url"), fd.get("competitie-eigen-land"), info.get("land"), info.get("hier"),
             row.get("rank"), row.get("points"), row.get("goalsDiff"), row.get("form"),
             (row.get("all") or {}).get("played"), vw["titel"] if vw else None, vw["ko"].isoformat() if vw else None]
     return hashlib.md5(json.dumps(deel, default=str).encode()).hexdigest()
+
+
+# ------------------------------------------------------------------ kaart in de nieuwe huisstijl (27-12-2026)
+sys.path.insert(0, os.path.join(HERE, "..", "deelkaarten"))
+def comps():
+    """slug -> Nederlandse competitienaam uit het CMS"""
+    K, off = {}, 0
+    while True:
+        x = WF._req("GET", f"{WF.WF_API}/collections/65de2d336e1c52d55d0efd89/items?limit=100&offset={off}"); off += 100
+        for i in x.get("items", []):
+            f = i["fieldData"]; K[f["slug"]] = f["name"]; K.setdefault((f.get("league-slug") or "").strip().lower(), f["name"])
+        if off >= x["pagination"]["total"]: return K
+
+
+def kaart(fd, info, K):
+    """gegevens voor ontwerp.club(): stand, punten en vorm; zonder stand alleen een regel met wat er op de pagina staat"""
+    tid, row, vw = str(fd.get("team-id") or "").strip(), info["row"] or {}, info["volgende"]
+    logo = f"https://media.api-sports.io/football/teams/{tid}.png" if tid else (fd.get("logo") or {}).get("url") or ""
+    d = {"i": tid or None, "l": logo, "naam": fd["name"], "comp": (K.get((fd.get("league-slug") or "").strip().lower()) or "") if info.get("hier") else "", "wanneer": info.get("land") or "", "voet": "bet-experts.nl/clubs", "cijfers": []}
+    if row.get("rank") and (row.get("all") or {}).get("played"):
+        vorm = [c for c in (row.get("form") or "").upper() if c in VORM][-5:]
+        d["cijfers"] = [(f"{row['rank']}e", "plaats"), (str(row.get("points", 0)), "punt" if row.get("points") == 1 else "punten")] + ([(f"{vorm.count('W')} van {len(vorm)}", "laatst gewonnen")] if len(vorm) > 2 else [])
+    if vw: ko = vw["ko"]; d["regel"] = [vw["titel"], f"{DAGEN[ko.weekday()]} {ko.day} {MAANDEN[ko.month - 1]}, {ko:%H:%M} uur"]
+    else: d["regel"] = "Programma, uitslagen, selectie en statistieken"
+    return d
+
+
+def render(taken, K, n=3):
+    """[(sleutel, fd, info)] -> {sleutel: webp}. Eén Chrome per draad; een club waarvan naam en logo niet kloppen wordt overgeslagen."""
+    import ontwerp as OW
+    OW.KERST = False                                 # deze kaarten blijven lang staan: nooit met kerstmuts
+    from concurrent.futures import ThreadPoolExecutor
+    from playwright.sync_api import sync_playwright
+    def deel(L):
+        uit = {}
+        with sync_playwright() as pw:
+            b = pw.chromium.launch(channel="chrome", args=["--font-render-hinting=none"])
+            for sl, fd, info in L:
+                f = os.path.join(tempfile.gettempdir(), f"club_og_{os.getpid()}_{sl}.webp")
+                try: OW.maak(OW.club(kaart(fd, info, K)), f, b); uit[sl] = open(f, "rb").read(); os.remove(f)
+                except Exception as e: print("  overgeslagen:", sl, str(e)[:140])
+            b.close()
+        return uit
+    alles = {}
+    with ThreadPoolExecutor(n) as x:
+        for u in x.map(deel, [taken[i::n] for i in range(n)]): alles.update(u)
+    return alles
 
 
 # ------------------------------------------------------------------ upload
@@ -322,20 +374,24 @@ def main():
         state = json.load(open(STATE, encoding="utf-8"))
     except Exception:
         state = {}
-    nieuw, updates = {}, []
+    nieuw, updates, taken = {}, [], []
     for it in items:
         fd = it["fieldData"]
-        if only and fd["slug"] != only:
+        if only and fd["slug"] not in only.split(","):
             continue
         info = data_voor(fd, namen)
         sig = handtekening(fd, info)
         if not ("--alles" in a or only) and state.get(fd["slug"]) == sig:
             continue
-        img = render_dynamisch(fd, info) if info["row"] else render_statisch(fd, info)
+        taken.append((it["id"], fd, info, sig))
+    if "--max" in a: taken = taken[:int(a[a.index("--max") + 1])]
+    beeld = render([(fd["slug"], fd, info) for _, fd, info, _ in taken], comps()) if taken else {}
+    for iid, fd, info, sig in taken:
+        if fd["slug"] not in beeld: continue
         if "--preview" in a:
-            p = os.path.join(os.environ.get("CLUB_OG_PREVIEW", tempfile.gettempdir()), f"club_og_{fd['slug']}.webp"); open(p, "wb").write(img); print("preview:", p); continue
-        nieuw[fd["slug"] + ".webp"] = img
-        updates.append((it["id"], fd, sig, "dynamisch" if info["row"] else "statisch"))
+            p = os.path.join(os.environ.get("CLUB_OG_PREVIEW", tempfile.gettempdir()), f"club_og_{fd['slug']}.webp"); open(p, "wb").write(beeld[fd["slug"]]); print("preview:", p); continue
+        nieuw[fd["slug"] + ".webp"] = beeld[fd["slug"]]
+        updates.append((iid, fd, sig, "dynamisch" if info["row"] else "statisch"))
     if "--preview" in a or not updates:
         print(f"club-og: {len(updates)} gewijzigd van {len(items)} clubs"); return
     print(f"  branch {BRANCH}: {push_branch(nieuw)} afbeeldingen")
