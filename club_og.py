@@ -363,6 +363,15 @@ def push_branch(bestanden):
     return n
 
 
+def zet_live(items):
+    """PATCH per blok; weigert Webflow het blok, dan in tweeën tot het ene item dat niet kan overblijft (dat slaan we over). Geeft de gelukte id's."""
+    try:
+        WF._req("PATCH", f"{WF.WF_API}/collections/{CID}/items/live", {"items": items}); return {i["id"] for i in items}
+    except RuntimeError as e:
+        if len(items) == 1: print("  geweigerd door Webflow:", items[0]["fieldData"]["og-afbeelding"]["url"].split("/")[-1], str(e)[:140]); return set()
+        h = len(items) // 2; return zet_live(items[:h]) | zet_live(items[h:])
+
+
 def main():
     a = sys.argv
     only = a[a.index("--only") + 1] if "--only" in a else None
@@ -401,9 +410,9 @@ def main():
         body = {"items": [{"id": iid, "fieldData": {"og-afbeelding": {
             "url": f"{RAW}{fd['slug']}.webp?v={sig[:8]}", "alt": f"{fd['name']}: programma, vorm en wedtips"}}}
             for iid, fd, sig, _ in blok]}
-        WF._req("PATCH", f"{WF.WF_API}/collections/{CID}/items/live", body)
-        for _, fd, sig, _ in blok:
-            state[fd["slug"]] = sig
+        gelukt = zet_live(body["items"])
+        for iid, fd, sig, _ in blok:
+            if iid in gelukt: state[fd["slug"]] = sig
         json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         print(f"  {i + len(blok)}/{len(updates)} live bijgewerkt")
     soort = {}

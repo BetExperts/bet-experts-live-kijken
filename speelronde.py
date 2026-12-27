@@ -381,6 +381,7 @@ def og_info(h):
     land = LANDEN_NL.get(h.get("land") or "") if h.get("land") not in (None, "World") else None
     info = {"comp": h["naam"], "logo": O.league_logo(h["slug_api"], h.get("league_id")),
             "pill": kort_periode(h["eerste"], h["laatste"]).upper(),
+            "aantal": len(rows), "eerste": f"{DAGNAAM[h['eerste'].weekday()][:2]} {h['eerste'].day} {B.MAAND[h['eerste'].month - 1]}, {B.nl_tijd(h['eerste'])}",
             "eyebrow": " · ".join(["OP TV"] + ([land.upper()] if land else []) + [f"SPEELRONDE {h['nr']}"])}
     dagen = OrderedDict()
     for r in rows:
@@ -670,7 +671,11 @@ def main():
                           "ronde": h["ronde"]}
             try:
                 import og_image as O
-                img = O.render_hub(og_info(h))
+                info = og_info(h)
+                try:
+                    import lk_og3; img = lk_og3.hub(info)                # ontwerp 27-12-2026
+                except Exception as e3:
+                    print(f"   · ontwerp 3 niet gelukt ({e3}), vorige ontwerp gebruikt"); img = O.render_hub(info)
                 rel = f"og/{slug}-{hashlib.md5(img).hexdigest()[:6]}.webp"
                 open(os.path.join(BASE, rel), "wb").write(img); state[key]["og"] = rel
             except Exception as ex:

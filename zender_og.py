@@ -139,6 +139,14 @@ def render(z):
     return finish(img)
 
 
+def render_nieuw(z):
+    """27-12-2026: nieuw ontwerp uit ~/bet-experts/deelkaarten (cms.k_zender); render() hierboven is de oude kaart."""
+    import tempfile
+    sys.path.insert(0, os.path.join(HERE, "..", "deelkaarten")); import cms, ontwerp as O2
+    O2.KERST = False
+    with tempfile.TemporaryDirectory() as t: O2.maak(cms.k_zender(z), os.path.join(t, "k.webp")); return open(os.path.join(t, "k.webp"), "rb").read()
+
+
 def main():
     data = json.load(open(os.path.join(HERE, "data", "zenders.json"), encoding="utf-8"))
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
@@ -148,7 +156,7 @@ def main():
         if only and z["slug"] != only:
             continue
         p = os.path.join(OUT, z["slug"] + ".webp")
-        open(p, "wb").write(render(z)); gemaakt.append(z); print("  ✔", p)
+        open(p, "wb").write(render_nieuw(z)); gemaakt.append(z); print("  ✔", p)
     if "--upload" not in sys.argv:
         return
     subprocess.run(["git", "add", OUT], cwd=HERE)

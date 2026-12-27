@@ -42,8 +42,13 @@ def info_from(ctx, cfg):
 
 def make(ctx, cfg, slug):
     try:
-        import lk_og2                                  # nieuw ontwerp (19-10-2026); bij een fout het oude Pillow-ontwerp
-        data = lk_og2.render(ctx, cfg)
+        try:
+            import lk_og3                              # ontwerp 27-12-2026, zelfde stijl als de voorbeschouwingen
+            data = lk_og3.wedstrijd(ctx, cfg)
+        except Exception as e3:
+            print(f"     · ontwerp 3 niet gelukt ({e3}), ontwerp 2 gebruikt")
+            import lk_og2                              # ontwerp 19-10-2026; bij een fout het oude Pillow-ontwerp
+            data = lk_og2.render(ctx, cfg)
     except Exception as e2:
         print(f"     · nieuw ontwerp niet gelukt ({e2}), oud ontwerp gebruikt")
         try:
