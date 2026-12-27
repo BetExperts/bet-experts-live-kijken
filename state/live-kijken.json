@@ -6,7 +6,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "33909303eade92ab7e1c2fd6004af53b",
+    "sig": "1cceaaac431c676a44d25a7b3f13b202",
     "pairs": [
       [
         "205",
@@ -65,7 +65,7 @@
     "date": "2026-12-27",
     "league": "premier-league",
     "hub": true,
-    "sig": "db856e04c084b5538ecf1b0c32e9fac4",
+    "sig": "596969d7d41fe342891030934dee1315",
     "pairs": [
       [
         "63",
@@ -129,7 +129,7 @@
     "date": "2026-12-27",
     "league": "jupiler-pro-league",
     "hub": true,
-    "sig": "4d8b09f120d24befa7035a2a72408051",
+    "sig": "82c151b5327a79f43f911015fb912e35",
     "pairs": [
       [
         "569",
@@ -180,5 +180,68 @@
     "ronde": "Regular Season - 16",
     "og": "og/jupiler-pro-league-speelronde-16-op-tv-26-december-2026-c17e47.webp",
     "og_done": "og/jupiler-pro-league-speelronde-16-op-tv-26-december-2026-c17e47.webp"
+  },
+  "hub:premier-league-speelronde-18-op-tv-29-december-2026": {
+    "item_id": "6b317f939f2d8c16f67a920f",
+    "slug": "premier-league-speelronde-18-op-tv-29-december-2026",
+    "match": "Premier League speelronde 18",
+    "date": "2026-12-30",
+    "league": "premier-league",
+    "hub": true,
+    "sig": "6d978efa0c5b2e28201dc81646e031c4",
+    "pairs": [
+      [
+        "47",
+        "51",
+        "2026-12-29"
+      ],
+      [
+        "63",
+        "64",
+        "2026-12-29"
+      ],
+      [
+        "45",
+        "50",
+        "2026-12-29"
+      ],
+      [
+        "33",
+        "746",
+        "2026-12-30"
+      ],
+      [
+        "34",
+        "65",
+        "2026-12-30"
+      ],
+      [
+        "36",
+        "42",
+        "2026-12-30"
+      ],
+      [
+        "35",
+        "52",
+        "2026-12-30"
+      ],
+      [
+        "1346",
+        "55",
+        "2026-12-30"
+      ],
+      [
+        "49",
+        "57",
+        "2026-12-30"
+      ],
+      [
+        "40",
+        "66",
+        "2026-12-30"
+      ]
+    ],
+    "ronde": "Regular Season - 18",
+    "og": "og/premier-league-speelronde-18-op-tv-29-december-2026-dbed32.webp"
   }
 }
