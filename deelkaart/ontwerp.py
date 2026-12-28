@@ -436,23 +436,25 @@ def kijken(d):
     {balk(d["voet"])}</div>'''
 
 
-# ================================================================== Instagram-verhalen (veilige zone 250-1560, link-sticker 1580-1700)
-def svoet(cta):
-    return f'''<div class="a" style="left:0;right:0;top:1546px;text-align:center;font-weight:700;font-size:36px">{E(cta)}</div><div class="a" style="left:0;right:0;top:1836px;text-align:center;font-weight:600;font-size:26px;color:#A9B7C2">{KSA}</div>'''
+# ================================================================== Instagram-verhalen (veilige zone 250-1560, link-sticker 1580-1700; bij s_wedstrijd 1670-1800)
+def svoet(cta, top=1546):
+    return f'''<div class="a" style="left:0;right:0;top:{top}px;text-align:center;font-weight:700;font-size:36px">{E(cta)}</div><div class="a" style="left:0;right:0;top:1836px;text-align:center;font-weight:600;font-size:26px;color:#A9B7C2">{KSA}</div>'''
 
 def s_wedstrijd(d):
     H, A = kl(d)
+    # het onderste vlak loopt schuin omhoog: rij op 697 px zet het logo rechts even ver van de boven- als van de onderrand (Jasper 28-12-2026);
+    # de naam staat links daarvan, waar het vlak lager ligt, en zakt daarom een stukje mee
     rij = lambda top, logo, naam, r, k: f'''<div class="a" style="left:72px;right:72px;top:{top}px;display:flex;align-items:center;gap:40px;{'flex-direction:row-reverse;text-align:right' if r else ''}">{beeld(logo, naam, 290, k)}
-      <div class="p fit" data-h="230" style="flex:1;min-width:0;font-size:86px;line-height:1.08;letter-spacing:-1px;color:{letter(k)}">{E(naam)}</div></div>'''
-    tip = f'''<div class="a" style="left:72px;right:72px;top:1334px;height:176px;border-radius:32px;background:rgba(255,255,255,.08);display:flex;align-items:center;gap:30px;padding:0 40px"><div style="flex:1;min-width:0"><div style="font-weight:600;font-size:29px;color:#A9B7C2">Onze wedtip</div>
+      <div class="p fit" data-h="230" style="flex:1;min-width:0;font-size:86px;line-height:1.08;letter-spacing:-1px;color:{letter(k)}{';transform:translateY(16%)' if r else ''}">{E(naam)}</div></div>'''
+    tip = f'''<div class="a" style="left:72px;right:72px;top:1392px;height:176px;border-radius:32px;background:rgba(255,255,255,.08);display:flex;align-items:center;gap:30px;padding:0 40px"><div style="flex:1;min-width:0"><div style="font-weight:600;font-size:29px;color:#A9B7C2">Onze wedtip</div>
       <div class="p fit" data-h="104" style="margin-top:6px;font-size:42px;line-height:1.2;font-weight:600">{E(tip_nl(d["tip"]))}</div></div>{oddvak(d["odd"], 112, 0, d.get("bm"))}</div>''' if d.get("tip") else ""
     return f'''<div class="k" style="width:1080px;height:1920px">{vlak(H, d["hl"], "0 0,1080px 0,1080px 594px,0 744px", "width:1100px;right:-330px;top:-160px")}{vlak(A, d["al"], "0 744px,1080px 594px,1080px 1020px,0 1170px", "width:1000px;left:-300px;top:420px")}
     <div class="f" style="clip-path:polygon(0 740px,1080px 590px,1080px 598px,0 748px);background:#0A1017"></div>
     <div class="a" style="left:72px;right:72px;top:250px;display:flex;align-items:center;justify-content:space-between;color:{letter(H)}">{LOGO1(54, letter(H))}<span style="display:flex;align-items:center;gap:18px;font-weight:700;font-size:32px">{E(d["comp"])}{clogo(d["cl"], 72, 56, "border-radius:20px") if d.get("cl") else ""}</span></div>
-    {rij(356, d["hl"], d["h"], 0, H)}{rij(742, d["al"], d["a"], 1, A)}
-    <div class="a" style="left:72px;right:72px;top:1184px;display:flex;align-items:center;justify-content:space-between"><div><div class="p" style="font-size:58px;line-height:1.1">{E(d["tijd"])} uur</div><div style="font-weight:600;font-size:31px;color:#C9D3DB">{E(d["dag"])}</div></div>
+    {rij(356, d["hl"], d["h"], 0, H)}{rij(697, d["al"], d["a"], 1, A)}
+    <div class="a" style="left:72px;right:72px;top:1236px;display:flex;align-items:center;justify-content:space-between"><div><div class="p" style="font-size:58px;line-height:1.1">{E(d["tijd"])} uur</div><div style="font-weight:600;font-size:31px;color:#C9D3DB">{E(d["dag"])}</div></div>
       <div style="display:flex;align-items:center;gap:26px"><span style="font-weight:600;font-size:31px;line-height:1.25;color:#C9D3DB;text-align:right">Onze<br>voorspelling</span><b class="p" style="font-size:112px;line-height:1;letter-spacing:-2px">{d["hs"]}<i style="font-style:normal;color:#4CC97A;margin:0 14px">-</i>{d["as"]}</b></div></div>
-    {tip}{svoet("Lees de hele voorbeschouwing")}</div>'''
+    {tip}{svoet("Lees de hele voorbeschouwing", 1604)}</div>'''
 
 def s_overzicht(d):
     R = d["rijen"][:7]; g = len(R) < 5; hg = min(214 if g else 150, 900 // len(R)); t, v, n, u, b = (43, 106, 37, 54, 132) if g else (40, 92, 33, 46, 124)      # tot 4 duels: grotere rijen
