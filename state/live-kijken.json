@@ -306,7 +306,8 @@
       ]
     ],
     "ronde": "Regular Season - 18",
-    "og": "og/la-liga-speelronde-18-op-tv-2-januari-2027-0f8369.webp"
+    "og": "og/la-liga-speelronde-18-op-tv-2-januari-2027-0f8369.webp",
+    "og_done": "og/la-liga-speelronde-18-op-tv-2-januari-2027-0f8369.webp"
   },
   "hub:serie-a-speelronde-17-op-tv-2-januari-2027": {
     "item_id": "6b350983f93d25c0745486b7",
@@ -369,6 +370,7 @@
       ]
     ],
     "ronde": "Regular Season - 17",
-    "og": "og/serie-a-speelronde-17-op-tv-2-januari-2027-a8f96e.webp"
+    "og": "og/serie-a-speelronde-17-op-tv-2-januari-2027-a8f96e.webp",
+    "og_done": "og/serie-a-speelronde-17-op-tv-2-januari-2027-a8f96e.webp"
   }
 }
