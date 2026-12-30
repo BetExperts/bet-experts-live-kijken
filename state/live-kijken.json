@@ -6,7 +6,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "7afe5343ff5b638791ec2374b5103879",
+    "sig": "f63a10afbd2168ab067579c6c9b04841",
     "pairs": [
       [
         "205",
@@ -188,7 +188,7 @@
     "date": "2026-12-30",
     "league": "premier-league",
     "hub": true,
-    "sig": "f5283c2490a92c7686cbc16ed36c9ab5",
+    "sig": "c36c29f3402a33416a232a81b4fc5d7d",
     "pairs": [
       [
         "47",
@@ -252,7 +252,7 @@
     "date": "2027-01-04",
     "league": "la-liga",
     "hub": true,
-    "sig": "246fe87312429683ce4dc024344bc430",
+    "sig": "a482c790f67ae37bdd715752fbbc9e8f",
     "pairs": [
       [
         "530",
@@ -316,7 +316,7 @@
     "date": "2027-01-03",
     "league": "serie-a",
     "hub": true,
-    "sig": "f069c7bea290f7541590e5dd62cc4a69",
+    "sig": "8038bc36ac64beabd79a90ff995e0148",
     "pairs": [
       [
         "490",
@@ -372,5 +372,63 @@
     "ronde": "Regular Season - 17",
     "og": "og/serie-a-speelronde-17-op-tv-2-januari-2027-a8f96e.webp",
     "og_done": "og/serie-a-speelronde-17-op-tv-2-januari-2027-a8f96e.webp"
+  },
+  "hub:ligue-1-speelronde-15-op-tv-2-januari-2027": {
+    "item_id": "6b353b41898963beb309e73a",
+    "slug": "ligue-1-speelronde-15-op-tv-2-januari-2027",
+    "match": "Ligue 1 speelronde 15",
+    "date": "2027-01-03",
+    "league": "ligue-1",
+    "hub": true,
+    "sig": "543513d77c981c9ed1ae3f535b8a9f7e",
+    "pairs": [
+      [
+        "106",
+        "81",
+        "2027-01-02"
+      ],
+      [
+        "84",
+        "91",
+        "2027-01-02"
+      ],
+      [
+        "77",
+        "96",
+        "2027-01-02"
+      ],
+      [
+        "108",
+        "97",
+        "2027-01-02"
+      ],
+      [
+        "110",
+        "94",
+        "2027-01-02"
+      ],
+      [
+        "1298",
+        "80",
+        "2027-01-03"
+      ],
+      [
+        "79",
+        "95",
+        "2027-01-03"
+      ],
+      [
+        "111",
+        "114",
+        "2027-01-03"
+      ],
+      [
+        "116",
+        "85",
+        "2027-01-03"
+      ]
+    ],
+    "ronde": "Regular Season - 15",
+    "og": "og/ligue-1-speelronde-15-op-tv-2-januari-2027-49991d.webp"
   }
 }
