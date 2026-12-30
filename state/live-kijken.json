@@ -6,7 +6,7 @@
     "date": "2027-02-06",
     "league": "eredivisie",
     "hub": true,
-    "sig": "62f9cf4303f471a77d3f10e366521600",
+    "sig": "7afe5343ff5b638791ec2374b5103879",
     "pairs": [
       [
         "205",
@@ -188,7 +188,7 @@
     "date": "2026-12-30",
     "league": "premier-league",
     "hub": true,
-    "sig": "182dad936b4bd6e8414d8cfd841fe309",
+    "sig": "f5283c2490a92c7686cbc16ed36c9ab5",
     "pairs": [
       [
         "47",
@@ -244,5 +244,131 @@
     "ronde": "Regular Season - 18",
     "og": "og/premier-league-speelronde-18-op-tv-29-december-2026-dbed32.webp",
     "og_done": "og/premier-league-speelronde-18-op-tv-29-december-2026-dbed32.webp"
+  },
+  "hub:la-liga-speelronde-18-op-tv-2-januari-2027": {
+    "item_id": "6b3509800c22671f4271e871",
+    "slug": "la-liga-speelronde-18-op-tv-2-januari-2027",
+    "match": "La Liga speelronde 18",
+    "date": "2027-01-04",
+    "league": "la-liga",
+    "hub": true,
+    "sig": "246fe87312429683ce4dc024344bc430",
+    "pairs": [
+      [
+        "530",
+        "728",
+        "2027-01-02"
+      ],
+      [
+        "532",
+        "539",
+        "2027-01-02"
+      ],
+      [
+        "548",
+        "727",
+        "2027-01-02"
+      ],
+      [
+        "529",
+        "540",
+        "2027-01-02"
+      ],
+      [
+        "533",
+        "536",
+        "2027-01-03"
+      ],
+      [
+        "541",
+        "546",
+        "2027-01-03"
+      ],
+      [
+        "535",
+        "797",
+        "2027-01-03"
+      ],
+      [
+        "4665",
+        "531",
+        "2027-01-03"
+      ],
+      [
+        "538",
+        "544",
+        "2027-01-03"
+      ],
+      [
+        "542",
+        "543",
+        "2027-01-04"
+      ]
+    ],
+    "ronde": "Regular Season - 18",
+    "og": "og/la-liga-speelronde-18-op-tv-2-januari-2027-0f8369.webp"
+  },
+  "hub:serie-a-speelronde-17-op-tv-2-januari-2027": {
+    "item_id": "6b350983f93d25c0745486b7",
+    "slug": "serie-a-speelronde-17-op-tv-2-januari-2027",
+    "match": "Serie A speelronde 17",
+    "date": "2027-01-03",
+    "league": "serie-a",
+    "hub": true,
+    "sig": "f069c7bea290f7541590e5dd62cc4a69",
+    "pairs": [
+      [
+        "490",
+        "495",
+        "2027-01-02"
+      ],
+      [
+        "487",
+        "502",
+        "2027-01-02"
+      ],
+      [
+        "503",
+        "517",
+        "2027-01-02"
+      ],
+      [
+        "497",
+        "512",
+        "2027-01-02"
+      ],
+      [
+        "1579",
+        "489",
+        "2027-01-02"
+      ],
+      [
+        "488",
+        "505",
+        "2027-01-03"
+      ],
+      [
+        "494",
+        "499",
+        "2027-01-03"
+      ],
+      [
+        "867",
+        "895",
+        "2027-01-03"
+      ],
+      [
+        "492",
+        "523",
+        "2027-01-03"
+      ],
+      [
+        "496",
+        "500",
+        "2027-01-03"
+      ]
+    ],
+    "ronde": "Regular Season - 17",
+    "og": "og/serie-a-speelronde-17-op-tv-2-januari-2027-a8f96e.webp"
   }
 }
