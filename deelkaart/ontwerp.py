@@ -252,8 +252,8 @@ def schildop(logo, naam, maat, k):
     b = bron(logo); r = rand(b, k) if b else ""; h = beeld(logo, naam, maat, k); P = [p[:3] for p in punten(b) if p[3] > 140] if b else []
     weg = max((sum(con(p, x) < 2.3 for p in P) / len(P) for x in (k, meng(k, INKT, .62))), default=0) if P else 0
     return h.replace('class="schild"', 'class="schild om"', 1) if b and not r and weg > .45 else h
-def wedstrijd(d):
-    """voorbeschouwing (31-12-2026, optie 1, gekozen door Jasper): het duel op een verlicht veld in de avond, elke helft in de kleur van de club. Zonder voorspelde uitslag staat de aftraptijd in het midden."""
+def _avond(d, midden, voet):
+    """het duel op een verlicht veld in de avond, elke helft in de kleur van de club; midden = blok tussen de clubs"""
     h, a = kl(d); p = camera(); kh, ka = (hx(meng(k, WIT, .02)) for k in (h, a)); lh, la = (hx(meng(k, WIT, .38)) for k in (h, a)); dh, da = (hx(meng(k, INKT, .32)) for k in (h, a)); pt = lambda P: " ".join(f"{x:.1f},{y:.1f}" for x, y in (p(*q) for q in P))
     baan = "".join(f'<polygon points="{pt([(x, -14), (x + 5.25, -14), (x + 5.25, 68), (x, 68)])}" fill="#fff" fill-opacity=".055"/>' for x in [i * 10.5 for i in range(-2, 13)])
     lijn = "".join(f'<polyline points="{pt(fijn(P))}"/>' for P in lijnen()); y0 = p(52.5, 68)[1]; r = __import__("random").Random(5); licht = ""
@@ -264,7 +264,6 @@ def wedstrijd(d):
     bal = lambda x, s, k: "".join(f'<polygon points="{x},{-30} {x + s * v},{640} {x + s * (v + b)},{640}" fill="url(#st{"a" if s < 0 else "h"})" fill-opacity="{o}"/>' for v, b, o in ((40, 200, .62), (300, 240, .42), (620, 260, .28)))
     club = lambda x, logo, naam, k: f'''<div class="a" style="left:{x}px;top:112px;width:440px;display:flex;flex-direction:column;align-items:center"><div class="a" style="left:80px;top:226px;width:280px;height:44px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.62),transparent)"></div>
       <span style="position:relative">{schildop(logo, naam, 262, k)}</span><div class="p fit" style="width:430px;margin-top:22px;font-size:54px;line-height:1.1;text-align:center;white-space:nowrap;overflow:hidden;text-shadow:0 3px 22px rgba(0,0,0,.55)" data-twee="42" data-h2="106">{E(netnaam(naam))}</div></div>'''
-    ok = d.get("hs") is not None and d.get("as") is not None; mid = f'{d["hs"]}<i style="font-style:normal;color:#4CC97A;margin:0 .14em">-</i>{d["as"]}' if ok else E(d.get("tijd") or "")
     return f'''<div class="k" style="width:1200px;height:630px;background:#070B10"><svg class="a" style="inset:0" width="1200" height="630"><defs>
     <linearGradient id="gr" gradientUnits="userSpaceOnUse" x1="0" x2="1200" y1="0" y2="0"><stop offset="0" stop-color="{kh}"/><stop offset=".40" stop-color="{kh}"/><stop offset=".60" stop-color="{ka}"/><stop offset="1" stop-color="{ka}"/></linearGradient>
     <linearGradient id="tr" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{dh}"/><stop offset=".5" stop-color="#0A1017"/><stop offset="1" stop-color="{da}"/></linearGradient>
@@ -275,8 +274,12 @@ def wedstrijd(d):
     <rect width="1200" height="{y0 + 2:.0f}" fill="url(#tr)"/>{licht}<rect y="{y0:.0f}" width="1200" height="{630 - y0:.0f}" fill="url(#gr)"/><g>{baan}</g><g fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linejoin="round">{lijn}</g><path d="M0 {y0:.1f}H1200" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
     <rect width="1200" height="630" fill="url(#dn)"/><rect width="1200" height="630" fill="url(#md)"/><g style="mix-blend-mode:screen">{bal(-20, 1, "h")}{bal(1220, -1, "a")}</g></svg>
     {kop(d, 32)}{club(20, d["hl"], d["h"], h)}{club(740, d["al"], d["a"], a)}
-    <div class="a" style="left:410px;width:380px;top:158px;text-align:center"><span style="display:block;font-weight:700;font-size:26px;color:#fff;margin-bottom:10px">{"Onze voorspelling" if ok else "Aftrap"}</span><span class="p" style="display:block;font-size:{154 if ok and len(f'{d["hs"]}{d["as"]}') < 3 else 112}px;line-height:1.08;letter-spacing:-.045em;white-space:nowrap;text-shadow:0 6px 40px rgba(0,0,0,.6)">{mid}</span></div>
-    {balk(d.get("voet") or "Voorspelling, wedtips en odds")}</div>'''
+    {midden}
+    {voet}</div>'''
+def wedstrijd(d):
+    """voorbeschouwing (31-12-2026, optie 1, gekozen door Jasper): het duel op een verlicht veld in de avond, elke helft in de kleur van de club. Zonder voorspelde uitslag staat de aftraptijd in het midden."""
+    ok = d.get("hs") is not None and d.get("as") is not None; mid = f'{d["hs"]}<i style="font-style:normal;color:#4CC97A;margin:0 .14em">-</i>{d["as"]}' if ok else E(d.get("tijd") or "")
+    return _avond(d, f'''<div class="a" style="left:410px;width:380px;top:158px;text-align:center"><span style="display:block;font-weight:700;font-size:26px;color:#fff;margin-bottom:10px">{"Onze voorspelling" if ok else "Aftrap"}</span><span class="p" style="display:block;font-size:{154 if ok and len(f'{d["hs"]}{d["as"]}') < 3 else 112}px;line-height:1.08;letter-spacing:-.045em;white-space:nowrap;text-shadow:0 6px 40px rgba(0,0,0,.6)">{mid}</span></div>''', balk(d.get("voet") or "Voorspelling, wedtips en odds"))
 
 def m_veld(b, h):
     """motief: een groot, kloppend voetbalveld schuin over de achtergrond"""
@@ -376,51 +379,129 @@ def lijst_staand(d):
     <div class="a" style="left:64px;right:64px;top:{338 if kopjes else 356}px">{u}</div>
     <div class="a" style="left:64px;right:64px;bottom:38px;display:flex;justify-content:space-between;align-items:center"><b class="p" style="font-size:31px">{E(d.get("url", "bet-experts.nl"))}</b><span style="font-weight:600;font-size:22px;color:#A9B5BF">{ODD}{KSA}</span></div></div>'''
 
+# ------------------------------------------------------------------ de overige soorten in de nieuwe standaard (31-12-2026; vorige versie: backups/deelkaart-soorten-2026-12-31/ontwerp.py)
+def _lees(u):
+    """data-URI of file:// in dezelfde kluis als de clublogo's: dan werken punten(), uit_logo() en groter() er ook op"""
+    import base64, hashlib, io, urllib.parse
+    from PIL import Image
+    u = str(u or ""); u = urllib.parse.unquote(u[7:]) if u.startswith("file://") else u
+    if u.startswith("data:") and u not in _logo:
+        try:
+            b = base64.b64decode(u.split(",", 1)[1]); im = Image.open(io.BytesIO(b)).convert("RGBA"); im.thumbnail((90, 90))
+            _byt[u] = b; _ruw[u] = hashlib.md5(b).hexdigest()[:10]; _dim[u] = im.size; _logo[u] = [im.getpixel((x, y)) for y in range(im.height) for x in range(im.width)]
+        except Exception: _logo[u] = []
+    return u
+KLEUR_BIJ = {}                                                                  # beeld -> kleur van de kaart, voor witte logo's (gevuld door paginas.comp)
+def _merkkleur(u):
+    """kleur voor de kaarten achter een icoon: de achtergrond van het icoon, en bij wit of zwart de sterkste kleur uit het logo zelf (goud alleen als er niets anders is)"""
+    import colorsys
+    if u in KLEUR_BIJ: return veld(rgb(KLEUR_BIJ[u]), 3.2)
+    P = [p for p in punten(u) if p[3] > 200]; vak = {}
+    if not P: return rgb("#169A47")
+    h = punten(u)[0]
+    if h[3] > 200 and min(h[:3]) < 225 and max(h[:3]) > 60: return veld(h[:3], 3.2)
+    for p in P:
+        t, s, v = colorsys.rgb_to_hsv(*(x / 255 for x in p[:3]))
+        if s > .42 and v > .24: vak.setdefault(int(t * 12 + .5) % 12, []).append(p[:3])
+    if not vak or max(map(len, vak.values())) < len(P) * .008: return (58, 70, 82)
+    w = max(vak, key=lambda q: len(vak[q]) * (.3 if q in (1, 2) and len(vak) > 1 else 1)); F = sorted(vak[w], key=lambda p: max(p) - min(p), reverse=True)[:max(1, len(vak[w]) // 2)]
+    return veld(tuple(sorted(p[i] for p in F)[len(F) // 2] for i in (0, 1, 2)), 3.2)
+_clublogo = lambda *a: beeld(*a)
+_doorzichtig = lambda u: bool(punten(u)) and sum(p[3] < 60 for p in punten(u)) > len(punten(u)) * .08
+_leegwit = lambda u: bool(punten(u)) and all(min(p[:3]) > 236 for p in punten(u))                             # wit logo op een witte tegel (Juventus): niets te zien
+_tint = lambda k: meng(k, INKT, .32 if lum(k) > .3 else .06)
+def _bg(k, vol=0):
+    """vlak van een kaart: kleur in de hoek, naar donker; vol = meer kleur (kaart met grote letters)"""
+    k = _tint(k); return f"radial-gradient(140% 130% at 86% 0,{hx(meng(k, WIT, .06))} 0,{hx(k)} 26%,{_donker(k, .42)} 66%,{_donker(k, .74)} 100%)" if vol else f"radial-gradient(120% 95% at 88% 0,{hx(k)} 0,{_donker(k, .3)} 28%,{_donker(k, .8)} 68%,#141D27 92%)"
+RING = "inset 0 0 0 1.5px rgba(255,255,255,.16)"
+def _kaart(x, y, w, h, hoek, bg, body="", stijl="", rond=0):
+    return f'<div class="a" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;border-radius:{rond or 34}px;overflow:hidden;background:{bg};box-shadow:0 26px 54px rgba(0,0,0,.55),{RING};transform:rotate({hoek}deg);{stijl}">{body}</div>'
+def _tegelbeeld(u, m, r=.24, hoek=0, stijl=""):
+    """vierkant icoon als kaartje; het randje ligt over het beeld heen"""
+    return f'<span class="a" style="width:{m}px;height:{m}px;border-radius:{m * r:.0f}px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.5);transform:rotate({hoek}deg);{stijl}">{f'<i class="a" style="inset:0;background:{"#1B2733" if sum(min(p[:3]) > 215 for p in punten(u) if p[3] > 140) > .8 * sum(p[3] > 140 for p in punten(u)) else "#fff"}"></i><img class="a" src="{groter(u)}" style="left:13%;top:13%;width:74%;height:74%;object-fit:contain">' if _doorzichtig(u) else f'<img src="{groter(u) if punten(u) and not u.startswith("data:") else E(u)}" style="display:block;width:100%;height:100%">'}<i class="a" style="inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.2)"></i></span>'
+MOTIEF |= {"casino": _motief((450, 450), 2.6, '<circle cx="225" cy="225" r="225"/>' + "".join(f'<circle cx="225" cy="225" r="{r}"/>' for r in (208, 158, 112, 34, 14)) + "".join(f'<path d="M225 17V113" transform="rotate({i * 360 / 37:.3f} 225 225)"/>' for i in range(37)) + "".join(f'<path d="M225 191V113" transform="rotate({45 + 90 * i} 225 225)"/>' for i in range(4)), 4, 0),
+  "ring": _motief((20, 20), 50, "".join('<path d="M' + "L".join(f"{10 + r * __import__('math').cos(__import__('math').radians(22.5 + 45 * i)):.3f} {10 + r * __import__('math').sin(__import__('math').radians(22.5 + 45 * i)):.3f}" for i in range(8)) + 'Z"/>' for r in (10, 9.3, 8.7)) + '<circle cx="10" cy="10" r="2.3"/><path d="M8.6 7.2V8.4M11.4 7.2V8.4M8.6 11.6V12.8M11.4 11.6V12.8"/>', 4.5, -9)}
+_WOORD = (("darts", r"dart|180'er|big fish"), ("nba", r"basketb|\bnba\b"), ("nhl", r"ijshockey|\bnhl\b"), ("tennis", r"tennis|wimbledon|roland garros|australian open|us open|six kings|\batp\b|\bwta\b"), ("ring", r"\bufc\b|glory|boks|fury|vechtsport"),
+  ("casino", r"casino|slot|roulette|blackjack|baccarat|bingo|poker|\brtp\b|crazy time|pirots|gokkast|rondspelen|goksite|vergunning"))
+def _onderwerp(d, *t):
+    """motief op de achtergrond bij het onderwerp; zelf kiezen kan met d["motief"] (veld, darts, nba, nhl, tennis, ring, casino)"""
+    t = " ".join(str(x) for x in t).lower().replace("\u00ad", ""); return MOTIEF.get(d.get("motief") or next((m for m, p in _WOORD if re.search(p, t)), ""), m_veld)
+def _blad(motief, body, voet, sterk=.075, bx=560, br=260, odds="", dicht=40):
+    """de vaste opzet: donker, motief, schuine groene lichtbaan, onderin logo, adres en de Ksa-regel"""
+    return f'''<div class="k" style="width:1200px;height:630px">{achter(1200, 630, motief, bx, br, .3, sterk)}<div class="a" style="inset:0;background:linear-gradient(90deg,rgba(10,16,23,.9) 0,rgba(10,16,23,{.72 if dicht < 45 else .84}) {dicht}%,transparent {dicht + 24}%),linear-gradient(0deg,#0A1017 0,#0A1017 12%,rgba(10,16,23,0) 25%)"></div>{body}
+    <div class="a" style="left:48px;right:48px;bottom:30px;display:flex;justify-content:space-between;align-items:center;gap:26px">{LOGO(36)}<b class="fit" style="flex:0 1 auto;min-width:0;padding-bottom:0;font-weight:700;font-size:25px;white-space:nowrap;overflow:hidden">{E(voet)}</b><span style="flex:none;font-weight:600;font-size:21px;color:#A9B5BF;white-space:nowrap">{odds}{KSA}</span></div></div>'''
+def _titel(t, maat, hoog, breed, sub="", submaat=30, extra=""):
+    """titel links uitgelijnd, regel eronder, verticaal in het midden van het vrije vlak"""
+    return f'''<div class="a" style="left:48px;top:0;width:{breed}px;height:548px;display:flex;flex-direction:column;justify-content:center"><div class="p fit" data-h="{hoog}" style="font-size:{maat}px;line-height:1.06;letter-spacing:-.036em;margin-left:-3px;padding-bottom:0;text-wrap:balance">{t}</div>
+      {f'<div style="margin-top:24px;max-width:{min(breed, 560)}px;font-weight:600;font-size:{submaat}px;line-height:1.38;color:#E3EAEF;text-wrap:balance">{sub}</div>' if sub else ""}{extra}</div>'''
+_tekst = lambda t: html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", " ", str(t)))).strip()
+_kaal = lambda t: E(_tekst(t))
+
 # ------------------------------------------------------------------ artikel met een kerngetal en drie feiten (KAART-dict uit live-kijken-agent/specials)
 def feiten(d):
-    """kop (mag <br>/<em>), eyebrow, stand, gap (het getal), gap_label, gap_sub, regels [(naam, waarde, toelichting, bookmaker)], logo, kleur 'groen' of leeg (= rood, een tekort)"""
-    schoon = lambda t: E(html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", " ", str(t)))).strip())
-    G = (22, 154, 71) if d.get("kleur", "groen") == "groen" else (196, 32, 46); R = [(*r, "")[:4] for r in d["regels"][:4]]; hg = {1: 128, 2: 118, 3: 92, 4: 72}[len(R)]
-    def waarde(b, bm):                                                                                    # "Gawlas +2,5 sets 1,66" -> tekst en de odd in een vak
-        m = re.match(r"(.*\S)\s+@?(\d{1,2}[.,]\d\d)$", b)
-        if m and not re.search(r"\d[.,]\d\d\s*[–-]$", m[1]): return f'<span class="p" style="flex:none;font-size:28px;font-weight:600;white-space:nowrap">{nl(m[1])}</span>{oddvak(m[2], 62, 0, bm)}'
-        return f'<span class="p" style="flex:none;font-size:{36 if len(b) < 14 else 30}px;color:#4CC97A;white-space:nowrap">{nl(b)}</span>'
-    sub = " · ".join(dict.fromkeys(x for x in (schoon(d.get("eyebrow", "")), schoon(d.get("stand", ""))) if x))
-    rij = "".join(f'''<div style="display:flex;align-items:center;gap:30px;height:{hg}px;border-top:1px solid rgba(255,255,255,.14)">
-      <span style="flex:1;min-width:0"><b class="p fit" style="display:block;font-size:32px;line-height:1.2;white-space:nowrap;overflow:hidden">{nl(schoon(a))}</b>{f'<span class="fit" style="display:block;font-weight:600;font-size:21px;line-height:1.35;color:#A9B7C2;white-space:nowrap;overflow:hidden">{nl(schoon(c))}</span>' if c else ""}</span>
-      {waarde(schoon(b), bm)}</div>''' for a, b, c, bm in R)
-    logo = f'<img src="{E(d["logo"])}" style="flex:none;height:92px;max-width:150px;object-fit:contain">' if d.get("logo") else ""
-    top = 538 - hg * len(R) - 8
-    return f'''<div class="k" style="width:1200px;height:630px"><div class="f" style="clip-path:polygon(0 0,1200px 0,1200px {top - 78}px,0 {top - 10}px);background:linear-gradient(180deg,{hx(meng(G, WIT, .06))},{hx(meng(G, INKT, .22))})">{MERK1("#fff").replace("<svg ", '<svg class="a" style="right:300px;top:-240px;height:760px;width:auto;opacity:.07" ', 1)}</div>
-    <div class="a" style="left:48px;right:48px;top:0;height:{top - 62}px;display:flex;align-items:center;gap:28px">{logo}
-      <span style="flex:1;min-width:0"><span class="p" style="display:block;font-size:52px;line-height:1.08;letter-spacing:-.8px;text-wrap:balance">{schoon(d["kop"])}</span><span style="display:block;margin-top:10px;font-weight:600;font-size:25px;color:rgba(255,255,255,.92)">{sub}</span></span>
-      <span style="flex:none;max-width:330px;text-align:right"><b class="p" style="display:block;font-size:{84 if len(schoon(d["gap"])) < 6 else 60}px;line-height:1;letter-spacing:-1.5px;white-space:nowrap">{nl(schoon(d["gap"]))}</b><span style="display:block;margin-top:8px;font-weight:600;font-size:23px;line-height:1.25;color:rgba(255,255,255,.92);text-wrap:balance">{schoon(d["gap_label"])}</span></span></div>
-    <div class="a" style="left:48px;right:48px;top:{top}px">{rij}</div>{balk(d.get("voet") or schoon(d.get("kolom", "")) or "bet-experts.nl")}</div>'''
+    """kop (mag <br>/<em>), eyebrow, stand, gap (het getal), gap_label, gap_sub, regels [(naam, waarde, toelichting, bookmaker)], logo, kleur 'groen' of leeg (= rood, een tekort).
+    Links de titel met de regels, rechts het kerngetal groot op een schuine kaart."""
+    G = (22, 154, 71) if d.get("kleur", "groen") == "groen" else (196, 32, 46); R = [(*r, "")[:4] for r in d["regels"][:4]]; n = len(R); hg = {1: 124, 2: 108, 3: 94, 4: 76}.get(n, 94); q = min(64, hg - 20)
+    T = []
+    for a, b, c, bm in R:                                                                                  # "Gawlas +2,5 sets 1,66" -> de tip vooraan, de odd in een vak
+        a, b, c = _kaal(a), _kaal(b), _kaal(c); m = re.match(r"(.*\S)\s+@?(\d{1,2}[.,]\d\d)$", b); m = None if m and re.search(r"(\d[.,]\d\d\s*[–-]|[€£$]|vanaf)$", m[1]) else m
+        T.append((m[1], " · ".join(x for x in (a, c) if x), m[2], bm) if m else (a, c, None, b))
+    odd = [t for t in T if t[2]]; br = oddbreed(q, [t[2] for t in odd], [t[3] for t in odd]) if odd else 0
+    rij = "".join(f'''<div style="display:flex;align-items:center;gap:24px;height:{hg}px;border-top:1.5px solid rgba(255,255,255,.16)"><span style="flex:1;min-width:0"><b class="p fit" style="display:block;font-size:{28 if len(html.unescape(c)) > 46 and n < 4 else 34 if n < 4 else 30}px;line-height:1.2;letter-spacing:-.02em;padding-bottom:0;white-space:nowrap;overflow:hidden">{nl(a)}</b>{f'<span class="fit"{" data-h=54" if len(html.unescape(c)) > 46 and n < 4 else ""} style="display:block;margin-top:2px;font-weight:600;font-size:{21 if len(html.unescape(c)) > 46 and n < 4 else 23}px;line-height:1.25;color:#B9C5CE;padding-bottom:0;{"text-wrap:pretty" if len(html.unescape(c)) > 46 and n < 4 else "white-space:nowrap;overflow:hidden"}">{nl(c)}</span>' if c else ""}</span>
+      {oddvak(o, q, br, w).replace("background:rgba(255,255,255,.07)", "background:rgba(10,16,23,.62)") if o else f'<b class="p" style="flex:none;font-size:{38 if len(html.unescape(w)) < 12 else 30}px;letter-spacing:-.02em;color:#5BE08F;white-space:nowrap">{nl(w)}</b>'}</div>''' for a, c, o, w in T)
+    sub = " · ".join(dict.fromkeys(x for x in (_kaal(d.get("eyebrow", "")), _kaal(d.get("stand", ""))) if x)); gap = nl(_kaal(d["gap"])); lang = len(html.unescape(gap)); lg = _lees(d.get("logo"))
+    logo = f'<img src="{groter(lg) if punten(lg) else E(lg)}" style="display:block;align-self:flex-start;height:86px;max-width:210px;object-fit:contain">' if lg else MERK1("#fff").replace("<svg ", '<svg style="height:84px;width:auto;display:block;align-self:flex-start" ', 1)
+    voor = f'''<div style="height:100%;padding:34px 34px 30px;display:flex;flex-direction:column">{logo}<b class="p fit" style="display:block;margin:auto 0 0 -5px;font-size:{168 if lang < 3 else 146 if lang < 5 else 112}px;line-height:1;letter-spacing:-.05em;padding-bottom:0;white-space:nowrap">{gap}</b>
+      <span class="fit" data-h="76" style="display:block;margin-top:14px;font-weight:700;font-size:29px;line-height:1.26;padding-bottom:0;text-wrap:balance">{_kaal(d["gap_label"])}</span></div>'''
+    kaart = _kaart(776, 66, 384, 424, -6, _bg(G)) + _kaart(766, 72, 384, 424, 4, _bg(G, 1), voor)
+    kop_ = _kaal(d["kop"]); hoog = 532 - hg * n - {1: 96, 2: 48}.get(n, 0); delen = [x for x in map(_kaal, re.split(r"<br\s*/?>", str(d["kop"]))) if x]; twee = len(delen) == 2 and max(map(len, map(html.unescape, delen))) < 25
+    return _blad(_onderwerp(d, kop_, sub, d.get("gap_label", ""), d.get("logo", "")[-40:] if "pdc" in str(d.get("logo", "")) else "", "darts" if "pdc" in str(d.get("logo", "")) else ""), f'''{kaart}<div class="a" style="left:48px;top:{26 if n > 2 else 60}px;width:660px;height:{hoog - (34 if n > 2 else 88)}px;display:flex;flex-direction:column;justify-content:center"><div class="p fit" data-h="{hoog - (96 if n > 2 else 140)}" style="font-size:{62 if n > 2 else 74}px;line-height:1.08;letter-spacing:-.036em;margin-left:-3px;padding-bottom:0;{"white-space:nowrap" if twee else "text-wrap:balance"}">{"<br>".join(delen) if twee else kop_}</div>
+      <div class="fit" style="margin-top:12px;font-weight:600;font-size:27px;line-height:1.3;color:#E3EAEF;padding-bottom:0;white-space:nowrap;overflow:hidden">{sub}</div></div><div class="a" style="left:48px;width:660px;top:{hoog}px">{rij}</div>''', d.get("voet") or _tekst(d.get("kolom", "")) or "bet-experts.nl", .09, 560, 300, ODD if odd else "", 58)
 
 # ------------------------------------------------------------------ hoe laat speelt X tegen Y
 def hoelaat(d):
-    kant = lambda k, vorm: f'<div class="f" style="clip-path:polygon({vorm});background:linear-gradient(180deg,{hx(meng(veld(rgb(k)), WIT, .06))},{hx(meng(veld(rgb(k)), INKT, .22))})"></div>'
-    sp = lambda r, naam, land, vlag: f'''<div class="a" style="{'right' if r else 'left'}:52px;top:128px;width:470px;{'text-align:right' if r else ''}"><img src="{E(vlag)}" style="width:84px;height:84px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 5px rgba(255,255,255,.92)">
-      <div style="margin-top:22px;font-weight:600;font-size:34px;line-height:1.2;color:rgba(255,255,255,.9)">{E(naam[0])}</div><div class="p fit" style="font-size:66px;line-height:1.08;white-space:nowrap;overflow:hidden">{E(naam[1])}</div></div>'''
-    return f'''<div class="k" style="width:1200px;height:630px">{kant(d["k1"], "0 0,672px 0,528px 540px,0 540px")}{kant(d["k2"], "672px 0,1200px 0,1200px 540px,528px 540px")}
-    <div class="f" style="clip-path:polygon(669px 0,675px 0,531px 540px,525px 540px);background:#0A1017"></div>{kop(d)}{sp(0, *d["s1"])}{sp(1, *d["s2"])}
-    <div class="a" style="left:48px;right:48px;bottom:116px;height:92px;border-radius:22px;background:#0A1017;display:flex;align-items:center;justify-content:center;gap:22px"><span style="font-weight:600;font-size:30px;color:#C9D3DB">{E(d["tijdtekst"])}</span><b class="p" style="font-size:52px;color:#4CC97A">{E(d["tijd"])}</b><span style="font-weight:600;font-size:30px;color:#C9D3DB">uur</span></div>
-    {balk(d["voet"])}</div>'''
+    """twee spelers op kaarten in de kleur van hun vlag, schuin tegenover elkaar, met de begintijd in de roos van een rustig dartbord"""
+    import math
+    def sp(r, naam, land, vl, k):
+        return _kaart(652 if r else 34, 172, 514, 322, 4 if r else -4, _bg(rgb(k), 1).replace("at 86% 0", f"at {'100%' if r else '0'} 0"), f'''<div style="height:100%;padding:36px 38px 24px;display:flex;flex-direction:column;align-items:{'flex-end' if r else 'flex-start'};text-align:{'right' if r else 'left'}">
+          <span style="display:flex;align-items:center;gap:18px;{'flex-direction:row-reverse' if r else ''}"><img src="{E(vl)}" style="width:86px;height:86px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px rgba(255,255,255,.92),0 10px 24px rgba(0,0,0,.35)"><span style="font-weight:600;font-size:26px;color:rgba(255,255,255,.92)">{E(land)}</span></span>
+          <span style="margin-top:auto;font-weight:600;font-size:34px;line-height:1.2">{E(naam[0])}</span><b class="p fit" data-twee="38" data-h2="104" style="display:block;width:350px;font-size:66px;line-height:1.2;letter-spacing:-.035em;padding-bottom:0;white-space:nowrap">{E(naam[1])}</b></div>''')
+    P = lambda r, g: f"{160 + r * math.cos(math.radians(g - 90)):.1f} {160 + r * math.sin(math.radians(g - 90)):.1f}"
+    boog = lambda a, b, i, kl_, o: f'<path d="M{P(b, i * 18 - 9)}A{b} {b} 0 0 1 {P(b, i * 18 + 9)}L{P(a, i * 18 + 9)}A{a} {a} 0 0 0 {P(a, i * 18 - 9)}Z" fill="{kl_}" fill-opacity="{o}"/>'
+    schijf = f'''<div class="a" style="left:440px;top:173px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle at 50% 36%,#1B2733 0,#0E161F 62%,#0A1017 100%);box-shadow:0 26px 60px rgba(0,0,0,.66)"><svg class="a" style="inset:0" width="320" height="320" viewBox="0 0 320 320">{"".join(boog(140, 155, i, "#22A355" if i % 2 else "#FFFFFF", .95 if i % 2 else .16) for i in range(20))}
+      <g stroke="#fff" stroke-opacity=".2" stroke-width="1.5" fill="none"><circle cx="160" cy="160" r="159"/><circle cx="160" cy="160" r="140"/><circle cx="160" cy="160" r="155"/>{"".join(f'<path d="M{P(140, i * 18 + 9)}L{P(155, i * 18 + 9)}"/>' for i in range(20))}</g></svg>
+      <div class="a" style="inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center"><span style="font-weight:600;font-size:27px;color:#D7E0E7">{E(d["tijdtekst"])}</span><b class="p" style="font-size:{94 if len(d["tijd"]) < 6 else 66}px;line-height:1.1;letter-spacing:-.045em">{E(d["tijd"])}</b><span style="font-weight:600;font-size:27px;color:#D7E0E7">uur</span></div></div>'''
+    lg = _lees(d.get("logo")); logo = clogo(d["cl"], 96, 74, "border-radius:24px") if d.get("cl") else f'<img src="{groter(lg) if punten(lg) else E(lg)}" style="flex:none;height:92px;max-width:170px;object-fit:contain">' if lg else ""
+    dag_ = d.get("wanneer") or ""; m = re.match(r"(ma|di|wo|do|vr|za|zo) (.+)", dag_); dag_ = next(x for x in DAGEN if x[:2] == m[1]).capitalize() + " " + m[2] if m else dag_
+    return _blad(MOTIEF["darts"], f'''{sp(0, *d["s1"], d["k1"])}{sp(1, *d["s2"], d["k2"])}{schijf}<div class="a" style="left:48px;right:48px;top:30px;height:104px;display:flex;align-items:center;gap:26px">{logo}<span style="flex:1;min-width:0"><span class="p fit" style="display:block;font-size:66px;line-height:1.06;letter-spacing:-.04em;padding-bottom:0;white-space:nowrap;overflow:hidden">{E(d.get("comp") or "")}</span><span style="display:block;margin-top:4px;font-weight:600;font-size:29px;color:#E3EAEF">{E(dag_)}</span></span></div>''', d["voet"], .11, 520, 300)
 
 # ------------------------------------------------------------------ gewone pagina of artikel zonder wedstrijd
 def pagina(d):
-    G = veld(rgb(d.get("kleur", "#169A47")), 3.4); ic = d.get("iconen", [])
-    if d.get("beeld"): beeld = f'<div class="a" style="right:48px;top:0;width:420px;height:538px;display:flex;align-items:center;justify-content:center">{d["beeld"]}</div>'
-    elif d.get("groot"): beeld = f'<div class="a" style="right:40px;width:440px;top:0;height:538px;display:flex;flex-direction:column;justify-content:center;text-align:center"><b class="p" style="font-size:{170 if len(d["groot"][0]) < 4 else 124}px;line-height:1;letter-spacing:-4px;white-space:nowrap">{E(d["groot"][0])}</b><span style="margin-top:18px;font-weight:600;font-size:38px;color:rgba(255,255,255,.92)">{E(d["groot"][1])}</span></div>'
-    elif len(ic) == 1: beeld = f'<span class="a" style="right:92px;top:100px;width:340px;height:340px;border-radius:80px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.30)"><img src="{E(ic[0])}" style="width:100%;height:100%"></span>'
-    elif len(ic) == 4: beeld = "".join(f'<img class="a" src="{E(x)}" style="right:{(70 + (1 - i % 2) * 186) + (i // 2) * 30}px;top:{88 + (i // 2) * 186}px;width:164px;height:164px;border-radius:40px;box-shadow:0 14px 30px rgba(0,0,0,.24)">' for i, x in enumerate(ic))
-    elif ic: beeld = "".join(f'<img class="a" src="{E(x)}" style="right:{(48 + (2 - i % 3) * 142) + (i // 3) * 34}px;top:{62 + max(0, 9 - len(ic)) // 3 * 71 + (i // 3) * 142}px;width:124px;height:124px;border-radius:30px;box-shadow:0 12px 26px rgba(0,0,0,.24)">' for i, x in enumerate(ic[:9]))
-    else: beeld = MERK1("#fff").replace("<svg ", '<svg class="a" style="right:96px;top:104px;height:330px;width:auto" ', 1)
-    cijfer = f'<div style="display:flex;align-items:baseline;gap:16px;margin-top:30px"><b class="p" style="font-size:96px;line-height:1;color:#4CC97A">{E(d["cijfer"][0])}</b><span style="font-weight:600;font-size:31px;color:#D5DEE4">{E(d["cijfer"][1])}</span></div>' if d.get("cijfer") else ""
-    return f'''<div class="k" style="width:1200px;height:630px"><div class="f" style="clip-path:polygon(790px 0,1200px 0,1200px 540px,646px 540px);background:linear-gradient(180deg,{hx(meng(G, WIT, .07))},{hx(meng(G, INKT, .2))})">{MERK1("#fff").replace("<svg ", '<svg class="a" style="right:-190px;top:-120px;height:820px;width:auto;opacity:.09" ', 1)}</div>{beeld}
-    <div class="a" style="left:48px;top:0;width:{600 if len(d["titel"]) < 40 else 640}px;height:538px;display:flex;flex-direction:column;justify-content:center"><div class="p fit" data-h="300" style="font-size:{d.get("maat", 84)}px;line-height:1.05;letter-spacing:-1.5px;text-wrap:balance">{E(d["titel"])}</div>
-      {f'<div style="margin-top:24px;width:560px;font-weight:600;font-size:32px;line-height:1.36;color:#D5DEE4;text-wrap:balance">{E(d["sub"])}</div>' if d.get("sub") else ""}{cijfer}</div>
-    {balk(d["voet"])}</div>'''
+    """gewone pagina of artikel zonder wedstrijd: titel links, rechts een waaier van kaarten. titel, sub, kleur, maat, voet en een van: beeld (html), groot (tekst, regel), iconen (1, 4 of maximaal 9), cijfer (getal, regel)"""
+    ic = [x for x in map(_lees, d.get("iconen", [])) if not _leegwit(x)][:9]; n = len(ic); K = rgb(d["kleur"]) if d.get("kleur") else _merkkleur(ic[0]) if n == 1 else rgb("#169A47")
+    if d.get("beeld"):
+        b = d["beeld"]; los = b.lstrip().startswith("<svg") or re.match(r'\s*<div style="display:(flex|grid)', b)      # tekening zonder eigen vlak: op een kaart in de kleur; foto's en kaarten blijven zoals ze zijn
+        vak = f'<div style="position:relative;transform:rotate(4deg)"><div class="a" style="inset:0;border-radius:36px;background:{_bg(K)};box-shadow:0 26px 54px rgba(0,0,0,.55),{RING};transform:rotate(-11deg)"></div><div style="position:relative;border-radius:36px;padding:38px;background:{_bg(K, 1)};box-shadow:0 26px 54px rgba(0,0,0,.55),{RING}"><div style="zoom:.86">{b}</div></div></div>' if los else f'<div style="zoom:.92;transform:rotate(4deg)">{b}</div>' if "width:500px" in b[:60] else b
+        beeld = f'<div class="a" style="left:660px;top:0;width:520px;height:546px;display:flex;align-items:center;justify-content:center">{vak}</div>'
+    elif d.get("groot"):
+        a, b = d["groot"]; beeld = _kaart(688, 108, 440, 330, -7, _bg(K)) + _kaart(692, 112, 440, 330, 4, _bg(K, 1), f'''<div style="height:100%;padding:0 34px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center"><b class="p fit" style="display:block;width:100%;font-size:{190 if len(a) < 4 else 142}px;line-height:1.02;letter-spacing:-.045em;padding-bottom:0;white-space:nowrap">{E(a)}</b><span class="fit" style="display:block;width:100%;margin-top:12px;font-weight:700;font-size:37px;line-height:1.2;padding-bottom:0;white-space:nowrap">{E(b)}</span></div>''')
+    elif n == 1:      # wit of zwart icoon in een lijst met de kleur van de club of competitie; een gekleurd icoon is zelf de kaart
+        rond_ = lambda x, y, h: _kaart(x, y, 356, 356, h, _bg(K, 1), rond=78); wit = punten(ic[0]) and min(punten(ic[0])[0][:3]) > 225 and not _doorzichtig(ic[0])
+        beeld = rond_(706, 100, -14) + rond_(774, 92, 17) + (_kaart(730, 86, 372, 372, 3, _bg(K, 1), _tegelbeeld(ic[0], 300, .2, 0, "left:36px;top:36px"), rond=82) if wit else _kaart(730, 86, 372, 372, 3, _bg(K, 1), _clublogo(ic[0], "", 268, _tint(K), "position:absolute;left:52px;top:52px") if not d.get("cijfer") else _clublogo(ic[0], "", 222, _tint(K), "position:absolute;left:96px;top:36px"), rond=82) if _doorzichtig(ic[0]) else _tegelbeeld(ic[0], 356, .22, 3, "left:738px;top:94px"))
+    elif n in (2, 3):
+        m = 250 if n == 2 else 216; beeld = "".join(_tegelbeeld(ic[i], m, .22, h, f"left:{x}px;top:{y}px") for i, x, y, h in ([(0, 668, 78, -7), (1, 872, 222, 6)] if n == 2 else [(0, 672, 62, -8), (2, 926, 92, 8), (1, 796, 270, 0)]))
+    elif n == 4:
+        beeld = "".join(_tegelbeeld(x, 214, .22, h, f"left:{a}px;top:{b}px") for x, (a, b, h) in zip(ic, ((682, 50, -5), (918, 34, 4), (700, 284, 4), (934, 270, -4))))
+    elif n:
+        rijen_ = [ic[i:i + 3] for i in range(0, n, 3)]; m = 138 if len(rijen_) > 2 else 156; st = m + 14; H_ = st * len(rijen_) - 14; op = 62 if d.get("cijfer") and n in (5, 6) else 0
+        beeld = f'<div class="a" style="left:{922 - (3 * st - 14) / 2:.0f}px;top:{274 - op - H_ / 2:.0f}px;width:{3 * st - 14}px;height:{H_}px;transform:rotate(-7deg)">' + "".join(_tegelbeeld(x, m, .23, 0, f"left:{(3 - len(r)) * st / 2 + j * st:.0f}px;top:{i * st}px") for i, r in enumerate(rijen_) for j, x in enumerate(r)) + "</div>"
+    else: beeld = _kaart(706, 100, 356, 356, -14, _bg(K, 1), rond=78) + _kaart(774, 92, 356, 356, 17, _bg(K, 1), rond=78) + _kaart(738, 94, 356, 356, 3, _bg(K, 1), MERK1("#fff").replace("<svg ", '<svg class="a" style="left:80px;top:66px;height:224px;width:auto" ', 1), rond=78)
+    extra = ""
+    if d.get("cijfer"):
+        a, b = d["cijfer"]; plek = {1: (634, 362, -6), 5: (948, 396, 5), 6: (948, 396, 5)}.get(n)
+        if plek: beeld += _kaart(plek[0], plek[1], 214, 142, plek[2], "linear-gradient(160deg,#26364A,#121A23)", f'<div style="height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center"><b class="p" style="font-size:76px;line-height:1;letter-spacing:-.04em;color:#5BE08F">{E(a)}</b><span style="margin-top:5px;font-weight:700;font-size:25px">{E(b)}</span></div>', rond=30)
+        else: extra = f'<div style="display:flex;align-items:baseline;gap:16px;margin-top:26px"><b class="p" style="font-size:92px;line-height:1;letter-spacing:-.04em;color:#5BE08F">{E(a)}</b><span style="font-weight:700;font-size:30px">{E(b)}</span></div>'
+    return _blad(_onderwerp(d, d["titel"], d.get("sub", ""), d.get("voet", "")), beeld + _titel(E(d["titel"]), d.get("maat", 84), 316, 588, E(d.get("sub") or ""), 30, extra), d["voet"])
 
 # ------------------------------------------------------------------ club
 def club(d):
@@ -506,45 +587,40 @@ def knip(pad):
     k = a.point(lambda v: 255 if v > 12 else 0).getbbox(); im = im.crop(k) if k else im; u = io.BytesIO(); im.save(u, "PNG"); return "data:image/png;base64," + base64.b64encode(u.getvalue()).decode()
 
 def tegel(d):
-    """feiten links, rechts een logo op een tegel met een kerngegeven eronder (speelronde op tv, zenderpagina).
+    """feiten links, rechts een schuine kaart: het logo boven, het kerngegeven eronder in de kleur van het logo (speelronde op tv, zenderpagina, betaalmethode).
     naam, sub, rijen, logo (uri), achter (kleur van de tegel), onder (klein, groot), voet"""
-    beeld = f'<img src="{E(d["logo"])}" style="max-width:{d.get("breed", 330)}px;max-height:214px;width:100%;height:100%;object-fit:contain">' if d.get("logo") else f'<b class="p" style="font-size:112px;letter-spacing:-4px;color:#0A1017">{E(d["woord"])}</b>'      # geen logo: het woord zelf
-    return f'''<div class="k" style="width:1200px;height:630px">{_veldrechts(d.get("kleur", "#169A47"))}{_links(d)}
-    <div class="a" style="right:48px;top:64px;width:440px;height:293px;border-radius:34px;background:{d.get("achter", "#fff")};display:flex;align-items:center;justify-content:center;box-shadow:0 24px 50px rgba(0,0,0,.28)">{beeld}</div>
-    <div class="a" style="right:48px;top:388px;width:440px"><span style="display:block;font-weight:600;font-size:25px;color:rgba(255,255,255,.94)">{E(d["onder"][0])}</span><b class="p fit" data-h="92" style="display:block;margin-top:4px;font-size:38px;line-height:1.16;text-wrap:balance">{E(d["onder"][1])}</b></div>{balk(d["voet"])}</div>'''
+    lg = _lees(d.get("logo")); K = _merkkleur(lg) if punten(lg) else rgb(d.get("kleur", "#169A47")); K = rgb("#169A47") if max(K) - min(K) < 26 else K; R = d["rijen"][:4]; s = d["sub"]; twee = len(s) > 40
+    logo = f'<img src="{groter(lg) if punten(lg) else E(lg)}" style="max-width:{min(d.get("breed", 330), 330)}px;max-height:176px;width:100%;height:100%;object-fit:contain">' if lg else f'<b class="p fit" style="max-width:380px;font-size:112px;letter-spacing:-4px;padding-bottom:0;white-space:nowrap;color:#0A1017">{E(d["woord"])}</b>'      # geen logo: het woord zelf
+    kaart = _kaart(712, 66, 430, 412, -7, _bg(K)) + _kaart(712, 68, 430, 412, 4, _bg(K, 1), f'''<div style="height:236px;background:{d.get("achter", "#fff")};display:flex;align-items:center;justify-content:center">{logo}</div>
+      <div style="height:176px;padding:0 34px;display:flex;flex-direction:column;justify-content:center"><span style="display:block;font-weight:600;font-size:26px;line-height:1.25;color:rgba(255,255,255,.94)">{E(d["onder"][0])}</span><b class="p fit" data-h="96" style="display:block;margin-top:4px;font-size:42px;line-height:1.14;letter-spacing:-.025em;padding-bottom:0;text-wrap:balance">{E(d["onder"][1])}</b></div>''')
+    rij = "".join(f'<div style="display:flex;align-items:center;justify-content:space-between;gap:22px;height:66px;border-top:1.5px solid rgba(255,255,255,.16)"><span style="flex:none;font-weight:600;font-size:{27 if len(a + b) < 34 else 24}px;color:#C3CED6;white-space:nowrap">{E(a)}</span><b class="p fit" style="min-width:0;font-size:{34 if len(a + b) < 34 else 28}px;font-weight:700;letter-spacing:-.02em;padding-bottom:0;white-space:nowrap;overflow:hidden">{E(b)}</b></div>' for a, b in R)
+    return _blad(_onderwerp(d, d["naam"], s), kaart + _titel(E(d["naam"]), 108 if len(d["naam"]) < 9 else 78, (166 if twee else 176) if len(R) > 2 else 252, 590, E(s) if not twee else E(s).replace(" · ", "<br>"), 28, f'<div style="margin-top:28px">{rij}</div>'), d["voet"])
 
 def gids(d):
-    """uitlegartikel: vraag links, rechts een donker vak met de kern in rijtjes, of oplopende staven. kop, sub, rijen ["links · rechts"], staven (True), voet"""
-    R = [tuple(x.strip() for x in str(r).partition("·")[::2]) for r in d["rijen"]][:6]; n = max(1, len(R))
+    """uitlegartikel: vraag links, rechts op een schuine kaart de kern in rijtjes of als oplopende staven. kop, sub, rijen ["links · rechts"], staven (True), voet"""
+    R = [tuple(x.strip() for x in str(r).partition("·")[::2]) for r in d["rijen"]][:6]; n = max(1, len(R)); K = rgb(d.get("kleur", "#169A47")); w = 504
     if d.get("staven"):
-        vak = '<div class="a" style="right:48px;top:76px;width:470px;height:392px;display:flex;align-items:flex-end;gap:14px">' + "".join(f'<span style="flex:1;text-align:center"><b class="p" style="display:block;margin-bottom:8px;font-size:{28 if n < 6 else 24}px;white-space:nowrap">{E(nl(a))}</b><i style="display:block;height:{70 + round(270 * i / max(1, n - 1))}px;border-radius:14px;background:#fff"></i></span>' for i, (a, _) in enumerate(R)) + "</div>"
+        H_ = 404; vak = '<div style="height:100%;padding:34px 32px 32px;display:flex;align-items:flex-end;gap:14px">' + "".join(f'<span style="flex:1;min-width:0;text-align:center"><b class="p fit" style="display:block;margin-bottom:10px;font-size:{31 if n < 6 else 26}px;letter-spacing:-.02em;padding-bottom:0;white-space:nowrap">{E(nl(a))}</b><i style="display:block;height:{66 + round(220 * i / max(1, n - 1))}px;border-radius:14px;background:linear-gradient(180deg,#6BEB9C,#22A355)"></i></span>' for i, (a, _) in enumerate(R)) + "</div>"
     else:
-        hg = min(92, 420 // n)
+        hg = min(94, 432 // n); H_ = hg * n + 28
         stapel = any(a.lower() in MERKEN and len(MERKEN[a.lower()][1] + b) > 21 for a, b in R)       # merk boven, uitleg eronder
         def rij(i, a, b):
-            m = MERKEN.get(a.lower()); lijn = "border-top:1px solid rgba(255,255,255,.16)" if i else ""; vast = f"box-sizing:border-box;height:{hg}px;padding:0;overflow:hidden;{lijn}"; ico = f'<img src="{icoon(m[0])}" style="flex:none;width:56px;height:56px;border-radius:14px;margin-right:18px">' if m else ""
-            if stapel and b: return f'<div style="display:flex;align-items:center;{vast}">{ico}<span style="flex:1;min-width:0"><span style="display:block;font-weight:600;font-size:21px;line-height:1.2;color:#C9D3DB">{E(m[1] if m else a)}</span><b class="p fit" style="display:block;font-weight:600;font-size:27px;line-height:1.3;white-space:nowrap;overflow:hidden;color:#4CC97A">{E(nl(b))}</b></span></div>'
-            lang = len(a + b) > 25
-            return f'<div class="fit" style="display:flex;align-items:center;justify-content:space-between;gap:18px;{vast};font-size:{24 if lang else 27}px;line-height:1.2"><span style="display:flex;align-items:center;{"min-width:0" if " " in a else "flex:none"};font-weight:600;text-wrap:balance;color:{"#C9D3DB" if b and not m else "#fff"}">{ico}{E(m[1] if m else nl(a))}</span>' + (f'<b class="p" style="font-weight:600;font-size:1.08em;white-space:{"normal" if len(b) > 20 else "nowrap"};text-align:right;color:#4CC97A">{E(nl(b))}</b>' if b else "") + "</div>"
-        vak = '<div class="a" style="right:48px;top:0;height:538px;width:470px;display:flex;align-items:center"><div style="width:100%;border-radius:30px;background:#0A1017;padding:10px 32px;box-shadow:0 24px 50px rgba(0,0,0,.28)">' + "".join(rij(i, a, b) for i, (a, b) in enumerate(R)) + "</div></div>"
-    t = html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", " ", d["kop"]))).strip()
-    return f'''<div class="k" style="width:1200px;height:630px">{_veldrechts()}{vak}
-    <div class="a" style="left:48px;top:0;width:548px;height:538px;display:flex;flex-direction:column;justify-content:center"><div class="p fit" data-h="330" style="font-size:80px;line-height:1.06;letter-spacing:-1.5px;text-wrap:balance">{E(t)}</div>
-      {f'<div style="margin-top:22px;font-weight:600;font-size:30px;line-height:1.36;color:#D5DEE4;text-wrap:balance">{"<br>".join(E(nl(x)) for x in (d["sub"].split("\n") if len(d["sub"]) > 33 else [d["sub"].replace("\n", " · ")]))}</div>' if d.get("sub") else ""}</div>{balk(d["voet"])}</div>'''
+            m = MERKEN.get(a.lower()); vast = f"height:{hg}px;padding:0;overflow:hidden;" + ("border-top:1.5px solid rgba(255,255,255,.17)" if i else ""); ic = min(62, hg - 16); ico = f'<img src="{icoon(m[0])}" style="flex:none;width:{ic}px;height:{ic}px;border-radius:{ic * .24:.0f}px;margin-right:18px;box-shadow:0 0 0 1.5px rgba(255,255,255,.22),0 6px 14px rgba(0,0,0,.3)">' if m else ""
+            if stapel and b: return f'<div style="display:flex;align-items:center;{vast}">{ico}<span style="flex:1;min-width:0"><span style="display:block;font-weight:600;font-size:22px;line-height:1.2;color:#D7E0E7">{E(m[1] if m else a)}</span><b class="p fit" style="display:block;font-size:29px;line-height:1.25;letter-spacing:-.02em;padding-bottom:0;white-space:nowrap;overflow:hidden">{E(nl(b))}</b></span></div>'
+            f = 25 if len(a + b) > 25 else 29
+            return f'<div class="fit"{"" if len(b) > 20 or len(a + b) > 34 else ' data-een="24"'} style="display:flex;align-items:center;justify-content:space-between;gap:18px;{vast};font-size:{f}px;line-height:1.18"><span style="display:flex;align-items:center;{"min-width:0" if " " in a else "flex:none"};font-weight:600;text-wrap:balance;color:{"#E3EAEF" if b and not m else "#fff"}">{ico}{E(m[1] if m else nl(a))}</span>' + (f'<b class="p" style="font-size:1.12em;letter-spacing:-.02em;{"" if len(b) > 20 else "white-space:nowrap;"}text-align:right">{E(nl(b))}</b>' if b else "") + "</div>"
+        vak = '<div style="padding:14px 36px">' + "".join(rij(i, a, b) for i, (a, b) in enumerate(R)) + "</div>"
+    merken = any(a.lower() in MERKEN for a, _ in R); y = round(274 - H_ / 2); t = _tekst(d["kop"]); sub = (d.get("sub") or "").strip()
+    return _blad(_onderwerp(d, t, sub, *d["rijen"]), _kaart(664, y - 2, w, H_, -5, _bg(K)) + _kaart(660, y, w, H_, 2.5, _bg(K, not (d.get("staven") or merken)), vak) + _titel(E(t), 80, 330, 566, "<br>".join(E(nl(x)) for x in (sub.split("\n") if len(sub) > 33 else [sub.replace("\n", " · ")])) if sub else ""), d["voet"])
 
 def kijken(d):
-    """live kijken: als de voorbeschouwing, met in het midden de zender en de aftrap. zender = logo (uri) of leeg, zendertekst, kanaal, boven ("Live op tv"), tijd, voet"""
-    H, A = kl(d)
-    club = lambda x, logo, naam, k: f'''<div class="a" style="left:{x}px;top:118px;width:412px;display:flex;flex-direction:column;align-items:center">
-      {beeld(logo, naam, 226, k)}<div class="p fit" style="width:376px;margin-top:30px;font-size:50px;line-height:1.1;text-align:center;white-space:nowrap;overflow:hidden;color:{letter(k)}" data-twee="40" data-h2="104">{E(naam)}</div></div>'''
-    z = (f'<img src="{E(d["zender"])}" style="height:74px;max-width:{170 if d.get("kanaal") else 230}px;object-fit:contain">' if d.get("zender") else f'<b class="p fit" style="max-width:236px;font-size:32px;white-space:nowrap;overflow:hidden;color:#0A1017">{E(d["zendertekst"])}</b>') + (f'<b class="p" style="font-size:40px;color:#0A1017">{E(d["kanaal"])}</b>' if d.get("zender") and d.get("kanaal") else "")
-    return f'''<div class="k" style="width:1200px;height:630px">
-    {vlak(H, d["hl"], "0 0,672px 0,528px 540px,0 540px", "width:820px;left:-250px;top:-150px")}{vlak(A, d["al"], "672px 0,1200px 0,1200px 540px,528px 540px", "width:820px;right:-250px;top:-150px")}
-    <div class="f" style="clip-path:polygon(669px 0,675px 0,531px 540px,525px 540px);background:#0A1017"></div>
-    {kop(d, 34, H, A)}{club(28, d["hl"], d["h"], H)}{club(760, d["al"], d["a"], A)}
-    <div class="a" style="left:456px;top:124px;width:288px;border-radius:28px;background:#0A1017;padding:20px 14px 14px;display:flex;flex-direction:column;align-items:center"><span style="font-weight:600;font-size:23px;color:#C9D3DB">{E(d["boven"])}</span>
-      <span style="margin-top:12px;width:260px;height:92px;border-radius:18px;background:#fff;display:flex;align-items:center;justify-content:center;gap:10px;overflow:hidden">{z}</span><span class="p" style="margin-top:8px;font-size:76px;line-height:1.16;letter-spacing:-1px">{E(d["tijd"])}</span></div>
-    {balk(d["voet"])}</div>'''
+    """live kijken: hetzelfde avondveld als de voorbeschouwing, met in het midden de zender op een schuine kaart en de aftrap. zender = logo (uri) of leeg, zendertekst, kanaal, boven ("Live op tv"), tijd, voet"""
+    zl = _lees(d.get("zender")); kan = d.get("kanaal") or ""
+    z = (f'<img src="{groter(zl) if punten(zl) else E(zl)}" style="height:84px;max-width:{174 if kan else 244}px;object-fit:contain">' if zl else f'<b class="p fit" data-h="92" style="max-width:262px;font-size:42px;line-height:1.12;letter-spacing:-.02em;text-align:center;padding-bottom:0;text-wrap:balance;color:#0A1017">{E(d["zendertekst"])}</b>') + (f'<b class="p" style="font-size:46px;letter-spacing:-.02em;color:#0A1017">{E(kan)}</b>' if zl and kan else "")
+    mid = f'''<div class="a" style="left:410px;width:380px;top:100px;display:flex;flex-direction:column;align-items:center;text-align:center"><span style="font-weight:700;font-size:28px;text-shadow:0 2px 14px rgba(0,0,0,.7)">{E(d["boven"])}</span>
+      <span style="position:relative;margin-top:20px;width:292px;height:122px"><i class="a" style="inset:0;border-radius:26px;background:linear-gradient(120deg,#22A355,#0F6A31);box-shadow:0 18px 40px rgba(0,0,0,.5);transform:rotate(5deg)"></i><span class="a" style="inset:0;border-radius:26px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.45);transform:rotate(-3deg);display:flex;align-items:center;justify-content:center;gap:12px">{z}</span></span>
+      <span class="p" style="margin-top:22px;font-size:108px;line-height:1.08;letter-spacing:-.045em;white-space:nowrap;text-shadow:0 6px 40px rgba(0,0,0,.6)">{E(d["tijd"])}</span></div>'''
+    return _avond(d, mid, balk(d["voet"]).replace("font-size:19px;color:#A9B7C2", "font-size:21px;color:#A9B7C2"))
 
 
 # ================================================================== Instagram-verhalen (veilige zone 250-1560, link-sticker 1580-1700; bij s_wedstrijd 1670-1800)

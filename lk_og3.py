@@ -38,6 +38,10 @@ def wedstrijd(ctx, cfg):
         "cl": f"https://media.api-sports.io/football/leagues/{lid}.png" if lid else None, "comp": d["comp"], "wanneer": O.wanneer(dt, False), "boven": boven, "zender": O.knip(zl) if zl else "",
         "kanaal": d["kanaal"] if zl else "", "zendertekst": d["zender_tekst"], "tijd": d["tijd"], "voet": d["badge"].replace("● ", "")}))
 
+def _zenders(tv):
+    """["Viaplay", "Viaplay TV", "Viaplay en Prime Video"] -> ["Viaplay", "Prime Video"]: elk merk een keer"""
+    return list(dict.fromkeys(re.sub(r"\s+TV$", "", x.strip()) for t in tv for x in re.split(r" en | & |, ", t) if x.strip()))
+
 def hub(info):
     en = lambda L: ", ".join(L[:-1]) + " en " + L[-1] if len(L) > 1 else "".join(L)
     ronde = (re.findall(r"SPEELRONDE \d+", info.get("eyebrow", "")) or [""])[0].capitalize(); per = info.get("pill", "").lower().replace(" t/m ", " t/m ")
@@ -45,5 +49,5 @@ def hub(info):
         rijen = [(dag[:1].upper() + dag[1:], ", ".join(t.replace("–", "-") for t in tijden)) for dag, tijden in info["dagen"]]; onder = ("Livestream via" if info.get("live_label") else "Live op", info.get("live_op", "").replace(" & ", " en "))
     else:
         tv = [t for t, _ in info.get("chips", []) if not t.endswith(" livestream")]; st = [t[:-11] for t, _ in info.get("chips", []) if t.endswith(" livestream")]
-        rijen = ([("Wedstrijden", str(info["aantal"]))] if info.get("aantal") else []) + ([("Eerste aftrap", info["eerste"])] if info.get("eerste") else []) + ([("Livestream", en(st[:2]))] if st else []); onder = ("Live op", en(tv[:4])) if tv else ("Livestream via", en(st[:3]))
+        rijen = ([("Wedstrijden", str(info["aantal"]))] if info.get("aantal") else []) + ([("Eerste aftrap", info["eerste"])] if info.get("eerste") else []) + ([("Livestream", en(st[:2]))] if st else []); onder = ("Live op", en(_zenders(tv)[:4])) if tv else ("Livestream via", en(st[:3]))
     return _maak(O.tegel({"naam": f"{info['comp']} op tv", "sub": " · ".join(x for x in (ronde, per) if x), "rijen": rijen, "logo": _uri(info.get("logo")), "onder": onder, "voet": "bet-experts.nl/live-kijken"}))
