@@ -1,46 +1,6 @@
 {
-"bijgewerkt": "2027-01-01T17:37:15.880976+00:00",
+"bijgewerkt": "2027-01-01T20:08:43.977037+00:00",
 "uitzendingen": [
-{
-"ko": "2027-01-01T15:00:00+00:00",
-"titel": "Accrington ST – Shrewsbury",
-"comp": "League Two",
-"sport": "voetbal",
-"zenders": [
-"Viaplay"
-],
-"streams": [],
-"url": null,
-"h": "1360",
-"a": "1352"
-},
-{
-"ko": "2027-01-01T15:00:00+00:00",
-"titel": "Wrexham – Bolton",
-"comp": "EFL Championship",
-"sport": "voetbal",
-"zenders": [
-"Viaplay TV",
-"Viaplay"
-],
-"streams": [],
-"url": null,
-"h": "1837",
-"a": "68"
-},
-{
-"ko": "2027-01-01T16:30:00+00:00",
-"titel": "Al-Nassr – Al-Hilal Saudi FC",
-"comp": "Saudi Pro League",
-"sport": "voetbal",
-"zenders": [
-"OneFootball"
-],
-"streams": [],
-"url": null,
-"h": "2939",
-"a": "2932"
-},
 {
 "ko": "2027-01-01T17:30:00+00:00",
 "titel": "Burnley – Sheffield Utd",
