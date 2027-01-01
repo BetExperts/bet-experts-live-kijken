@@ -252,7 +252,7 @@
     "date": "2027-01-04",
     "league": "la-liga",
     "hub": true,
-    "sig": "c79ae186aaf0e7fa5a1603a08efecb39",
+    "sig": "8cfabdf0e29c50be3ab8b5e04b8ad8f9",
     "pairs": [
       [
         "530",
@@ -316,7 +316,7 @@
     "date": "2027-01-03",
     "league": "serie-a",
     "hub": true,
-    "sig": "676f471f6774f1d11c35b14a323fc4ad",
+    "sig": "ace120fbe16b1365c1b842e876062b8f",
     "pairs": [
       [
         "490",
@@ -380,7 +380,7 @@
     "date": "2027-01-03",
     "league": "ligue-1",
     "hub": true,
-    "sig": "ed97e451d389eaa6f919cc125ccf27f8",
+    "sig": "36b78ada78cd6da109d45d0c0b035a3e",
     "pairs": [
       [
         "106",
@@ -439,7 +439,7 @@
     "date": "2027-01-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "48dded0a7480d2e8ca87a44ea0485168",
+    "sig": "48288b263ae6d3c5a21c0af470e4a0f1",
     "pairs": [
       [
         "45",
