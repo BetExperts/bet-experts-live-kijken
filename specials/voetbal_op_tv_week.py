@@ -76,6 +76,16 @@ def haal(dagen=8):
             uit.append({"lokaal": lk_build._local(iso), "comp": lg["naam"], "zender": zender,
                         "home": _naam(f["teams"]["home"]["name"]), "away": _naam(f["teams"]["away"]["name"]),
                         "id": fi.get("id"), "gratis": bool(eigen.get("gratis"))})
+    # duels uit het weekschema dat Jasper aanlevert, in competities die niet in LEAGUES staan (FA Cup, Copa del Rey, Ligue 2, oefenduels); 2-1-2027
+    import json
+    heb = {str(r["id"]) for r in uit}; AMS = lk_build._local("2027-01-02T12:00:00+00:00").tzinfo
+    for fid, e in json.load(open(os.path.join(HIER, "..", "data", "tv_wedstrijden.json"), encoding="utf-8")).items():
+        if fid in heb or not isinstance(e, dict) or not (e.get("aftrap") and e.get("tv") and e.get("comp") and " - " in e.get("wedstrijd", "")):
+            continue
+        lok = datetime.fromisoformat(e["aftrap"]).replace(tzinfo=AMS)
+        if nu <= lok <= eind:
+            h, a = e["wedstrijd"].split(" - ", 1)
+            uit.append({"lokaal": lok, "comp": e["comp"], "zender": e["tv"], "home": h, "away": a, "id": int(fid), "gratis": False})
     uit.sort(key=lambda r: (r["lokaal"], r["comp"], r["home"]))
     return uit
 
