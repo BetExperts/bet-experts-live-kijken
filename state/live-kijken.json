@@ -252,8 +252,13 @@
     "date": "2027-01-04",
     "league": "la-liga",
     "hub": true,
-    "sig": "bee16aad7c1a4d7ee18886ea6301a87a",
+    "sig": "13e10e98ead88b127ae94eed4c6bc452",
     "pairs": [
+      [
+        "530",
+        "728",
+        "2027-01-02"
+      ],
       [
         "532",
         "539",
@@ -434,7 +439,7 @@
     "date": "2027-01-03",
     "league": "premier-league",
     "hub": true,
-    "sig": "f1f0234e6366bcdf0e36ffa41ddd57d6",
+    "sig": "f9d8ce3f9d36f7a52142826fb98d2134",
     "pairs": [
       [
         "45",
