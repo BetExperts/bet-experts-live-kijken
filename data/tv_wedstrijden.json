@@ -4987,5 +4987,797 @@
    96,
    77
   ]
+ },
+ "1550252": {
+  "wedstrijd": "Inter - Sassuolo",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T12:30",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   505,
+   488
+  ]
+ },
+ "1570512": {
+  "wedstrijd": "Villarreal - Sevilla",
+  "tv": "Ziggo Sport en Ziggo Sport 4",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T14:00",
+  "comp": "La Liga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   533,
+   536
+  ]
+ },
+ "1557551": {
+  "wedstrijd": "Chelsea - Newcastle",
+  "tv": "Viaplay",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T15:00",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   49,
+   34
+  ]
+ },
+ "1550250": {
+  "wedstrijd": "Como - Lecce",
+  "tv": "Ziggo Sport 2",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T15:00",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   895,
+   867
+  ]
+ },
+ "1552856": {
+  "wedstrijd": "Le Mans - Lyon",
+  "tv": "Viaplay TV en Viaplay",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T15:00",
+  "comp": "Ligue 1",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   1298,
+   80
+  ]
+ },
+ "1550256": {
+  "wedstrijd": "Udinese - Atalanta",
+  "tv": "Ziggo Sport 3",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T15:00",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   494,
+   499
+  ]
+ },
+ "1570510": {
+  "wedstrijd": "Real Madrid - Getafe",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T16:15",
+  "comp": "La Liga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   541,
+   546
+  ]
+ },
+ "1552857": {
+  "wedstrijd": "Lille - Strasbourg",
+  "tv": "Viaplay TV en Viaplay",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T17:15",
+  "comp": "Ligue 1",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   79,
+   95
+  ]
+ },
+ "1552860": {
+  "wedstrijd": "Paris FC - Le Havre",
+  "tv": "Viaplay",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T17:15",
+  "comp": "Ligue 1",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   114,
+   111
+  ]
+ },
+ "1557554": {
+  "wedstrijd": "Manchester City - Tottenham",
+  "tv": "Viaplay",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T17:30",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   50,
+   47
+  ]
+ },
+ "1550254": {
+  "wedstrijd": "Parma - Napoli",
+  "tv": "Ziggo Sport 2",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T18:00",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   523,
+   492
+  ]
+ },
+ "1570508": {
+  "wedstrijd": "Racing Santander - Athletic Club",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T18:30",
+  "comp": "La Liga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   4665,
+   531
+  ]
+ },
+ "1550248": {
+  "wedstrijd": "Bologna - Juventus",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T20:45",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   500,
+   496
+  ]
+ },
+ "1552863": {
+  "wedstrijd": "Lens - Paris Saint Germain",
+  "tv": "Viaplay TV en Viaplay",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T20:45",
+  "comp": "Ligue 1",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   116,
+   85
+  ]
+ },
+ "1570504": {
+  "wedstrijd": "Celta Vigo - Deportivo La Coruna",
+  "tv": "Ziggo Sport 2",
+  "datum": "2027-01-03",
+  "aftrap": "2027-01-03T21:00",
+  "comp": "La Liga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   538,
+   544
+  ]
+ },
+ "1552558": {
+  "wedstrijd": "Annecy - Saint Etienne",
+  "tv": "Viaplay",
+  "datum": "2027-01-04",
+  "aftrap": "2027-01-04T20:45",
+  "comp": "Ligue 2",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   3012,
+   1063
+  ]
+ },
+ "1570503": {
+  "wedstrijd": "Real Betis - Alaves",
+  "tv": "Ziggo Sport en Ziggo Sport 2",
+  "datum": "2027-01-04",
+  "aftrap": "2027-01-04T21:00",
+  "comp": "La Liga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   543,
+   542
+  ]
+ },
+ "1550266": {
+  "wedstrijd": "Venezia - AS Roma",
+  "tv": "Ziggo Sport 2",
+  "datum": "2027-01-05",
+  "aftrap": "2027-01-05T18:30",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   517,
+   497
+  ]
+ },
+ "1557557": {
+  "wedstrijd": "Arsenal - Brentford",
+  "tv": "Viaplay",
+  "datum": "2027-01-05",
+  "aftrap": "2027-01-05T20:30",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   42,
+   55
+  ]
+ },
+ "1557560": {
+  "wedstrijd": "Everton - Aston Villa",
+  "tv": "Viaplay TV en Viaplay",
+  "datum": "2027-01-05",
+  "aftrap": "2027-01-05T20:30",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   45,
+   66
+  ]
+ },
+ "1557565": {
+  "wedstrijd": "Nottingham Forest - Hull City",
+  "tv": "Viaplay",
+  "datum": "2027-01-05",
+  "aftrap": "2027-01-05T20:30",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   65,
+   64
+  ]
+ },
+ "1550257": {
+  "wedstrijd": "AC Milan - Fiorentina",
+  "tv": "Ziggo Sport en Ziggo Sport 5",
+  "datum": "2027-01-05",
+  "aftrap": "2027-01-05T20:45",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   489,
+   502
+  ]
+ },
+ "1659889": {
+  "wedstrijd": "Rayo Majadahonda - Atletico Madrid",
+  "tv": "Ziggo Sport en Ziggo Sport 2",
+  "datum": "2027-01-05",
+  "aftrap": "2027-01-05T21:00",
+  "comp": "Copa del Rey",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   861,
+   530
+  ]
+ },
+ "1557566": {
+  "wedstrijd": "Sunderland - Liverpool",
+  "tv": "Prime Video",
+  "datum": "2027-01-05",
+  "aftrap": "2027-01-05T21:15",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   746,
+   40
+  ]
+ },
+ "1550261": {
+  "wedstrijd": "Juventus - Torino",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-06",
+  "aftrap": "2027-01-06T12:30",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   496,
+   503
+  ]
+ },
+ "1550259": {
+  "wedstrijd": "Frosinone - Bologna",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-06",
+  "aftrap": "2027-01-06T15:00",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   512,
+   500
+  ]
+ },
+ "1550258": {
+  "wedstrijd": "Atalanta - Como",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-06",
+  "aftrap": "2027-01-06T18:00",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   499,
+   895
+  ]
+ },
+ "1659885": {
+  "wedstrijd": "Athletic Club - Deportivo La Coruna",
+  "tv": "Ziggo Sport 2",
+  "datum": "2027-01-06",
+  "aftrap": "2027-01-06T18:45",
+  "comp": "Copa del Rey",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   531,
+   544
+  ]
+ },
+ "1557559": {
+  "wedstrijd": "Crystal Palace - Chelsea",
+  "tv": "Viaplay",
+  "datum": "2027-01-06",
+  "aftrap": "2027-01-06T20:30",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   52,
+   49
+  ]
+ },
+ "1557561": {
+  "wedstrijd": "Fulham - Tottenham",
+  "tv": "Viaplay",
+  "datum": "2027-01-06",
+  "aftrap": "2027-01-06T20:30",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   36,
+   47
+  ]
+ },
+ "1557562": {
+  "wedstrijd": "Ipswich - Coventry",
+  "tv": "Viaplay TV en Viaplay",
+  "datum": "2027-01-06",
+  "aftrap": "2027-01-06T20:30",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   57,
+   1346
+  ]
+ },
+ "1550262": {
+  "wedstrijd": "Lazio - Inter",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-06",
+  "aftrap": "2027-01-06T20:45",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   487,
+   505
+  ]
+ },
+ "1659887": {
+  "wedstrijd": "Europa Fc - Real Madrid",
+  "tv": "Ziggo Sport en Ziggo Sport 2 en Ziggo Sport 3",
+  "datum": "2027-01-06",
+  "aftrap": "2027-01-06T21:00",
+  "comp": "Copa del Rey",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   593,
+   541
+  ]
+ },
+ "1557563": {
+  "wedstrijd": "Leeds - Manchester City",
+  "tv": "Viaplay",
+  "datum": "2027-01-06",
+  "aftrap": "2027-01-06T21:15",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   63,
+   50
+  ]
+ },
+ "1603131": {
+  "wedstrijd": "Al Kholood - Al-Ittihad FC",
+  "tv": "OneFootball",
+  "datum": "2027-01-07",
+  "aftrap": "2027-01-07T16:10",
+  "comp": "Saudi Pro League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   10509,
+   2938
+  ]
+ },
+ "1603127": {
+  "wedstrijd": "Al-Fateh - Al-Nassr",
+  "tv": "OneFootball",
+  "datum": "2027-01-07",
+  "aftrap": "2027-01-07T17:30",
+  "comp": "Saudi Pro League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   2931,
+   2939
+  ]
+ },
+ "1550265": {
+  "wedstrijd": "Sassuolo - Udinese",
+  "tv": "Ziggo Sport 2",
+  "datum": "2027-01-07",
+  "aftrap": "2027-01-07T18:30",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   488,
+   494
+  ]
+ },
+ "1659886": {
+  "wedstrijd": "Castellón - Real Betis",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-07",
+  "aftrap": "2027-01-07T19:00",
+  "comp": "Copa del Rey",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   5254,
+   543
+  ]
+ },
+ "1550264": {
+  "wedstrijd": "Napoli - Cagliari",
+  "tv": "Ziggo Sport 2",
+  "datum": "2027-01-07",
+  "aftrap": "2027-01-07T20:45",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   492,
+   490
+  ]
+ },
+ "1557564": {
+  "wedstrijd": "Manchester United - Newcastle",
+  "tv": "Viaplay",
+  "datum": "2027-01-07",
+  "aftrap": "2027-01-07T21:00",
+  "comp": "Premier League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   33,
+   34
+  ]
+ },
+ "1659888": {
+  "wedstrijd": "Sporting Gijon - Barcelona",
+  "tv": "Ziggo Sport en Ziggo Sport 3",
+  "datum": "2027-01-07",
+  "aftrap": "2027-01-07T21:00",
+  "comp": "Copa del Rey",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   731,
+   529
+  ]
+ },
+ "1659891": {
+  "wedstrijd": "Valencia - Alaves",
+  "tv": "Ziggo Sport 5",
+  "datum": "2027-01-07",
+  "aftrap": "2027-01-07T21:00",
+  "comp": "Copa del Rey",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   532,
+   542
+  ]
+ },
+ "1603126": {
+  "wedstrijd": "Al-Faisaly FC - Al-Hilal Saudi FC",
+  "tv": "OneFootball",
+  "datum": "2027-01-08",
+  "aftrap": "2027-01-08T14:35",
+  "comp": "Saudi Pro League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   2930,
+   2932
+  ]
+ },
+ "1603125": {
+  "wedstrijd": "Al-Ahli Jeddah - Al Diriyah",
+  "tv": "OneFootball",
+  "datum": "2027-01-08",
+  "aftrap": "2027-01-08T18:00",
+  "comp": "Saudi Pro League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   2929,
+   26738
+  ]
+ },
+ "1552270": {
+  "wedstrijd": "Twente - Fortuna Sittard",
+  "tv": "ESPN 2",
+  "datum": "2027-01-08",
+  "aftrap": "2027-01-08T20:00",
+  "comp": "Eredivisie",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   415,
+   205
+  ]
+ },
+ "1575266": {
+  "wedstrijd": "Borussia Dortmund - FSV Mainz 05",
+  "tv": "Viaplay TV en Viaplay",
+  "datum": "2027-01-08",
+  "aftrap": "2027-01-08T20:30",
+  "comp": "Bundesliga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   165,
+   164
+  ]
+ },
+ "1654648": {
+  "wedstrijd": "Southampton - Millwall",
+  "tv": "Viaplay",
+  "datum": "2027-01-08",
+  "aftrap": "2027-01-08T20:30",
+  "comp": "FA Cup",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   41,
+   58
+  ]
+ },
+ "1654651": {
+  "wedstrijd": "Wolves - Everton",
+  "tv": "Viaplay",
+  "datum": "2027-01-08",
+  "aftrap": "2027-01-08T20:30",
+  "comp": "FA Cup",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   39,
+   45
+  ]
+ },
+ "1654626": {
+  "wedstrijd": "Bradford - Arsenal",
+  "tv": "Viaplay",
+  "datum": "2027-01-08",
+  "aftrap": "2027-01-08T20:45",
+  "comp": "FA Cup",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   1343,
+   42
+  ]
+ },
+ "1570517": {
+  "wedstrijd": "Elche - Getafe",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-08",
+  "aftrap": "2027-01-08T21:00",
+  "comp": "La Liga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   797,
+   546
+  ]
+ },
+ "1570515": {
+  "wedstrijd": "Atletico Madrid - Racing Santander",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T14:00",
+  "comp": "La Liga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   530,
+   4665
+  ]
+ },
+ "1550273": {
+  "wedstrijd": "Monza - Frosinone",
+  "tv": "Ziggo Sport 2",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T15:00",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   1579,
+   512
+  ]
+ },
+ "1575267": {
+  "wedstrijd": "VfB Stuttgart - FC Augsburg",
+  "tv": "Viaplay",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T15:30",
+  "comp": "Bundesliga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   172,
+   170
+  ]
+ },
+ "1570516": {
+  "wedstrijd": "Deportivo La Coruna - Rayo Vallecano",
+  "tv": "Ziggo Sport 3",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T16:15",
+  "comp": "La Liga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   544,
+   728
+  ]
+ },
+ "1551941": {
+  "wedstrijd": "Emmen - Waalwijk",
+  "tv": "ESPN",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T16:30",
+  "comp": "Keuken Kampioen Divisie",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   208,
+   417
+  ]
+ },
+ "1552271": {
+  "wedstrijd": "Sparta Rotterdam - Excelsior",
+  "tv": "ESPN 2",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T16:30",
+  "comp": "Eredivisie",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   426,
+   196
+  ]
+ },
+ "1603132": {
+  "wedstrijd": "Al-Qadisiyah FC - Al Shabab",
+  "tv": "OneFootball",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T17:30",
+  "comp": "Saudi Pro League",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   2933,
+   2940
+  ]
+ },
+ "1550267": {
+  "wedstrijd": "AS Roma - AC Milan",
+  "tv": "Ziggo Sport 2",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T18:00",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   497,
+   489
+  ]
+ },
+ "1552272": {
+  "wedstrijd": "PEC Zwolle - Utrecht",
+  "tv": "ESPN 3",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T18:45",
+  "comp": "Eredivisie",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   193,
+   207
+  ]
+ },
+ "1552273": {
+  "wedstrijd": "Willem II - Ajax",
+  "tv": "ESPN",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T20:00",
+  "comp": "Eredivisie",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   195,
+   194
+  ]
+ },
+ "1550268": {
+  "wedstrijd": "Bologna - Genoa",
+  "tv": "Ziggo Sport 2",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T20:45",
+  "comp": "Serie A",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   500,
+   495
+  ]
+ },
+ "1654632": {
+  "wedstrijd": "Exeter City - Manchester City",
+  "tv": "Viaplay TV",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T21:00",
+  "comp": "FA Cup",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   1364,
+   50
+  ]
+ },
+ "1570520": {
+  "wedstrijd": "Real Madrid - Levante",
+  "tv": "Ziggo Sport en Ziggo Sport 3",
+  "datum": "2027-01-09",
+  "aftrap": "2027-01-09T21:00",
+  "comp": "La Liga",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   541,
+   539
+  ]
+ },
+ "1649434": {
+  "wedstrijd": "Galatasaray - Konyaspor",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-04",
+  "aftrap": "2027-01-04T18:30",
+  "comp": "Turkse Supercup",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   645,
+   607
+  ]
+ },
+ "1668738": {
+  "wedstrijd": "Bayern München - Ajax",
+  "tv": "Ziggo Sport",
+  "datum": "2027-01-05",
+  "aftrap": "2027-01-05T18:15",
+  "comp": "Oefenwedstrijd",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   157,
+   194
+  ]
+ },
+ "1649435": {
+  "wedstrijd": "Trabzonspor - Fenerbahçe",
+  "tv": "Ziggo Sport 3",
+  "datum": "2027-01-05",
+  "aftrap": "2027-01-05T18:30",
+  "comp": "Turkse Supercup",
+  "bron": "weekgids tv_schema_week01 (Jasper)",
+  "teams": [
+   998,
+   611
+  ]
  }
 }

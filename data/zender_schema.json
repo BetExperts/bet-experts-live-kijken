@@ -1,5 +1,5 @@
 {
-"bijgewerkt": "2027-01-02T10:02:47.739496+00:00",
+"bijgewerkt": "2027-01-02T10:59:43.207547+00:00",
 "uitzendingen": [
 {
 "ko": "2027-01-02T11:30:00+00:00",
@@ -289,6 +289,878 @@
 "url": null,
 "h": "96",
 "a": "77"
+},
+{
+"ko": "2027-01-03T11:30:00+00:00",
+"titel": "Inter – Sassuolo",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "505",
+"a": "488"
+},
+{
+"ko": "2027-01-03T13:00:00+00:00",
+"titel": "Villarreal – Sevilla",
+"comp": "La Liga",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1",
+"Ziggo Sport 4"
+],
+"streams": [],
+"url": null,
+"h": "533",
+"a": "536"
+},
+{
+"ko": "2027-01-03T14:00:00+00:00",
+"titel": "Chelsea – Newcastle",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "49",
+"a": "34"
+},
+{
+"ko": "2027-01-03T14:00:00+00:00",
+"titel": "Como – Lecce",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "895",
+"a": "867"
+},
+{
+"ko": "2027-01-03T14:00:00+00:00",
+"titel": "Le Mans – Lyon",
+"comp": "Ligue 1",
+"sport": "voetbal",
+"zenders": [
+"Viaplay TV",
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "1298",
+"a": "80"
+},
+{
+"ko": "2027-01-03T14:00:00+00:00",
+"titel": "Udinese – Atalanta",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 3"
+],
+"streams": [],
+"url": null,
+"h": "494",
+"a": "499"
+},
+{
+"ko": "2027-01-03T15:15:00+00:00",
+"titel": "Real Madrid – Getafe",
+"comp": "La Liga",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "541",
+"a": "546"
+},
+{
+"ko": "2027-01-03T16:15:00+00:00",
+"titel": "Lille – Strasbourg",
+"comp": "Ligue 1",
+"sport": "voetbal",
+"zenders": [
+"Viaplay TV",
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "79",
+"a": "95"
+},
+{
+"ko": "2027-01-03T16:15:00+00:00",
+"titel": "Paris FC – Le Havre",
+"comp": "Ligue 1",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "114",
+"a": "111"
+},
+{
+"ko": "2027-01-03T16:30:00+00:00",
+"titel": "Manchester City – Tottenham",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "50",
+"a": "47"
+},
+{
+"ko": "2027-01-03T17:00:00+00:00",
+"titel": "Parma – Napoli",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "523",
+"a": "492"
+},
+{
+"ko": "2027-01-03T17:30:00+00:00",
+"titel": "Racing Santander – Athletic Club",
+"comp": "La Liga",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "4665",
+"a": "531"
+},
+{
+"ko": "2027-01-03T19:45:00+00:00",
+"titel": "Bologna – Juventus",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "500",
+"a": "496"
+},
+{
+"ko": "2027-01-03T19:45:00+00:00",
+"titel": "Lens – Paris Saint Germain",
+"comp": "Ligue 1",
+"sport": "voetbal",
+"zenders": [
+"Viaplay TV",
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "116",
+"a": "85"
+},
+{
+"ko": "2027-01-03T20:00:00+00:00",
+"titel": "Celta Vigo – Deportivo La Coruna",
+"comp": "La Liga",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "538",
+"a": "544"
+},
+{
+"ko": "2027-01-04T17:30:00+00:00",
+"titel": "Galatasaray – Konyaspor",
+"comp": "Turkse Supercup",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "645",
+"a": "607"
+},
+{
+"ko": "2027-01-04T19:45:00+00:00",
+"titel": "Annecy – Saint Etienne",
+"comp": "Ligue 2",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "3012",
+"a": "1063"
+},
+{
+"ko": "2027-01-04T20:00:00+00:00",
+"titel": "Real Betis – Alaves",
+"comp": "La Liga",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1",
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "543",
+"a": "542"
+},
+{
+"ko": "2027-01-05T17:15:00+00:00",
+"titel": "Bayern München – Ajax",
+"comp": "Oefenwedstrijd",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "157",
+"a": "194"
+},
+{
+"ko": "2027-01-05T17:30:00+00:00",
+"titel": "Venezia – AS Roma",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "517",
+"a": "497"
+},
+{
+"ko": "2027-01-05T17:30:00+00:00",
+"titel": "Trabzonspor – Fenerbahçe",
+"comp": "Turkse Supercup",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 3"
+],
+"streams": [],
+"url": null,
+"h": "998",
+"a": "611"
+},
+{
+"ko": "2027-01-05T19:30:00+00:00",
+"titel": "Arsenal – Brentford",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "42",
+"a": "55"
+},
+{
+"ko": "2027-01-05T19:30:00+00:00",
+"titel": "Everton – Aston Villa",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Viaplay TV",
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "45",
+"a": "66"
+},
+{
+"ko": "2027-01-05T19:30:00+00:00",
+"titel": "Nottingham Forest – Hull City",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "65",
+"a": "64"
+},
+{
+"ko": "2027-01-05T19:45:00+00:00",
+"titel": "AC Milan – Fiorentina",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1",
+"Ziggo Sport 5"
+],
+"streams": [],
+"url": null,
+"h": "489",
+"a": "502"
+},
+{
+"ko": "2027-01-05T20:00:00+00:00",
+"titel": "Rayo Majadahonda – Atletico Madrid",
+"comp": "Copa del Rey",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1",
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "861",
+"a": "530"
+},
+{
+"ko": "2027-01-05T20:15:00+00:00",
+"titel": "Sunderland – Liverpool",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Prime Video"
+],
+"streams": [],
+"url": null,
+"h": "746",
+"a": "40"
+},
+{
+"ko": "2027-01-06T11:30:00+00:00",
+"titel": "Juventus – Torino",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "496",
+"a": "503"
+},
+{
+"ko": "2027-01-06T14:00:00+00:00",
+"titel": "Frosinone – Bologna",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "512",
+"a": "500"
+},
+{
+"ko": "2027-01-06T17:00:00+00:00",
+"titel": "Atalanta – Como",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "499",
+"a": "895"
+},
+{
+"ko": "2027-01-06T17:45:00+00:00",
+"titel": "Athletic Club – Deportivo La Coruna",
+"comp": "Copa del Rey",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "531",
+"a": "544"
+},
+{
+"ko": "2027-01-06T19:30:00+00:00",
+"titel": "Crystal Palace – Chelsea",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "52",
+"a": "49"
+},
+{
+"ko": "2027-01-06T19:30:00+00:00",
+"titel": "Fulham – Tottenham",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "36",
+"a": "47"
+},
+{
+"ko": "2027-01-06T19:30:00+00:00",
+"titel": "Ipswich – Coventry",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Viaplay TV",
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "57",
+"a": "1346"
+},
+{
+"ko": "2027-01-06T19:45:00+00:00",
+"titel": "Lazio – Inter",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "487",
+"a": "505"
+},
+{
+"ko": "2027-01-06T20:00:00+00:00",
+"titel": "Europa Fc – Real Madrid",
+"comp": "Copa del Rey",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1",
+"Ziggo Sport 2",
+"Ziggo Sport 3"
+],
+"streams": [],
+"url": null,
+"h": "593",
+"a": "541"
+},
+{
+"ko": "2027-01-06T20:15:00+00:00",
+"titel": "Leeds – Manchester City",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "63",
+"a": "50"
+},
+{
+"ko": "2027-01-07T15:10:00+00:00",
+"titel": "Al Kholood – Al-Ittihad FC",
+"comp": "Saudi Pro League",
+"sport": "voetbal",
+"zenders": [
+"OneFootball"
+],
+"streams": [],
+"url": null,
+"h": "10509",
+"a": "2938"
+},
+{
+"ko": "2027-01-07T16:30:00+00:00",
+"titel": "Al-Fateh – Al-Nassr",
+"comp": "Saudi Pro League",
+"sport": "voetbal",
+"zenders": [
+"OneFootball"
+],
+"streams": [],
+"url": null,
+"h": "2931",
+"a": "2939"
+},
+{
+"ko": "2027-01-07T17:30:00+00:00",
+"titel": "Sassuolo – Udinese",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "488",
+"a": "494"
+},
+{
+"ko": "2027-01-07T18:00:00+00:00",
+"titel": "Castellón – Real Betis",
+"comp": "Copa del Rey",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "5254",
+"a": "543"
+},
+{
+"ko": "2027-01-07T19:45:00+00:00",
+"titel": "Napoli – Cagliari",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "492",
+"a": "490"
+},
+{
+"ko": "2027-01-07T20:00:00+00:00",
+"titel": "Manchester United – Newcastle",
+"comp": "Premier League",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "33",
+"a": "34"
+},
+{
+"ko": "2027-01-07T20:00:00+00:00",
+"titel": "Sporting Gijon – Barcelona",
+"comp": "Copa del Rey",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1",
+"Ziggo Sport 3"
+],
+"streams": [],
+"url": null,
+"h": "731",
+"a": "529"
+},
+{
+"ko": "2027-01-07T20:00:00+00:00",
+"titel": "Valencia – Alaves",
+"comp": "Copa del Rey",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 5"
+],
+"streams": [],
+"url": null,
+"h": "532",
+"a": "542"
+},
+{
+"ko": "2027-01-08T13:35:00+00:00",
+"titel": "Al-Faisaly FC – Al-Hilal Saudi FC",
+"comp": "Saudi Pro League",
+"sport": "voetbal",
+"zenders": [
+"OneFootball"
+],
+"streams": [],
+"url": null,
+"h": "2930",
+"a": "2932"
+},
+{
+"ko": "2027-01-08T17:00:00+00:00",
+"titel": "Al-Ahli Jeddah – Al Diriyah",
+"comp": "Saudi Pro League",
+"sport": "voetbal",
+"zenders": [
+"OneFootball"
+],
+"streams": [],
+"url": null,
+"h": "2929",
+"a": "26738"
+},
+{
+"ko": "2027-01-08T19:00:00+00:00",
+"titel": "Twente – Fortuna Sittard",
+"comp": "Eredivisie",
+"sport": "voetbal",
+"zenders": [
+"ESPN 2"
+],
+"streams": [],
+"url": null,
+"h": "415",
+"a": "205"
+},
+{
+"ko": "2027-01-08T19:30:00+00:00",
+"titel": "Borussia Dortmund – FSV Mainz 05",
+"comp": "Bundesliga",
+"sport": "voetbal",
+"zenders": [
+"Viaplay TV",
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "165",
+"a": "164"
+},
+{
+"ko": "2027-01-08T19:30:00+00:00",
+"titel": "Southampton – Millwall",
+"comp": "FA Cup",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "41",
+"a": "58"
+},
+{
+"ko": "2027-01-08T19:30:00+00:00",
+"titel": "Wolves – Everton",
+"comp": "FA Cup",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "39",
+"a": "45"
+},
+{
+"ko": "2027-01-08T19:45:00+00:00",
+"titel": "Bradford – Arsenal",
+"comp": "FA Cup",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "1343",
+"a": "42"
+},
+{
+"ko": "2027-01-08T20:00:00+00:00",
+"titel": "Elche – Getafe",
+"comp": "La Liga",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "797",
+"a": "546"
+},
+{
+"ko": "2027-01-09T13:00:00+00:00",
+"titel": "Atletico Madrid – Racing Santander",
+"comp": "La Liga",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1"
+],
+"streams": [],
+"url": null,
+"h": "530",
+"a": "4665"
+},
+{
+"ko": "2027-01-09T14:00:00+00:00",
+"titel": "Monza – Frosinone",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "1579",
+"a": "512"
+},
+{
+"ko": "2027-01-09T14:30:00+00:00",
+"titel": "VfB Stuttgart – FC Augsburg",
+"comp": "Bundesliga",
+"sport": "voetbal",
+"zenders": [
+"Viaplay"
+],
+"streams": [],
+"url": null,
+"h": "172",
+"a": "170"
+},
+{
+"ko": "2027-01-09T15:15:00+00:00",
+"titel": "Deportivo La Coruna – Rayo Vallecano",
+"comp": "La Liga",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 3"
+],
+"streams": [],
+"url": null,
+"h": "544",
+"a": "728"
+},
+{
+"ko": "2027-01-09T15:30:00+00:00",
+"titel": "Emmen – Waalwijk",
+"comp": "Keuken Kampioen Divisie",
+"sport": "voetbal",
+"zenders": [
+"ESPN 1"
+],
+"streams": [],
+"url": null,
+"h": "208",
+"a": "417"
+},
+{
+"ko": "2027-01-09T15:30:00+00:00",
+"titel": "Sparta Rotterdam – Excelsior",
+"comp": "Eredivisie",
+"sport": "voetbal",
+"zenders": [
+"ESPN 2"
+],
+"streams": [],
+"url": null,
+"h": "426",
+"a": "196"
+},
+{
+"ko": "2027-01-09T16:30:00+00:00",
+"titel": "Al-Qadisiyah FC – Al Shabab",
+"comp": "Saudi Pro League",
+"sport": "voetbal",
+"zenders": [
+"OneFootball"
+],
+"streams": [],
+"url": null,
+"h": "2933",
+"a": "2940"
+},
+{
+"ko": "2027-01-09T17:00:00+00:00",
+"titel": "AS Roma – AC Milan",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "497",
+"a": "489"
+},
+{
+"ko": "2027-01-09T17:45:00+00:00",
+"titel": "PEC Zwolle – Utrecht",
+"comp": "Eredivisie",
+"sport": "voetbal",
+"zenders": [
+"ESPN 3"
+],
+"streams": [],
+"url": null,
+"h": "193",
+"a": "207"
+},
+{
+"ko": "2027-01-09T19:00:00+00:00",
+"titel": "Willem II – Ajax",
+"comp": "Eredivisie",
+"sport": "voetbal",
+"zenders": [
+"ESPN 1"
+],
+"streams": [],
+"url": null,
+"h": "195",
+"a": "194"
+},
+{
+"ko": "2027-01-09T19:45:00+00:00",
+"titel": "Bologna – Genoa",
+"comp": "Serie A",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 2"
+],
+"streams": [],
+"url": null,
+"h": "500",
+"a": "495"
+},
+{
+"ko": "2027-01-09T20:00:00+00:00",
+"titel": "Exeter City – Manchester City",
+"comp": "FA Cup",
+"sport": "voetbal",
+"zenders": [
+"Viaplay TV"
+],
+"streams": [],
+"url": null,
+"h": "1364",
+"a": "50"
+},
+{
+"ko": "2027-01-09T20:00:00+00:00",
+"titel": "Real Madrid – Levante",
+"comp": "La Liga",
+"sport": "voetbal",
+"zenders": [
+"Ziggo Sport 1",
+"Ziggo Sport 3"
+],
+"streams": [],
+"url": null,
+"h": "541",
+"a": "539"
 }
 ]
 }
