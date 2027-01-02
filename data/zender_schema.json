@@ -1,58 +1,6 @@
 {
-"bijgewerkt": "2027-01-02T18:14:16.867093+00:00",
+"bijgewerkt": "2027-01-02T20:18:01.004752+00:00",
 "uitzendingen": [
-{
-"ko": "2027-01-02T15:15:00+00:00",
-"titel": "Levante – Valencia",
-"comp": "La Liga",
-"sport": "voetbal",
-"zenders": [
-"Ziggo Sport 3"
-],
-"streams": [],
-"url": null,
-"h": "539",
-"a": "532"
-},
-{
-"ko": "2027-01-02T16:00:00+00:00",
-"titel": "Stade Brestois 29 – Marseille",
-"comp": "Ligue 1",
-"sport": "voetbal",
-"zenders": [
-"Viaplay"
-],
-"streams": [],
-"url": null,
-"h": "106",
-"a": "81"
-},
-{
-"ko": "2027-01-02T16:30:00+00:00",
-"titel": "Al-Qadisiyah FC – Al Khaleej Saihat",
-"comp": "Saudi Pro League",
-"sport": "voetbal",
-"zenders": [
-"OneFootball"
-],
-"streams": [],
-"url": null,
-"h": "2933",
-"a": "2928"
-},
-{
-"ko": "2027-01-02T17:00:00+00:00",
-"titel": "AS Roma – Frosinone",
-"comp": "Serie A",
-"sport": "voetbal",
-"zenders": [
-"Ziggo Sport 1"
-],
-"streams": [],
-"url": null,
-"h": "497",
-"a": "512"
-},
 {
 "ko": "2027-01-02T17:30:00+00:00",
 "titel": "Bournemouth – Aston Villa",
