@@ -280,10 +280,64 @@ def _duel(d, midden):
     gelijk = f'<div class="a" style="left:410px;width:380px;top:{T + L + 10}px;height:94px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:30px;color:#D3DCE3">Gelijkspel</div>' + oddje(410, 380, Q[1]) if Q else ""
     return f'''<div class="k" style="width:1200px;height:630px;background:{_gloed(h, a)}">{boven}{club(56, d["hl"], d["h"], h, Q and Q[0])}{club(744, d["al"], d["a"], a, Q and Q[2])}{midden}{gelijk}
     <div class="a" style="left:56px;right:56px;bottom:40px;display:flex;justify-content:space-between;align-items:center">{LOGO(34)}<span style="font-weight:500;font-size:{19 if d.get("vooraf") else 20}px;color:#9AA7B2">{E(d.get("vooraf") or "")}{KSA}</span></div></div>'''
-def wedstrijd(d):
-    """voorbeschouwing (1-1-2027, rustige versie). Zonder voorspelde uitslag staat de aftraptijd in het midden."""
+def wedstrijd_oud(d):
+    """vorige voorbeschouwingskaart (1-1-2027, rustige versie), bewaard; sinds 2-1-2027 is het wedstrijd(d) hieronder. Zonder voorspelde uitslag staat de aftraptijd in het midden."""
     ok = d.get("hs") is not None and d.get("as") is not None; f = 142 if ok and len(f'{d["hs"]}{d["as"]}') < 3 else 104; mid = f'{d["hs"]}<i style="font-style:normal;font-weight:500;color:#4CC97A;margin:0 .15em">-</i>{d["as"]}' if ok else E(d.get("tijd") or "")
     return _duel(d, f'''<div class="a" style="left:410px;width:380px;top:{118 if d.get("odds") else 132}px;height:{214 if d.get("odds") else 244}px;display:flex;flex-direction:column;align-items:center;justify-content:center"><span style="font-weight:600;font-size:26px;color:#D3DCE3">{"Onze voorspelling" if ok else "Aftrap"}</span><span class="p" style="margin-top:12px;font-size:{f}px;line-height:1.08;letter-spacing:-.045em;white-space:nowrap">{mid}</span></div>''')
+
+# ---------- voorbeschouwing met een voetbalveld (2-1-2027, Jasper koos voorstel B: "werk voorstel B maar uit"): donker veld met de groene lichtbaan, elke club op een eigen kaart, zoals op de NBA- en NHL-kaarten
+STAAL = (92, 110, 124)                                                           # clubs zonder kleur (wit, zwart, grijs): rustig staalblauw in plaats van vaal grijs
+def _accent(logo):
+    """sterkste kleur in het logo van een club met een witte, zwarte of grijze clubkleur (Newcastle blauw, Fulham rood), of None"""
+    import colorsys
+    P = [p[:3] for p in punten(logo) if p[3] > 200]; vak = {}
+    for p in P:
+        h, s, v = colorsys.rgb_to_hsv(*(x / 255 for x in p))
+        if s > .5 and v > .32: vak.setdefault(int(h * 12 + .5) % 12, []).append(p)
+    if not vak: return None
+    w = max(vak.values(), key=len); return tuple(sorted(p[i] for p in w)[len(w) // 2] for i in (0, 1, 2)) if len(w) > len(P) * .045 else None
+def _clubvlak(team, logo):
+    """kleur van de kaart van een club: nooit kleurloos en nooit zo donker dat de kaart wegvalt. De kaarten raken elkaar niet, dus twee rode clubs zijn gewoon allebei rood."""
+    import colorsys
+    b = bron(logo); k = clubkleur(team, b)
+    if max(k) - min(k) < 36: a = _accent(b); k = meng(a, STAAL, .3) if a else STAAL
+    k = _waas(veld(k)); h, l, s = colorsys.rgb_to_hls(*(v / 255 for v in k)); n = 0; s = min(s, .6 if .6 < h < .72 else .78); k = tuple(v * 255 for v in colorsys.hls_to_rgb(h, l, s))       # knalrood en knalblauw iets rustiger
+    while lum(k) < .052 and n < 60: n += 1; l += .006; k = tuple(v * 255 for v in colorsys.hls_to_rgb(h, l, min(s, .72)))
+    return meng(k, INKT, .26 if lum(k) > .3 else .03)
+def _veldlijn(s, cx, cy, hoek, onder):
+    """echt veld (105 x 68 m) van bovenaf, s = pixels per meter, (cx, cy) = de middenstip. De middenlijn stopt bij de middencirkel, want daarin staat de uitslag; onder = ook de onderste helft van die lijn"""
+    R = [L for L in lijnen() if L != [(52.5, 0), (52.5, 68)]] + [[(52.5, 0), (52.5, 34 - 9.15)]] + ([[(52.5, 34 + 9.15), (52.5, 68)]] if onder else [])
+    return f'<g transform="rotate({hoek} {cx} {cy}) translate({cx - 52.5 * s:.1f} {cy - 34 * s:.1f})" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">' + "".join('<polyline points="' + " ".join(f"{x * s:.1f},{y * s:.1f}" for x, y in L) + '"/>' for L in R) + "</g>"
+def _kaartlogo(logo, naam, m, k):
+    """clublogo op zijn kaart: valt de rand weg, dan een dun wit randje; een effen donker logo (Tottenham) wordt wit. Eén zachte schaduw."""
+    b = bron(logo); im = beeld(logo, naam, m, k); P = [p[:3] for p in punten(b) if p[3] > 140] if b else []
+    if 'class="schild"' in im and P:
+        g = tuple(sorted(p[i] for p in P)[len(P) // 2] for i in (0, 1, 2))
+        if lum(g) < .07 and sum(ver(p, g) < 150 for p in P) / len(P) > .93: im = im.replace('class="schild"', 'class="schild wt"', 1)
+        elif _randweg(b, k) > .4: im = im.replace('class="schild"', 'class="schild om"', 1)
+    r = "".join(f"drop-shadow({x} 0 #fff) " for x in ("2.5px 0", "-2.5px 0", "0 2.5px", "0 -2.5px")) if 'schild om"' in im else "brightness(0) invert(1) " if 'schild wt"' in im else "brightness(0) " if 'schild zw"' in im else ""
+    return im.replace('style="', f'style="filter:{r}drop-shadow(0 16px 26px rgba(0,0,0,.4));', 1)
+JEUGD = re.compile(r"\b(U ?-?(1[5-9]|2[0-3])|jong|onder (1[5-9]|2[0-3]))\b", re.I)          # bij jeugdteams nooit odds
+INTERLAND = {1, 4, 5, 6, 7, 8, 9, 10, 22, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 480, 493, 536, 880, 960}       # competitie-id's van landenteams bij API-Football: ook geen odds
+def zonder_odds(h, a, cl):
+    """waar bij jeugdteams en interlands; cl = adres van het competitielogo (.../leagues/5.png)"""
+    m = re.search(r"leagues?/(\d+)\.", str(cl or "")); return bool(JEUGD.search(f"{h} {a}") or m and int(m[1]) in INTERLAND)
+def wedstrijd(d):
+    """deelkaart van een voorbeschouwing. d: h a hi ai hl al cl comp wanneer tijd hs as, en als het mag odds = [(odd, bookmaker)] * 3 (thuis, gelijk, uit) met vooraf = van welk moment ze zijn.
+    Zonder voorspelde uitslag staat de aftraptijd in de middencirkel, zonder odds worden de logo's groter. Bij jeugdteams en interlands staan er nooit odds op."""
+    controle((d.get("hi"), d["hl"], d["h"]), (d.get("ai"), d["al"], d["a"])); Q = d["odds"] if d.get("odds") and not zonder_odds(d["h"], d["a"], d.get("cl")) else None; c = (20, 29, 39); cy = 266 if Q else 308
+    def kaart(x, logo, naam, team, q, g):
+        k = _clubvlak(team, logo)
+        return schil(406, f"radial-gradient(125% 96% at {'0' if g < 0 else '100%'} 0,{hx(k)} 0,{hx(meng(k, c, .3))} 42%,{hx(meng(k, c, .82))} 90%),#141D27", f"left:{x}px;top:{110 if Q else 106}px;height:{412 if Q else 404}px;transform:rotate({g}deg);display:flex;flex-direction:column;align-items:center;justify-content:space-between", f'''<div style="margin-top:{2 if q else 8}px">{_kaartlogo(logo, naam, 184 if q else 236, k)}</div>
+          <div style="height:{94 if q else 104}px;display:flex;align-items:center"><div class="p fit" data-een="38" data-h="{92 if q else 100}" style="width:366px;font-size:46px;font-weight:600;line-height:1.14;letter-spacing:-.022em;text-align:center;text-wrap:balance;padding-bottom:.08em">{E(netnaam(naam))}</div></div>{_oddje(*q, 66) if q else ""}''', .049)
+    ok = d.get("hs") is not None and d.get("as") is not None; f = 124 if ok and len(f'{d["hs"]}{d["as"]}') < 3 else 94
+    mid = f'{d["hs"]}<i style="font-style:normal;font-weight:500;margin:0 .13em;opacity:.72">-</i>{d["as"]}' if ok else E(d.get("tijd") or "vs"); voor = re.sub(r"[.\s]+$", "", d.get("vooraf") or "") if Q else ""
+    return f'''<div class="k" style="width:1200px;height:630px">{achter(1200, 630, lambda b, h: _veldlijn(15.7, 600, cy, -17, not Q), 334, 330, .3, .13)}<div class="a" style="inset:0;background:linear-gradient(180deg,rgba(10,16,23,.55) 0,rgba(10,16,23,.1) 26%,transparent 46%,transparent 78%,#0A1017 95%)"></div>
+    <div class="a" style="left:48px;right:48px;top:28px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:29px"><span style="display:flex;align-items:center;gap:15px">{clogo(d["cl"], 56, 45, "border-radius:14px") if d.get("cl") else ""}{E(netnaam(d.get("comp") or ""))}</span><span>{E(d.get("wanneer") or "")}</span></div>
+    {kaart(32, d["hl"], d["h"], d.get("hi"), Q and Q[0], -2.6)}{kaart(762, d["al"], d["a"], d.get("ai"), Q and Q[2], 2.6)}
+    <div class="a" style="left:450px;width:300px;top:{cy - 148}px;height:296px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:4px"><span style="font-weight:700;font-size:24px">{"Onze voorspelling" if ok else "Aftrap" if d.get("tijd") else ""}</span><span class="p" style="margin-top:6px;font-size:{f}px;line-height:1.06;letter-spacing:-.05em;white-space:nowrap">{mid}</span></div>
+    {f'<div class="a" style="left:450px;width:300px;top:424px;display:flex;flex-direction:column;align-items:center;gap:9px;font-weight:600;font-size:30px;line-height:1.25"><span>Gelijkspel</span>{_oddje(*Q[1], 66)}</div>' if Q else ""}
+    <div class="a" style="left:48px;right:48px;bottom:{22 if voor else 30}px;display:flex;justify-content:space-between;align-items:center">{LOGO(39)}<span style="text-align:right;font-weight:600;font-size:{22 if voor else 24}px;line-height:1.3;color:#C3CDD5">{f"{E(voor)}<br>" if voor else ""}{KSA}</span></div></div>'''
 
 def actie(d):
     """actie van een bookmaker bij een duel (1-1-2027, TOTO 50x in het Telegram-kanaal): zelfde rustige kaart. merkbeeld = wit logo (bestand), label, groot, onder, vooraf = voorwaarden onderin"""
